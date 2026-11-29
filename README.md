@@ -15,7 +15,7 @@ Bu repository, kişisel kullanım için seçtiğim uygulamaların son kullanıc�
 
 | Koleksiyon             | İçerik                 |
 | ---------------------- | ---------------------- |
-| **Uygulamalar**        | 23 rehber · 7 kategori |
+| **Uygulamalar**        | 31 rehber · 8 kategori |
 
 
 ---
@@ -91,6 +91,7 @@ Klavye odaklı iş akışı, pano ve sistem bakım araçları.
 | [Raycast](Raycast.md) | Klavye odaklı başlatıcı; uygulama açma, pano, snippet ve eklenti ekosistemi |
 | [Maccy](Maccy.md)     | Hafif, klavye odaklı pano geçmişi yöneticisi                                |
 | [Mac Sai](MacSai.md)  | Disk temizliği, malware tarama ve uygulama kaldırma                         |
+| [DigUp](DigUp.md) | İçeriğe (anlama) göre fotoğraf, PDF, ses/video ve kod arayan, cihaz üzerinde çalışan arama aracı |
 
 
 ### Pencere ve Masaüstü
@@ -105,6 +106,7 @@ Pencere düzeni, geçiş ve menü çubuğu / notch özelleştirme.
 | [DynamicNotch](DynamicNotch.md) | Notch'u medya, indirme ve sistem olayları için canlı yüzeye dönüştürme |
 | [Rectangle](Rectangle.md)       | Klavye kısayolları ve sürükle-bırak ile pencere boyutlandırma          |
 | [MiddleClick](MiddleClick.md)   | Trackpad ve Magic Mouse'ta orta tık simülasyonu                        |
+| [WheelClick](WheelClick.md) | MiddleClick'in halefi: trackpad ve Magic Mouse'ta orta tık, ek hareketler ve eklentiler |
 
 
 ### Ekran Yönetimi
@@ -131,6 +133,7 @@ Temizlik, bakım, güncelleme ve menü çubuğu / fare ayarları.
 | [OnyX](OnyX.md)             | macOS bakım, disk doğrulama ve Finder / Dock ince ayarları       |
 | [Mos](Mos.md)               | Harici fare kaydırmayı trackpad kalitesinde pürüzsüzleştirme     |
 | [Thaw](Thaw.md)             | Menü çubuğu simgelerini gizleme, düzenleme ve notch desteği      |
+| [Vorssaint](Vorssaint.md) | Ses mikseri, sistem monitörü, pencere/pano araçları ve daha fazlasını toplayan menü çubuğu araç seti |
 
 
 ### Tarayıcılar
@@ -154,6 +157,19 @@ Video, arşiv ve indirme araçları.
 | [Stremio](Stremio.md)         | Film / dizi izleme merkezi                         |
 | [PeaZip](PeaZip.md)           | 200+ arşiv formatını açma, sıkıştırma ve şifreleme |
 | [qBittorrent](QBittorrent.md) | Açık kaynak torrent istemcisi                      |
+| [Open Video Downloader](Open-Video-Downloader.md) | yt-dlp tabanlı, yüzlerce siteden video/ses/altyazı indiren arayüz |
+
+### Kendi Uygulamalarım
+
+Doğukan'ın geliştirdiği açık kaynak macOS uygulamaları.
+
+
+| Uygulama | Ne işe yarar |
+| -------- | ------------ |
+| [Kervan](Kervan.md) | yt-dlp ve aria2 üzerine IDM tarzı yerel indirme yöneticisi; menü çubuğu uygulaması, CLI ve Chromium eklentisi |
+| [MacUpdaterGuide](MacUpdaterGuide.md) | Homebrew, App Store ve kendini güncelleyen uygulamaları tek yerden güncelleyen menü çubuğu uygulaması |
+| [Mail Sender Extractor](Mail-Sender-Extractor.md) | Gmail'i göndericiye göre tarayıp toplu çöpe atan, tek tıkla abonelikten çıkaran yerel uygulama |
+| [Session Archive](Session-Archive.md) | Claude Code oturum geçmişi için yerel, salt okunur, aranabilir web görüntüleyici |
 
 
 ---
