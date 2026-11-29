@@ -109,7 +109,7 @@ Kurulum sonrası CLI aracı `betterdisplaycli` komutu olarak da kullanılabilir.
 5. **HiDPI / yüksek çözünürlük:** Harici monitör menüsünü genişlet → **High resolution** / **Yüksek çözünürlük** (veya **Flexible scaling**) seçeneğini aç - değişiklik anında fark edilir *(Pro özelliği; ayrıntı yukarıdaki HiDPI bölümünde)*
 6. **Pro denemesi:** **Settings → Pro** - 14 günlük tam özellik denemesini başlat veya lisansını gir
 7. **Yalnızca ücretsiz özellikleri denemek için:** **Settings → Application → Advanced settings and privacy** → **Licensing and Pro features** kapat - 14 günlük deneme aktif olsa bile uygulamayı sadece ücretsiz katmanla kullanırsın; hangi özelliğin Pro'ya bağlı olduğunu böyle test edebilirsin
-8. **Güncellemeler:** **Settings → Application → Updates** - beta sürümler için *Receive Internal Pre-Release* (yalnızca macOS beta kullanıcıları)
+8. **Güncellemeler:** **Settings → Application → Updates** - otomatik denetim (*Automatically check for updates*), otomatik indirme ve test sürümleri için *Receive pre-release updates* (açınca ayrıca *internal pre-release* seçeneği çıkar; yalnızca beta denemek isteyenler için); elle denetim: **Settings → About → Check for Updates**
 
 > 💡 Aynı makinede **MonitorControl** de yüklüyse ikisi de DDC kullanabilir; çakışma yaşarsan birini devre dışı bırak veya BetterDisplay'de DDC'yi yalnızca ihtiyaç duyduğun ekranlar için aç.
 
@@ -122,7 +122,7 @@ Kurulum sonrası CLI aracı `betterdisplaycli` komutu olarak da kullanılabilir.
 MacBook'un dahili ekranında F1/F2 parlaklığı değiştirir; harici monitörlerde varsayılan macOS bunu yapmaz. BetterDisplay ile:
 
 1. Ekran menüsünde **Brightness** kaydırıcısını kullan
-2. **Settings → Keyboard shortcuts** ile F1/F2'yi harici monitöre yönlendir - videodaki gibi klavye tuşlarıyla harici parlaklık ayarlanabilir
+2. **Settings → Keyboard** bölümünden F1/F2'yi harici monitöre yönlendir - videodaki gibi klavye tuşlarıyla harici parlaklık ayarlanabilir
 3. Monitör DDC'yi donanımsal desteklemiyorsa parlaklık **yazılımsal karartma** ile simüle edilir (donanım kontrolünden daha az ideal ama işlevsel)
 
 **DDC desteğini kontrol etme:**
@@ -179,7 +179,7 @@ Ayrıntılı komut listesi ve otomasyon örnekleri için [GitHub Wiki](https://g
 
 ### Klavye kısayolları
 
-Kısayollar tamamen özelleştirilebilir; varsayılanlar kuruluma göre değişir. **Settings → Keyboard shortcuts** altından parlaklık, ses, çözünürlük ve ekran grupları için atama yap.
+Kısayollar tamamen özelleştirilebilir; varsayılanlar kuruluma göre değişir. **Settings → Keyboard** bölümünden parlaklık, ses, çözünürlük ve ekran grupları için atama yap.
 
 | Kısayol | İşlev |
 | ------- | ----- |
@@ -214,11 +214,11 @@ Menüde kullanmadığın birçok seçeneği gizleyerek arayüzü sadeleştirebil
 | ----- | ---------- | ----- |
 | Harici monitörde yazılar bulanık | macOS harici ekranda HiDPI açmıyor | Ekran menüsünden **High resolution** / **Flexible scaling** aç (Pro); açıklama için yukarıdaki HiDPI bölümüne bak |
 | DDC parlaklık çalışmıyor | Dock, hub veya DisplayLink aracılığı | Monitörü doğrudan Mac portuna bağla; **Settings → Displays** → **Detect DDC capabilities** ile yeniden algıla |
-| Esnek ölçekleme seçeneği yok | Pro lisansı veya macOS sürümü | Pro etkinleştir; macOS Monterey 12.4+ ve natively bağlı ekran gerekir |
-| Disconnect sonrası ekran geri gelmiyor (Intel) | Intel'de deneysel özellik | Apple Silicon + Ventura önerilir; Intel'de dikkatli kullan |
+| Esnek ölçekleme seçeneği yok | Pro lisansı veya macOS sürümü | Pro etkinleştir; ekranın Mac'e doğrudan (native) bağlı olması gerekir; DisplayLink/dock üzerinden bağlı ekranlarda sınırlıdır |
+| Disconnect sonrası ekran geri gelmiyor | Yazılımsal bağlantı kesme donanım/Mac modeline göre değişir | Menüden **Connect display** dene; olmuyorsa ekranı fiziksel olarak çıkarıp tak veya Mac'i yeniden başlat; Intel Mac'te dikkatli kullan |
 | MonitorControl ile çakışma | İki uygulama aynı DDC kanalını kullanıyor | Bir uygulamada DDC'yi kapat veya yalnızca birini aktif tut |
-| XDR upscaling etkisiz | Uyumsuz ekran veya SDR modu | XDR/HDR uyumlu ekran ve Pro lisansı gerekir; **Settings → XDR/HDR** kalibrasyonunu kontrol et |
-| Yenileme hızı menüsünde eksik modlar | macOS'un göstermediği modlar | Pro **Unexposed refresh rates** ve **Forced HDR mode** seçeneklerini dene |
+| XDR upscaling etkisiz | Uyumsuz ekran veya SDR modu | XDR/HDR uyumlu ekran ve Pro lisansı gerekir; ekranın HDR/XDR modunu ve yöntemini ekran menüsünden kontrol et |
+| Yenileme hızı menüsünde eksik modlar | macOS'un göstermediği modlar | ekran menüsündeki yenileme hızı ve (Pro) renk modu/HDR seçeneklerini dene; kablo/port bant genişliğini de kontrol et |
 
 ---
 

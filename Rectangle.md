@@ -63,9 +63,9 @@ brew upgrade --cask rectangle
 
 1. **Erişilebilirlik izni (zorunlu):** Rectangle pencere boyutlandırmak için bu izne ihtiyaç duyar → Sistem Ayarları → Gizlilik ve Güvenlik → **Erişilebilirlik** → Rectangle'ı etkinleştir
 2. **İlk çalıştırma sihirbazı:** Spectacle alışkanlığın varsa Spectacle varsayılan kısayollarını seç; yoksa Rectangle varsayılanlarıyla devam et
-3. **Girişte başlat:** Rectangle menüsünden veya Sistem Ayarları → Genel → Giriş Öğeleri ile oturum açılışında başlat
-4. **Snap sürükleme:** Rectangle Ayarları (Settings) içindeki **Snap windows by dragging** - Windows/Linux alışkanlığı için açık bırak; Notification Center donması yaşarsan kapat (aşağıdaki Bilinen Sorunlar)
-5. **Monitörler arası gezinme:** Çoklu ekran kullanıyorsan **Allow windows to traverse across displays on subsequent left or right executions** seçeneğini değerlendir
+3. **Girişte başlat:** Settings → **App Settings** → **Launch on login** (ya da Sistem Ayarları → Genel → Giriş Öğeleri); aynı sekmede güncellemeleri otomatik denetleme ve menü çubuğu simgesini gizleme seçenekleri de var
+4. **Snap sürükleme:** Settings → **Snap Areas** sekmesindeki **Snap windows by dragging** - Windows/Linux alışkanlığı için açık bırak; Notification Center donması yaşarsan kapat (aşağıdaki Bilinen Sorunlar)
+5. **Monitörler arası gezinme:** Çoklu ekran kullanıyorsan Settings → **Behavior** → **Repeated commands** listesinden *move to adjacent display on side actions* (veya *cycle through displays*) seçeneğini değerlendir
 6. **Çakışan uygulamalar:** Xcode, Terminal veya oyun gibi aynı kısayolları kullanan uygulamalar için menüden **Ignore app** ile Rectangle kısayollarını o uygulamada devre dışı bırak
 
 > 💡 İlk kurulumda kısayollar çalışmıyorsa izin listesinde Rectangle görünse bile TCC eşleşmesi bozulmuş olabilir - aşağıdaki "Bilinen Sorunlar" bölümündeki yeniden yetkilendirme adımlarını uygula.
@@ -103,7 +103,7 @@ Dikey (portrait) monitörlerde üçte birler ekran yönüne göre uyarlanır.
 
 ### Özel kısayol ekleme
 
-Settings → **Shortcuts** sekmesinin altındaki **⋯** bölümünü aç; **Extra** kısmına ek boyut/konum tanımlayabilirsin.
+Settings → **Shortcuts** sekmesinde **⋯** bölümünü aç; **Extra** altında ek eylemler (ör. satır/sütun döşeme, yığılmış pencere döngüsü) için kısayol atayabilirsin.
 
 ### Klavye kısayolları (Spectacle varsayılanları)
 
@@ -171,7 +171,7 @@ Kullanılabilir eylem adları için [GitHub README](https://github.com/rxhanson/
 
 ## 📝 Notlar
 
-> Rectangle, Mac'te pencere düzenini klavye ve fareyle hızlı yönetmek isteyenler için en olgun ücretsiz seçeneklerden biridir. Spectacle'dan geçiş neredeyse sorunsuzdur; Dock önizlemesi veya uygulama geçişi arayanlar [DockDoor](DockDoor.md) veya [AltTab](AltTab.md) ile birlikte kullanabilir. Yapılandırma `~/Library/Preferences/com.knollsoft.Rectangle.plist` ve JSON dışa aktarımı ile yedeklenebilir; Settings penceresinin **App Settings** sekmesinde import/export düğmeleri bulunur (v0.44+).
+> Rectangle, Mac'te pencere düzenini klavye ve fareyle hızlı yönetmek isteyenler için en olgun ücretsiz seçeneklerden biridir. Spectacle'dan geçiş neredeyse sorunsuzdur; Dock önizlemesi veya uygulama geçişi arayanlar [DockDoor](DockDoor.md) veya [AltTab](AltTab.md) ile birlikte kullanabilir. Yapılandırma `~/Library/Preferences/com.knollsoft.Rectangle.plist` ve JSON dışa aktarımı ile yedeklenebilir; Settings penceresinin sekmeleri: Shortcuts, Snap Areas, Behavior, App Settings; yapılandırmayı **Import Config / Export Config** ile JSON olarak alıp verebilirsin.
 
 ---
 

@@ -75,13 +75,17 @@ Thaw simgesine **sağ tıkla** → **Ayarlar** (veya Thaw simgesine tıkla → a
 
 | Sekme | Ne işe yarar |
 | ----- | ------------ |
-| **Genel** | Başlangıç, Thaw simgesi, gizli simgeleri açma yöntemleri, otomatik yeniden gizleme |
-| **Ekranlar** | Çoklu monitörde ekran bazlı menü çubuğu davranışı |
-| **Menü Çubuğu Düzeni** | Simge bölümleri, sürükle-bırak düzen, Thaw Bar, profiller, arama |
-| **Menü Çubuğu Görünümü** | Renk tonu, gölge, kenarlık, şekil; açık/koyu mod |
-| **Kısayollar** | Klavye kısayolu atamaları (Thaw 2'de bölümün adı "Hotkeys") |
-| **Gelişmiş** | Bölüm ayırıcıları, ipuçları, performans, izinler |
-| **Hakkında** | Sürüm, güncelleme, bağış |
+| **Genel** (General) | Girişte başlatma, Thaw simgesi, gizli simgeleri açma yöntemleri, otomatik yeniden gizleme, Basit Mod |
+| **Düzen** (Layout) | Simge bölümleri, sürükle-bırak düzen, her zaman gizli bölümü etkinleştirme, bölüm ayırıcı stili |
+| **Ekranlar** (Displays) | Ekran bazlı ayarlar: Thaw Bar, menü çubuğu öğesi boşluğu |
+| **Görünüm** (Appearance) | Renk tonu, gölge, kenarlık, şekil; açık/koyu mod |
+| **Kısayollar** (Hotkeys) | Klavye kısayolu atamaları |
+| **Profiller** (Profiles) | Kayıtlı düzenler; ekrana veya Space'e atama |
+| **Gelişmiş** (Advanced) | Uygulama menülerini gizleme, ipuçları, arama, izinler |
+| **Otomasyon / Triggers / Tools** | Profil betikleri ve URL şeması izni; koşula bağlı simge gösterme; günlük, sıfırlama, dil geçersiz kılma (Türkçe çevirisi eksik, İngilizce görünebilir) |
+| **Hakkında** (About) | Sürüm, güncelleme kanalı, bağış |
+
+> Sekme adları Thaw 2.1.0 kaynak koduna ve Türkçe çeviri dosyasına göre yazıldı; sonraki sürümlerde bölümler birleşebilir (ör. 2.2 beta'da Tools "Troubleshooting" adını alıyor).
 
 ---
 
@@ -91,14 +95,15 @@ Thaw simgesine **sağ tıkla** → **Ayarlar** (veya Thaw simgesine tıkla → a
 
 1. Thaw'u bir kez aç; macOS izin isteyecektir
 2. **Erişilebilirlik (zorunlu):** Sistem Ayarları → Gizlilik ve Güvenlik → **Erişilebilirlik** → Thaw'u etkinleştir
-3. İzin verilmezse simge düzenleme ve gizleme çalışmaz; **Gelişmiş → İzinler** sekmesinden durumu kontrol et
+3. İzin verilmezse simge gizleme, gösterme ve düzenleme çalışmaz; **Gelişmiş → İzinler** bölümünden durumu kontrol et
+4. **Ekran Kaydı (isteğe bağlı):** Thaw Bar, arama ve Düzen sekmesinde canlı simge önizlemeleri, ipuçları ve duvar kâğıdına göre renk tonu için gerekir; vermezsen bu yerlerde uygulama simgeleri görünür, gizleme/gösterme yine çalışır ([resmi izin sayfası](https://www.getthaw.app/docs/thaw/permissions))
 
 ### 2. Genel - önerilen yapılandırma
 
 | Ayar | Öneri | Açıklama |
 | ---- | ----- | -------- |
 | **Oturum açıldığında başlat** | Açık | Thaw her oturumda menü çubuğunu yönetsin |
-| **Thaw simgesini göster** | Açık | Thaw simgesi menü çubuğunda kalsın |
+| **Thaw simgesini göster** | Açık | Thaw simgesi menü çubuğunda kalsın (kapatırsan Ayarlar'ı `thaw://open-settings` ile aç) |
 | **Thaw simgesi** | Tercihe göre | Simge stilini seç (ör. Kapı) |
 | **Tıklamada göster** | Açık | Boş alana tıklayınca gizli simgeler açılır |
 | **Her zaman gizli için çift tıkla** | Açık | Boş alana çift tıklayınca always-hidden bölümü açılır |
@@ -106,13 +111,13 @@ Thaw simgesine **sağ tıkla** → **Ayarlar** (veya Thaw simgesine tıkla → a
 | **Kaydırmada göster** | Açık | Menü çubuğunda scroll/swipe ile gizli simgeleri döngüsel göster |
 | **Otomatik olarak tekrar gizle** | Açık | Geçici gösterimden sonra simgeler kapanır |
 | **Strateji** | **Akıllı** | Kullanım alışkanlığına göre optimal yeniden gizleme |
-| **Menü çubuğu öğesi boşluğu** (BETA) | Varsayılan | Değiştirirsen **Uygula** - tüm menü çubuğu uygulamalarını yeniden başlatır; gerekirse oturumu kapat/aç |
+| **Menü çubuğu öğesi boşluğu** (Ekranlar sekmesi, BETA) | Varsayılan | Değiştirirsen **Uygula** - menü çubuğu uygulamalarını kısa süreliğine yeniden başlatır; gerekirse oturumu kapat/aç |
 
 > 💡 Thaw simgesi davranışı: **tek tık** → gizli simgeleri göster · **çift tık** → her zaman gizli bölüm · **sağ tık** → ayarlar
 
-### 3. Menü Çubuğu Düzeni - simgeleri böl
+### 3. Düzen - simgeleri böl
 
-1. **Menü Çubuğu Düzeni** sekmesine git
+1. **Düzen** sekmesine git
 2. Simge listesinde öğeleri üç bölüme sürükle:
 
 | Bölüm | Bu repodaki örnek simgeler |
@@ -121,19 +126,19 @@ Thaw simgesine **sağ tıkla** → **Ayarlar** (veya Thaw simgesine tıkla → a
 | **Gizli** | Maccy, Mos, Rectangle, Latest - sık kullanılan ama sürekli görünmesi gerekmeyen araçlar |
 | **Her zaman gizli** | Nadiren açılan yardımcı uygulamalar, deneme amaçlı simgeler |
 
-3. Notch'lu MacBook'ta **Thaw Bar**'ı etkinleştir - gizli simgeler menü çubuğunun altında ayrı barda listelenir
-4. İsteğe bağlı: **Profiller** ile iş / oyun / sunum modları için ayrı düzenler kaydet
+3. Notch'lu MacBook'ta **Ekranlar** sekmesinden **Thaw Bar'ı kullan** seçeneğini aç - gizli simgeler menü çubuğunun altında ayrı barda listelenir
+4. İsteğe bağlı: **Profiller** sekmesinde iş / oyun / sunum modları için ayrı düzenler kaydet
 
-> Simge sırasını menü çubuğunda da **`⌘` basılı sürükleyerek** değiştirebilirsin. **Gelişmiş**'te **⌘ + sürüklerken tüm bölümleri göster** açıksa bölümler arası taşıma daha kolay olur.
+> Simge sırasını menü çubuğunda da **`⌘` basılı sürükleyerek** değiştirebilirsin. **Genel**'de **⌘ + sürüklerken tüm bölümleri göster** açıksa bölümler arası taşıma daha kolay olur.
 
-### 4. Gelişmiş - önerilen yapılandırma
+### 4. Düzen, Genel ve Gelişmiş - ek ayarlar
 
 | Ayar | Öneri | Açıklama |
 | ---- | ----- | -------- |
-| **Her zaman gizli bölümü etkinleştir** | Açık | Üçüncü bölümü kullanabilmek için gerekli |
-| **⌘ + sürüklerken tüm bölümleri göster** | İsteğe bağlı | Düzenleme sırasında bölüm sınırlarını gör |
-| **Bölüm ayırıcı stili** | Yok / tercihe göre | Bölümler arası görsel ayırıcı |
-| **Menü çubuğunda ipuçlarını göster** | İsteğe bağlı | Simge üzerine gelince adını gösterir |
+| **Her zaman gizli bölümü etkinleştir** (Düzen sekmesi) | Açık | Üçüncü bölümü kullanabilmek için gerekli |
+| **⌘ + sürüklerken tüm bölümleri göster** (Genel sekmesi) | İsteğe bağlı | Düzenleme sırasında bölüm sınırlarını gör |
+| **Bölüm ayırıcı stili** (Düzen sekmesi) | Yok / tercihe göre | Bölümler arası görsel ayırıcı |
+| **Menü çubuğunda ipuçlarını göster** | İsteğe bağlı | Simge üzerine gelince adını gösterir; Ekran Kaydı izni ister |
 | **Menü çubuğu öğeleri gösterilirken uygulama menülerini gizle** | Kapalı | Alan kazanmak için açılabilir; Thaw'un Dock'ta görünmesi gerekir |
 | **İkincil bağlam menüsünü etkinleştir** | İsteğe bağlı | Boş alana sağ tık → minimal Thaw menüsü |
 | **Kısayolda fare imlecinde göster** | İsteğe bağlı | Thaw Bar kısayolla imleç konumunda açılır |
@@ -170,7 +175,7 @@ Gösterim bittikten sonra **Otomatik olarak tekrar gizle** + **Akıllı** strate
 
 ### Simge bölümlerini düzenleme
 
-1. **Menü Çubuğu Düzeni** sekmesini aç
+1. **Düzen** sekmesini aç
 2. Listeden simgeleri **Gösterilen**, **Gizli** veya **Her zaman gizli** bölümlerine sürükle
 3. Veya menü çubuğunda simgeyi **`⌘` basılı tutarak sürükle**
 
@@ -183,7 +188,7 @@ Thaw simgeleri silmez; genelde **Her zaman gizli** bölümüne düşerler.
 
 ### Thaw Bar (notch'lu Mac)
 
-**Menü Çubuğu Düzeni**'nde Thaw Bar'ı etkinleştir. Gizli simgeler menü çubuğunun hemen altında yatay bir barda listelenir; notch alanı kalabalıklaşmaz. **Kısayollar** sekmesinden Thaw Bar'ı aç/kapa kısayolu atanabilir.
+**Ekranlar** sekmesinde **Thaw Bar'ı kullan**'ı aç. Gizli simgeler menü çubuğunun hemen altında yatay bir barda listelenir; notch alanı kalabalıklaşmaz. **Kısayollar** sekmesinden Thaw Bar'ı aç/kapa kısayolu atanabilir.
 
 ### Simge arama
 
@@ -191,15 +196,15 @@ Thaw simgeleri silmez; genelde **Her zaman gizli** bölümüne düşerler.
 
 ### Profiller
 
-**Menü Çubuğu Düzeni → Profiller** ile farklı düzenler kaydet - örneğin sunum modunda yalnızca sistem simgeleri görünsün, günlük kullanımda Maccy ve Mos gizli bölümde kalsın.
+**Profiller** sekmesinde farklı düzenler kaydet; profili bir ekrana veya Space'e atayabilirsin - örneğin sunum modunda yalnızca sistem simgeleri görünsün, günlük kullanımda Maccy ve Mos gizli bölümde kalsın.
 
 ### Menü çubuğu görünümü
 
-**Menü Çubuğu Görünümü** sekmesinde renk tonu (düz veya gradyan), gölge, kenarlık ve özel şekil ayarla. Açık ve koyu mod için ayrı profiller tanımlayabilirsin.
+**Görünüm** sekmesinde renk tonu (düz veya gradyan), gölge, kenarlık ve özel şekil ayarla. Açık ve koyu mod için ayrı profiller tanımlayabilirsin.
 
 ### Çoklu monitör
 
-**Ekranlar** sekmesinden harici monitörlerde menü çubuğu davranışını ayrı yapılandır.
+**Ekranlar** sekmesinden her ekran için Thaw Bar ve boşluk gibi ayarları ayrı yapılandır.
 
 ### Klavye kısayolları
 
@@ -222,11 +227,11 @@ Thaw simgeleri silmez; genelde **Her zaman gizli** bölümüne düşerler.
 | Sorun | Neden Olur | Çözüm |
 | ----- | ---------- | ----- |
 | Simge kayboldu / Thaw kaldırdı | Simge **Her zaman gizli** bölümüne düştü | Thaw simgesine çift tıkla veya `⌥` + tıkla → simgeyi `⌘` + sürükleyerek taşı |
-| Yeni simgeler always-hidden'a gidiyor | macOS yeni simgeleri sol tarafa ekler | Thaw güncel sürümde tanıdığı simgeleri geri taşır; yine de olursa **Menü Çubuğu Düzeni**'nden manuel düzenle |
+| Yeni simgeler always-hidden'a gidiyor | macOS yeni simgeleri sol tarafa ekler | Thaw güncel sürümde tanıdığı simgeleri geri taşır; yine de olursa **Düzen** sekmesinden manuel düzenle |
 | `Cannot arrange menu bar items in automatically hidden menu bars` | Menü çubuğu otomatik gizleme açık | Sistem Ayarları → Kontrol Merkezi → **Menü çubuğunu otomatik gizle ve göster** → geçici **Asla** → Thaw'ta düzeni güncelle → eski ayara dön |
 | Simge sırası yeniden başlatınca bozuluyor | macOS / bazı uygulamalar konumu hatırlamaz | Sık kullanılanları **Gösterilen**'de tut; **Profiller** kullan |
-| Thaw çalışmıyor / düzenlemiyor | Erişilebilirlik izni eksik veya bozulmuş | **Gelişmiş → İzinler**'i kontrol et; Thaw'u listeden kaldırıp yeniden ekle |
-| Boşluk ayarı uygulanmadı | BETA özellik, oturum gerekir | **Menü çubuğu öğesi boşluğu** sonrası oturumu kapat/aç |
+| Thaw çalışmıyor / düzenlemiyor | Erişilebilirlik izni eksik veya bozulmuş | **Gelişmiş → İzinler**'i kontrol et; Thaw'u Erişilebilirlik listesinden kaldırıp yeniden ekle |
+| Boşluk ayarı uygulanmadı veya simgeler kırpıldı | BETA özellik; uygulamalar kendi dolgusunu ekler | **Ekranlar → Menü çubuğu öğesi boşluğu**'nu varsayılana sıfırla; gerekirse oturumu kapat/aç |
 | Bartender / Ice ile çakışma | İki menü çubuğu yöneticisi aynı anda | Yalnızca birini aktif tut |
 
 ---
