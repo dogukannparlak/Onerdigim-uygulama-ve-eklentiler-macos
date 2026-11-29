@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Film, dizi ve canlı yayın içeriklerini eklentilerle tek arayüzde toplayan modern medya merkezi.
 
-4.4.x · macOS (Apple Silicon / Intel) · Ücretsiz · Medya / Streaming
+5.1.26 (Stremio 5) · macOS (Apple Silicon / Intel) · Ücretsiz · Medya / Streaming
 
 ---
 
@@ -36,7 +36,7 @@ brew install --cask stremio
 ### Yöntem 2: Resmi İndirme
 
 1. [stremio.com/downloads](https://www.stremio.com/downloads) adresine git
-2. macOS sürümünü indir (.dmg)
+2. macOS için **Stremio 5 ARM** (Apple Silicon) veya **Stremio 5 Intel** (.dmg) sürümünü indir; eski macOS sürümleri için sayfadaki **Stremio 4.4** seçeneği duruyor
 3. Uygulamayı **Applications** klasörüne sürükle
 4. Gatekeeper uyarısı çıkarsa: Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç
 
@@ -150,4 +150,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

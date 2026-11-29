@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** macOS'ta uygulamaları yalnızca `.app` dosyası değil; tercih, önbellek ve destek dosyalarıyla birlikte tamamen kaldıran ücretsiz kaldırma aracı.
 
-v3.6.8 · macOS 10.14+ (Apple Silicon / Intel) · Ücretsiz · Sistem / Bakım
+v3.7 · macOS 15+ (eski macOS için 3.6.8) (Apple Silicon / Intel) · Ücretsiz · Sistem / Bakım
 
 ---
 
@@ -38,7 +38,7 @@ brew install --cask appcleaner
 ### Yöntem 2: Resmi İndirme
 
 1. [freemacsoft.net/appcleaner](https://freemacsoft.net/appcleaner/) adresine git
-2. macOS sürümüne uygun sürümü indir (**v3.6.8** - Mojave'den Tahoe'ya kadar)
+2. macOS sürümüne uygun sürümü indir (**v3.7** - macOS 15 ve üstü; **v3.6.8** - macOS 10.14'ten 15.6'ya; **v3.6** - macOS 10.13)
 3. `.dmg` dosyasını aç ve AppCleaner'ı **Applications** klasörüne sürükle
 4. Gatekeeper uyarısı çıkarsa: Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç
 
@@ -131,4 +131,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-17*
+*Son güncelleme: 2026-11-29*

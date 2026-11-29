@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Notch'lu MacBook'larda çentiği canlı bir sistem yüzeyine dönüştüren; medya, indirme, AirDrop, zamanlayıcı, ekran kaydı, bağlantı olayları ve yerel HUD'lar sunan ücretsiz, açık kaynaklı bir macOS aracı.
 
-v1.5.1 · macOS 14.6+ (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Notch / sistem arayüzü
+v1.6.5 · macOS 14.6+ (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Notch / sistem arayüzü
 
 ---
 
@@ -10,7 +10,7 @@ v1.5.1 · macOS 14.6+ (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Notc
 
 MacBook'un üstündeki notch çoğu zaman boş veya menü çubuğuyla birleşik bir alan olarak kalır; sistem olayları ise ayrı bildirimler ve macOS HUD'larıyla dağılır. **DynamicNotch**, iPhone'daki Dynamic Island mantığını Mac'e taşır: çentik normalde donanım şeklinde durur, bir olay olduğunda genişleyip kuyruk tabanlı animasyonlarla içerik gösterir.
 
-SwiftUI ve AppKit ile yazıldığı için web tarzı bir overlay yerine yerel macOS hissi verir. Notch'u olmayan Mac'lerde (iMac, Mac mini, harici monitör) otomatik olarak yüzen Dynamic Island kapsülüne geçer. [NotchNook](https://formulae.brew.sh/cask/notchnook) veya [Boring Notch](https://github.com/TheBoredTeam/boring.notch) gibi alternatiflere kıyasla kendi motoru üzerine kurulu; animasyon ve etkileşimleri iPhone Dynamic Island davranışına yakın tutmayı hedefler.
+SwiftUI ve AppKit ile yazıldığı için web tarzı bir overlay yerine yerel macOS hissi verir. Notch'u olmayan Mac'lerde (iMac, Mac mini, harici monitör) otomatik olarak yüzen Dynamic Island kapsülüne geçer. [NotchNook](https://lo.cafe/notchnook) veya [Boring Notch](https://github.com/TheBoredTeam/boring.notch) gibi alternatiflere kıyasla kendi motoru üzerine kurulu; animasyon ve etkileşimleri iPhone Dynamic Island davranışına yakın tutmayı hedefler.
 
 > ⚠️ Uygulama henüz **kod imzalı değil**; ilk açılışta Gatekeeper uyarısı çıkabilir. Aşağıdaki kurulum adımlarını izle.
 
@@ -37,10 +37,10 @@ SwiftUI ve AppKit ile yazıldığı için web tarzı bir overlay yerine yerel ma
 
 ### Yöntem 1: GitHub Releases (Önerilen)
 
-Homebrew Cask'te henüz resmi bir `dynamicnotch` formülü yok; en güncel sürüm GitHub Releases üzerinden dağıtılıyor.
+Homebrew Cask'te DynamicNotch için bir cask bulunmuyor; uygulama resmi sitesinden ve GitHub Releases üzerinden dağıtılıyor (1.6.5'te Sparkle kaldırıldı, güncellemeler resmi siteden indiriliyor).
 
-1. [GitHub Releases](https://github.com/jackson-storm/DynamicNotch/releases/latest) sayfasına git
-2. `DynamicNotch_v1.5.1.dmg` (veya en güncel `.dmg`) dosyasını indir
+1. [GitHub Releases](https://github.com/jackson-storm/DynamicNotch/releases/latest) sayfasına (veya [resmi siteye](https://dynamicnotch.org)) git
+2. `DynamicNotch.dmg` dosyasını indir
 3. `DynamicNotch.app` dosyasını **Applications** klasörüne sürükle
 4. İlk açılış için aşağıdaki Gatekeeper adımlarını uygula
 
@@ -51,7 +51,7 @@ Homebrew Cask'te henüz resmi bir `dynamicnotch` formülü yok; en güncel sür�
 3. **Sistem Ayarları → Gizlilik ve Güvenlik** → **Security** bölümünde **Open Anyway** (Yine de Aç)
 4. Mac parolanı gir → **Open** (Aç)
 
-> ⚠️ Yalnızca [github.com/jackson-storm/DynamicNotch](https://github.com/jackson-storm/DynamicNotch) veya [resmi web sitesi](https://dynamicnotch.evgeniy-petrukovich.workers.dev) üzerinden indir.
+> ⚠️ Yalnızca [github.com/jackson-storm/DynamicNotch](https://github.com/jackson-storm/DynamicNotch) veya [resmi web sitesi](https://dynamicnotch.org) üzerinden indir.
 
 ### Yöntem 2: Kaynaktan derleme
 
@@ -180,13 +180,13 @@ Harici monitör veya notch'suz Mac kullanıyorsan uygulama otomatik olarak ekran
 | Tam ekranda notch kayboldu | Bilinçli tasarım | Tam ekrandan çıkınca aktiviteler geri yüklenir |
 | Ekran kaydı çentikte görünmüyor | Now Playing önceliği daha yüksek | **Notch** sekmesinde Screen Recording önceliğini artır |
 | Kamera önizlemesi görünmüyor | Ekran kaydı aktivitesi önde | Kayıt aktivitesini kapat veya önceliğini düşür |
-| Homebrew ile kurulamıyor | Resmi Cask henüz yok | GitHub Releases'ten indir |
+| Homebrew ile kurulamıyor | Homebrew'de DynamicNotch cask'i yok | Resmi siteden veya GitHub Releases'ten indir |
 
 ---
 
 ## 🔗 Faydalı Bağlantılar
 
-- 🌐 [Resmi Web Sitesi](https://dynamicnotch.evgeniy-petrukovich.workers.dev)
+- 🌐 [Resmi Web Sitesi](https://dynamicnotch.org)
 - 💾 [GitHub Sayfası](https://github.com/jackson-storm/DynamicNotch)
 - 📦 [GitHub Releases](https://github.com/jackson-storm/DynamicNotch/releases/latest)
 - 🐛 [GitHub Issues](https://github.com/jackson-storm/DynamicNotch/issues)
@@ -198,7 +198,7 @@ Harici monitör veya notch'suz Mac kullanıyorsan uygulama otomatik olarak ekran
 
 ## 📝 Notlar
 
-> DynamicNotch, notch'lu MacBook sahipleri için menü çubuğunu daha işlevsel kullanmak isteyenlere güçlü bir seçenek. Medya, indirme ve sistem olaylarını tek bir yerde toplar; jestler ve animasyonlar iPhone Dynamic Island'a yakın bir deneyim sunar. Notch'u olmayan makinelerde de v1.5.1 ile yüzen kapsül modu desteklenir. Daha hafif veya farklı bir yaklaşım arıyorsan Homebrew'deki [notchnook](https://formulae.brew.sh/cask/notchnook) veya [topnotch](https://formulae.brew.sh/cask/topnotch) gibi alternatiflere bakabilirsin; DynamicNotch daha geniş özellik seti ve kendi animasyon motoruyla öne çıkar. Uygulama GPL-3.0 lisanslıdır ve henüz notarize edilmemiştir - kurulumda Gatekeeper adımlarını atlamamaya dikkat et.
+> DynamicNotch, notch'lu MacBook sahipleri için menü çubuğunu daha işlevsel kullanmak isteyenlere güçlü bir seçenek. Medya, indirme ve sistem olaylarını tek bir yerde toplar; jestler ve animasyonlar iPhone Dynamic Island'a yakın bir deneyim sunar. Notch'u olmayan makinelerde de yüzen kapsül modu desteklenir. Daha hafif veya farklı bir yaklaşım arıyorsan [NotchNook](https://lo.cafe/notchnook) veya notch'u gizleyen [TopNotch](https://formulae.brew.sh/cask/topnotch) (Homebrew cask) gibi alternatiflere bakabilirsin; DynamicNotch daha geniş özellik seti ve kendi animasyon motoruyla öne çıkar. Uygulama GPL-3.0 lisanslıdır ve henüz notarize edilmemiştir - kurulumda Gatekeeper adımlarını atlamamaya dikkat et.
 
 ---
 
@@ -218,4 +218,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-18*
+*Son güncelleme: 2026-11-29*

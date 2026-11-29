@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Mac'te gereksiz dosyaları temizleyen, kötü amaçlı yazılım tarayan, uygulamaları tam kaldıran ve disk kullanımını görselleştiren ücretsiz, açık kaynaklı sistem bakım aracı - CleanMyMac'e aboneliksiz alternatif.
 
-v1.11.7 · macOS 14 Sonoma+ (Apple Silicon / Intel) · BSD-3-Clause / açık kaynak · Sistem / Bakım
+v1.32.0 · macOS 14 Sonoma+ (Apple Silicon / Intel) · BSD-3-Clause / açık kaynak · Sistem / Bakım
 
 ---
 
@@ -20,8 +20,8 @@ Eski adı **Mac Clean** idi (ticari marka nedeniyle Mac Sai olarak yeniden adlan
 
 ### Temizlik
 
-- **Smart Scan** - Tek tıkla 13 modülü tarar; temizlik, koruma ve performans analizini birleştirir
-- **System Junk** - 16 kategori: önbellek, log, dil dosyaları, bozuk tercihler, iOS yedekleri, Xcode artıkları, **Universal Binary inceltme** (arm64+x86_64 birleşik ikili dosyaları yalnızca native mimarine indirir) ve daha fazlası
+- **Smart Scan** - Tek tıkla temizlik, koruma ve performans modüllerini birlikte çalıştırır (toplamda 22 modül); temizlik, koruma ve performans analizini birleştirir
+- **System Junk** - 16+ kategori: önbellek, log, dil dosyaları, bozuk tercihler, iOS yedekleri, Xcode artıkları, **Universal Binary inceltme** (arm64+x86_64 birleşik ikili dosyaları yalnızca native mimarine indirir) ve daha fazlası
 - **Mail Attachments** - Apple Mail, Outlook ve Spark ek önbelleklerini bulur
 - **Trash Bins** - Harici sürücüler dahil tüm çöp kutularını boşaltır
 
@@ -110,14 +110,14 @@ curl -fsSL https://raw.githubusercontent.com/iliyami/MacSai/main/scripts/install
 ### Smart Scan (tek tık)
 
 1. Mac Sai'yi aç
-2. **Smart Scan** → tarama başlar; 13 modül canlı ilerleme gösterir
+2. **Smart Scan** → tarama başlar; modüller canlı ilerleme gösterir
 3. Sonuçları incele - temizlik, koruma ve performans önerileri listelenir
 4. Onayladığın öğeleri temizle veya modül modül ilerle
 
 ### System Junk temizliği
 
 1. Kenar çubuğundan **System Junk** seç
-2. **Scan** → 16 kategoride bulunan dosyalar listelenir
+2. **Scan** → 16'dan fazla kategoride bulunan dosyalar listelenir
 3. Silmek istemediğin kategorilerin işaretini kaldır
 4. **Clean** - dosyalar varsayılan olarak Çöp Kutusu'na gider
 
@@ -214,4 +214,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-17*
+*Son güncelleme: 2026-11-29*

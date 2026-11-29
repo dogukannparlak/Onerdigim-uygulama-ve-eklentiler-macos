@@ -2,11 +2,11 @@
 
 > **Kısa Açıklama:** macOS için komut satırı paket yöneticisi; CLI araçları (formula) ve masaüstü uygulamaları (cask) tek komutla kurmanı sağlar.
 
-Güncel · macOS (Apple Silicon / Intel) · BSD-2-Clause / Açık Kaynak · Paket Yönetimi
+Güncel · macOS 15+ (Apple Silicon; Intel desteklenmeyen "Tier 3") · BSD-2-Clause / Açık Kaynak · Paket Yönetimi
 
 ---
 
-## Genel Bakış
+## 📌 Genel Bakış
 
 Homebrew, macOS'ta yazılım kurmanın en pratik yoludur. Terminal üzerinden `brew install` ile geliştirici araçlarını, `brew install --cask` ile masaüstü uygulamalarını `.dmg` indirip sürüklemek yerine doğrudan kurabilirsin.
 
@@ -14,7 +14,7 @@ Terminal'e alışkın değilsen grafik arayüz için **[Applite](Applite.md)** k
 
 ---
 
-## Öne Çıkan Özellikler
+## ✨ Öne Çıkan Özellikler
 
 - **Formula** - CLI araçları ve kütüphaneler (`git`, `node`, `python` vb.)
 - **Cask** - Masaüstü uygulamaları (`.app`); bu repodaki rehberlerin çoğu cask kullanır
@@ -26,7 +26,11 @@ Terminal'e alışkın değilsen grafik arayüz için **[Applite](Applite.md)** k
 
 ---
 
-## Kurulum
+## 📥 İndirme ve Kurulum
+
+### Gereksinimler
+
+[Resmi dokümana](https://docs.brew.sh/Installation) göre Apple Silicon işlemci ve macOS Sequoia (15) veya üstü gerekir; 64-bit Intel işlemci "Tier 3" yani desteklenmeyen yapılandırmadır. Paketleri kaynaktan derlerken Xcode Command Line Tools (`xcode-select --install`) gerekir.
 
 ### Adım 1: Homebrew'u kur
 
@@ -46,7 +50,7 @@ echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile
 eval "$(/opt/homebrew/bin/brew shellenv)"
 ```
 
-**Intel Mac:** Homebrew `/usr/local/bin/brew` konumuna kurulur; PATH genellikle otomatik ayarlanır.
+**Intel Mac:** Homebrew `/usr/local/bin/brew` konumuna kurulur; PATH genellikle otomatik ayarlanır (Intel, resmi olarak Tier 3'tür).
 
 ### Adım 3: Kurulumu doğrula
 
@@ -67,11 +71,17 @@ brew install --cask applite
 
 Ayrıntılar: [Applite.md](Applite.md)
 
-> Homebrew resmi sitesi: [brew.sh](https://brew.sh)
+### Alternatif: .pkg yükleyici (yalnızca Apple Silicon)
+
+Betik yerine [Homebrew/brew'un son GitHub sürümündeki](https://github.com/Homebrew/brew/releases/latest) `Homebrew.pkg` dosyasını da çalıştırabilirsin. Resmi doküman bu yükleyicinin yalnızca Apple Silicon'ı desteklediğini ve Homebrew'u `/opt/homebrew` altına kurduğunu belirtir.
+
+> Homebrew resmi sitesi: [brew.sh](https://brew.sh). Kurulum komutunu yalnızca bu siteden veya [Homebrew/install](https://github.com/Homebrew/install) deposundan al.
 
 ---
 
-## İlk Kurulum Sonrası Öneriler
+## ⚙️ İlk Kurulum ve Önerilen Ayarlar
+
+1. **Sağlık kontrolü:** Kurulumdan sonra çalıştır:
 
 ```bash
 brew update    # Paket listesini yenile
@@ -79,11 +89,16 @@ brew doctor    # PATH ve izin sorunlarını kontrol et
 brew cleanup   # Eski sürüm dosyalarını temizle (isteğe bağlı)
 ```
 
-Applite kullanıyorsan ilk açılışta **Use existing brew** seçeneğini seç - böylece mevcut cask'lerin Applite'ta görünür.
+2. **PATH:** `brew --version` çalışmıyorsa yukarıdaki Adım 2'yi uygula
+3. **Analitik (isteğe bağlı):** Homebrew anonim kullanım analitiği toplar; kapatmak için `brew analytics off` komutunu çalıştır ([resmi doküman](https://docs.brew.sh/Analytics))
+4. **Üçüncü taraf tap'ler:** Güncel Homebrew, resmi olmayan tap'lerdeki cask'leri yüklemeden önce `brew trust <tap>` ile onay ister (ör. [ClearDisk](ClearDisk.md))
+5. **Applite kullanıyorsan:** Applite 1.4 ve sonrası kendi Homebrew kopyasını kurar; mevcut `brew` kurulumundaki cask'leri görmek için Applite Ayarlar'ında kendi kurulumunu göster ([Applite.md](Applite.md))
+
+> 💡 **İpucu:** Bir cask kurulmuyorsa `brew info --cask <ad>` çıktısında "Disabled" yazıp yazmadığına bak; Gatekeeper denetimini geçemeyen cask'ler devre dışı bırakılabilir.
 
 ---
 
-## Temel Kullanım
+## 🚀 Temel Kullanım
 
 ### Formula (CLI aracı) kurma
 
@@ -131,7 +146,7 @@ brew outdated --cask       # Güncellenebilir cask'ler
 
 ---
 
-## Cask Envanteri
+## 📦 Cask Envanteri
 
 Mac'indeki uygulamaları Brew yönetimi açısından üç gruba ayıran script: Brew ile kurulmuş, Brew'de mevcut ama Brew dışı kurulmuş, ve Brew'de hiç bulunmayanlar.
 
@@ -225,7 +240,7 @@ Kurmadan önce `brew info --cask <isim>` ile doğru paketi hedeflediğini kontro
 
 ---
 
-## Bilinen Sorunlar ve Çözümleri
+## ⚠️ Bilinen Sorunlar ve Çözümleri
 
 | Sorun | Neden Olur | Çözüm |
 |---|---|---|
@@ -237,7 +252,7 @@ Kurmadan önce `brew info --cask <isim>` ile doğru paketi hedeflediğini kontro
 
 ---
 
-## Faydalı Bağlantılar
+## 🔗 Faydalı Bağlantılar
 
 - 🌐 [Resmi Web Sitesi](https://brew.sh)
 - 📖 [Homebrew Dokümantasyonu](https://docs.brew.sh)
@@ -248,10 +263,26 @@ Kurmadan önce `brew info --cask <isim>` ile doğru paketi hedeflediğini kontro
 
 ---
 
-## Notlar
+## 📝 Notlar
 
 Homebrew bu repodaki tüm masaüstü uygulama rehberlerinin ortak altyapısıdır. Terminal rahatsa doğrudan `brew` komutlarını kullan; değilse kurulumdan hemen sonra [Applite](Applite.md) ile aynı cask ekosistemini grafik arayüzden yönet. Uygulama kalıntılarını temizlemek için [AppCleaner.md](AppCleaner.md) kullanılabilir.
 
 ---
 
-*Son güncelleme: 2026-06-17*
+## ⚠️ Sorumluluk Reddi
+
+Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar ve eklentiler:
+
+- **Kendi sorumluluğunuzda kullanın**: Uygulamaların sisteminizde neden olabileceği herhangi bir sorun, veri kaybı veya sistem hasarından sorumlu değiliz
+- **Resmi kaynaklardan indirin**: Mutlaka uygulamaları resmi web sitelerinden veya güvenilir kaynaklardan indirin
+- **Güncellik garantisi yoktur**: Uygulama bilgileri zaman içinde güncelliğini yitirebilir
+- **Virüs/malware kontrolü yapın**: İndirdiğiniz dosyaları güvenlik yazılımınızla tarayın
+- **Sistem yedeklemesi alın**: Önemli verilerinizi yedeklemeden yeni yazılım kurmayın
+- **Lisans koşullarına dikkat edin**: Her uygulamanın kendi lisans koşulları vardır
+- **Kişisel veri güvenliği**: Uygulamaların gizlilik politikalarını inceleyin
+
+**Kullanım öncesi mutlaka araştırma yapın ve bu uygulamaları kendi riskinizle kullanın.**
+
+---
+
+*Son güncelleme: 2026-11-29*

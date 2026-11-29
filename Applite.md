@@ -2,13 +2,13 @@
 
 > **Kısa Açıklama:** Homebrew Cask uygulamalarını tek tıkla kurman, güncellemen ve kaldırman için sade bir arayüz sunan açık kaynaklı macOS uygulama yöneticisi.
 
-v1.3.1 · macOS 13+ (Apple Silicon / Intel) · MIT / açık kaynak · Sistem / Paket yönetimi
+v1.4.2 · macOS 14+ (Apple Silicon / Intel) · MIT / açık kaynak · Sistem / Paket yönetimi
 
 ---
 
 ## 📌 Genel Bakış
 
-Applite, [Homebrew Cask](https://github.com/Homebrew/homebrew-cask) kataloğundaki üçüncü taraf uygulamaları Terminal komutları olmadan yönetmeni sağlar. Keşfet sayfasından kategorilere göz atabilir, arama ile uygulama bulabilir ve kurulum, güncelleme veya kaldırmayı tek tıkla yapabilirsin. Terminal'e alışkın olmayan kullanıcılar için Homebrew'un gücünü App Store benzeri bir arayüze taşır; mevcut Homebrew kurulumunla da uyumlu çalışır.
+Applite, [Homebrew Cask](https://github.com/Homebrew/homebrew-cask) kataloğundaki üçüncü taraf uygulamaları Terminal komutları olmadan yönetmeni sağlar. Keşfet sayfasından kategorilere göz atabilir, arama ile uygulama bulabilir ve kurulum, güncelleme veya kaldırmayı tek tıkla yapabilirsin. Terminal'e alışkın olmayan kullanıcılar için Homebrew'un gücünü App Store benzeri bir arayüze taşır; kendi Homebrew kopyasını kendisi kurup yönettiği için Terminal veya Command Line Tools gerektirmez; istersen mevcut Homebrew kurulumunu da kullanabilir.
 
 Homebrew henüz kurulu değilse veya temel komutları öğrenmek istiyorsan önce **[Homebrew.md](Homebrew.md)** rehberine bak.
 
@@ -19,7 +19,8 @@ Homebrew henüz kurulu değilse veya temel komutları öğrenmek istiyorsan önc
 - **Tek tıkla kur / güncelle / kaldır** - Homebrew Cask uygulamalarını grafik arayüzden yönet
 - **Keşfet galerisi** - Kategorilere ayrılmış, seçilmiş uygulama kataloğu
 - **Bulanık arama** - Homebrew kataloğundaki tüm cask'leri hızlıca bul
-- **Mevcut Homebrew ile uyum** - Var olan `brew` kurulumunu kullanabilir veya Applite'a özel ayrı bir kurulum oluşturabilirsin
+- **Kendi Homebrew'ünü getirir** - Terminal veya Command Line Tools gerekmez (1.4+); istersen Ayarlar'dan mevcut `brew` kurulumunu gösterebilirsin
+- **Brewfile içe/dışa aktarma** - Yeni Mac'e geçerken hangi uygulamaların taşınacağını seçebilirsin
 - **Güncelleme denetimi** - Yüklü cask'ler için güncelleme bildirimi; "greedy" güncelleme davranışı ayarlanabilir
 - **Ayna (mirror) indirme** - Yavaş veya kısıtlı ağlarda alternatif indirme kaynakları (ayarlardan yapılandırılır)
 - **Sistem proxy desteği** - HTTP, HTTPS ve SOCKS5 proxy ayarlarını kullanır
@@ -40,7 +41,7 @@ brew install --cask applite
 
 ### Yöntem 2: Resmi İndirme
 
-1. [aerolite.dev/applite](https://aerolite.dev/applite) veya [GitHub Releases](https://github.com/milanvarady/Applite/releases/latest) sayfasına git
+1. [applite.app](https://applite.app) veya [GitHub Releases](https://github.com/milanvarady/Applite/releases/latest) sayfasına git
 2. **Applite.dmg** dosyasını indir
 3. Uygulamayı **Applications** klasörüne sürükle
 4. Gatekeeper uyarısı çıkarsa: Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç
@@ -49,11 +50,11 @@ brew install --cask applite
 
 ## ⚙️ İlk Kurulum ve Önerilen Ayarlar
 
-1. **Homebrew seçimi:** İlk açılışta **Use existing brew** (mevcut kurulumu kullan) veya **Create new installation** (Applite'a özel kurulum) seç - mevcut cask'lerini görmek istiyorsan ilkini seç
+1. **Homebrew seçimi:** Kurulum ekranı yoktur; Applite ilk açılışta kendi Homebrew kopyasını arka planda `~/Library/Application Support/Applite` altına kurar. Mevcut `brew` kurulumundaki cask'leri görmek istiyorsan Ayarlar'dan kendi kurulumunu göster
 2. **Katalog yenileme sıklığı:** Ayarlar → App Catalog fetch frequency - ilk yükleme yavaşsa sıklığı artır
 3. **Greedy güncelleme:** Ayarlar → Greedy upgrade checking - uygulama içi güncellemeleri de kontrol etmek istiyorsan aç
 4. **Ayna indirme (isteğe bağlı):** Ayarlar → Mirror Downloads - ağ erişimi kısıtlıysa etkinleştir
-5. **Applite güncellemeleri:** Uygulama Sparkle ile kendi güncellemelerini bildirir
+5. **Applite güncellemeleri:** Uygulama kendi güncellemelerini bildirir
 
 > 💡 Applite yalnızca **Homebrew Cask** ile kurulan uygulamaları yönetir. App Store veya `.dmg` ile manuel kurulan uygulamalar listede görünmez; yönetmek için Applite üzerinden yeniden kurman gerekir.
 
@@ -104,14 +105,14 @@ Applite fare odaklı bir arayüzdür; temel gezinme arama ve tıklama ile yapıl
 | Yönetici parolası isteniyor | Bazı cask'ler sistem düzeyinde kurulum gerektirir | Normal davranış; parolayı güvenli ortamda gir |
 | App Store uygulamaları görünmüyor | Applite yalnızca Cask yönetir | App Store uygulamaları için Mac App Store'u kullan |
 | İndirme başarısız | Ağ veya Homebrew kaynağı sorunu | Ayarlar → Mirror Downloads dene; `brew update` ile Terminal'den kontrol et |
-| macOS 12 ve altında çalışmıyor | Minimum sürüm macOS 13 | Ventura veya üzeri gerekir |
+| macOS 13 ve altında çalışmıyor | Minimum sürüm macOS 14 | Sonoma veya üzeri gerekir |
 
 ---
 
 ## 🔗 Faydalı Bağlantılar
 
-- 🌐 [Resmi Web Sitesi](https://aerolite.dev/applite)
-- ❓ [SSS / FAQ](https://aerolite.dev/applite/FAQ.html)
+- 🌐 [Resmi Web Sitesi](https://applite.app)
+- ❓ [SSS / FAQ](https://applite.app/faq)
 - 💾 [GitHub Sayfası](https://github.com/milanvarady/Applite)
 - 📖 [Katkı Rehberi](https://github.com/milanvarady/Applite/blob/main/docs/CONTRIBUTING.md)
 - 🗺️ [Yol Haritası](https://github.com/users/milanvarady/projects/1)
@@ -144,4 +145,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-17*
+*Son güncelleme: 2026-11-29*

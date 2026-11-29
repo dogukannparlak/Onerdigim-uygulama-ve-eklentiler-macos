@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** macOS için hafif, açık kaynaklı ve klavye odaklı pano yöneticisi; kopyalama geçmişini hızlıca arayıp yeniden kullanmanı sağlar.
 
-v2.6.1 · macOS 14+ (Apple Silicon / Intel) · MIT / açık kaynak · Pano yönetimi
+v2.8.0 · macOS 14+ (Apple Silicon / Intel) · MIT / açık kaynak · Pano yönetimi
 
 ---
 
@@ -149,4 +149,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-17*
+*Son güncelleme: 2026-11-29*

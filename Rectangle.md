@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Klavye kısayolları ve ekran kenarına sürükleyerek pencere boyutlandırma ve taşıma sunan; Spectacle'ın halefi olan ücretsiz, açık kaynaklı pencere yönetim aracı.
 
-v0.96 · macOS 10.15+ (Apple Silicon / Intel) · MIT / açık kaynak · Pencere yönetimi
+v2.0.5 · macOS 14+ (Apple Silicon / Intel) · MIT / açık kaynak · Pencere yönetimi
 
 ---
 
@@ -20,6 +20,8 @@ Tamamen ücretsiz ve açık kaynaktır; menü çubuğunda hafif bir simgeyle ark
 - **Snap alanları** - Pencereyi ekran kenarına veya köşesine sürükleyerek boyutlandırma
 - **Spectacle uyumluluğu** - İlk çalıştırmada Spectacle varsayılan kısayollarını seçebilirsin
 - **Kısayol tekrarı** - Aynı kısayolu tekrarlayarak boyut döngüsü (ör. üçte birler arasında geçiş)
+- **Yığılmış pencereler (2.0)** - Aynı alana oturan pencereler arasında kısayolla geçiş; fare tuşlarını da kısayol olarak atayabilirsin
+- **Satır / sütun döşeme (2.0)** - Pencereleri ekranda satır veya sütunlar halinde diz
 - **Çoklu monitör** - Sonraki / önceki ekrana taşıma; isteğe bağlı monitörler arası gezinme
 - **Ekstra eylemler** - Yalnızca yüksekliği maximize et, neredeyse tam ekran, kenara taşı (boyut değiştirmeden)
 - **Uygulama yok sayma** - Belirli uygulamada kısayolları geçici olarak devre dışı bırak
@@ -53,7 +55,7 @@ brew upgrade --cask rectangle
 3. `Rectangle.app` dosyasını **Applications** klasörüne sürükle
 4. Gatekeeper uyarısı çıkarsa: Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç
 
-> macOS 10.13–10.14 için son desteklenen sürüm [v0.73](https://github.com/rxhanson/Rectangle/releases/tag/v0.73)'tür.
+> Rectangle 2.x macOS 14 ve üstünü destekler. macOS 10.15–13 için son sürüm [v1.100](https://github.com/rxhanson/Rectangle/releases/tag/v1.100), macOS 10.13–10.14 için [v0.73](https://github.com/rxhanson/Rectangle/releases/tag/v0.73)'tür.
 
 ---
 
@@ -62,7 +64,7 @@ brew upgrade --cask rectangle
 1. **Erişilebilirlik izni (zorunlu):** Rectangle pencere boyutlandırmak için bu izne ihtiyaç duyar → Sistem Ayarları → Gizlilik ve Güvenlik → **Erişilebilirlik** → Rectangle'ı etkinleştir
 2. **İlk çalıştırma sihirbazı:** Spectacle alışkanlığın varsa Spectacle varsayılan kısayollarını seç; yoksa Rectangle varsayılanlarıyla devam et
 3. **Girişte başlat:** Rectangle menüsünden veya Sistem Ayarları → Genel → Giriş Öğeleri ile oturum açılışında başlat
-4. **Snap sürükleme:** **Preferences → General** → **Snap windows by dragging** - Windows/Linux alışkanlığı için açık bırak; Notification Center donması yaşarsan kapat (aşağıdaki Bilinen Sorunlar)
+4. **Snap sürükleme:** Rectangle Ayarları (Settings) içindeki **Snap windows by dragging** - Windows/Linux alışkanlığı için açık bırak; Notification Center donması yaşarsan kapat (aşağıdaki Bilinen Sorunlar)
 5. **Monitörler arası gezinme:** Çoklu ekran kullanıyorsan **Allow windows to traverse across displays on subsequent left or right executions** seçeneğini değerlendir
 6. **Çakışan uygulamalar:** Xcode, Terminal veya oyun gibi aynı kısayolları kullanan uygulamalar için menüden **Ignore app** ile Rectangle kısayollarını o uygulamada devre dışı bırak
 
@@ -101,11 +103,11 @@ Dikey (portrait) monitörlerde üçte birler ekran yönüne göre uyarlanır.
 
 ### Özel kısayol ekleme
 
-**Preferences → General** sekmesinin altındaki **…** düğmesinden **Extra Shortcuts** bölümüne ek boyut/konum tanımlayabilirsin.
+Settings → **Shortcuts** sekmesinin altındaki **⋯** bölümünü aç; **Extra** kısmına ek boyut/konum tanımlayabilirsin.
 
 ### Klavye kısayolları (Spectacle varsayılanları)
 
-İlk kurulumda Spectacle seçtiysen tipik kısayollar aşağıdadır; tümü **Preferences → Shortcuts** sekmesinden özelleştirilebilir.
+İlk kurulumda Spectacle seçtiysen tipik kısayollar aşağıdadır; tümü Settings → **Shortcuts** sekmesinden özelleştirilebilir.
 
 | Kısayol | İşlev |
 | ------- | ----- |
@@ -169,7 +171,7 @@ Kullanılabilir eylem adları için [GitHub README](https://github.com/rxhanson/
 
 ## 📝 Notlar
 
-> Rectangle, Mac'te pencere düzenini klavye ve fareyle hızlı yönetmek isteyenler için en olgun ücretsiz seçeneklerden biridir. Spectacle'dan geçiş neredeyse sorunsuzdur; Dock önizlemesi veya uygulama geçişi arayanlar [DockDoor](DockDoor.md) veya [AltTab](AltTab.md) ile birlikte kullanabilir. Yapılandırma `~/Library/Preferences/com.knollsoft.Rectangle.plist` ve JSON dışa aktarımı ile yedeklenebilir; v0.44+ sürümlerde Preferences penceresinden import/export düğmeleri mevcuttur.
+> Rectangle, Mac'te pencere düzenini klavye ve fareyle hızlı yönetmek isteyenler için en olgun ücretsiz seçeneklerden biridir. Spectacle'dan geçiş neredeyse sorunsuzdur; Dock önizlemesi veya uygulama geçişi arayanlar [DockDoor](DockDoor.md) veya [AltTab](AltTab.md) ile birlikte kullanabilir. Yapılandırma `~/Library/Preferences/com.knollsoft.Rectangle.plist` ve JSON dışa aktarımı ile yedeklenebilir; Settings penceresinin **App Settings** sekmesinde import/export düğmeleri bulunur (v0.44+).
 
 ---
 
@@ -189,4 +191,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-18*
+*Son güncelleme: 2026-11-29*

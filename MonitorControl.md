@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Harici monitörlerin parlaklık, ses ve kontrastını Mac klavye tuşları veya menü çubuğu kaydırıcılarıyla yerleşik Apple ekranı gibi kontrol eden ücretsiz, açık kaynaklı bir ekran yönetim aracı.
 
-v4.3.3 · macOS 10.15+ (Apple Silicon / Intel) · MIT / açık kaynak · Ekran yönetimi
+v4.4.0 · macOS 10.15+ (Apple Silicon / Intel) · MIT / açık kaynak · Ekran yönetimi
 
 ---
 
@@ -43,13 +43,14 @@ brew install --cask monitorcontrol
 3. `MonitorControl.app` dosyasını **Applications** klasörüne taşı
 4. Gatekeeper uyarısı çıkarsa: Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç
 
-> ⚠️ **v4.2.0** macOS Sequoia/Tahoe'de bazı yapılandırmalarda çökebilir ve otomatik güncellenmez. **v4.3.3 veya üzeri** kullan.
+> ⚠️ **v4.2.0** macOS Sequoia/Tahoe'de bazı yapılandırmalarda çökebilir ve otomatik güncellenmez. **v4.3.3 veya üzeri** kullan; macOS 27 Golden Gate için **v4.4.0 veya üzeri** gerekir.
 
 **macOS uyumluluğu:**
 
 | MonitorControl | macOS |
 | -------------- | ----- |
-| v4.3.3+ | Sequoia, Tahoe 26 *(gerekli)* |
+| v4.4.0+ | macOS 27 Golden Gate, Tahoe 26 *(27 için gerekli)* |
+| v4.3.3+ | Sequoia, Tahoe 26 |
 | v4.0.0 | Catalina 10.15+ *(Big Sur+ tam işlev)* |
 | v3.1.1 | Mojave 10.14 |
 | v2.1.0 | Sierra 10.12 |
@@ -65,7 +66,7 @@ brew install --cask monitorcontrol
 5. **Klavye:** Settings → **Keyboard** - Apple medya tuşlarını varsayılan kullanır; istersen özel kısayol tanımla
 6. **BetterDisplay çakışması:** İki uygulama da DDC kullanıyorsa birinde DDC'yi kapat veya yalnızca birini aktif tut ([BetterDisplay.md](BetterDisplay.md))
 
-> 💡 Sequoia/Tahoe için **v4.3.3+** şart. Tahoe'da Control Center OSD görünür ancak yüzde değeri güncellenmeyebilir - bilinen sınırlama.
+> 💡 Sequoia/Tahoe için **v4.3.3+** şart. v4.4.0 geleneksel OSD'yi macOS 26 ve 27 için geri getirdi; yine de resmi README, Tahoe'da Control Center OSD'sinde yüzde değerinin görünmeyebileceğini belirtiyor - bilinen sınırlama.
 
 ---
 
@@ -108,7 +109,7 @@ brew install --cask monitorcontrol
 | DisplayLink dock üzerinden DDC yok | Mac'te DisplayLink DDC iletmiyor | Yalnızca yazılımsal karartma mümkün |
 | Klavye tuşları çalışmıyor | Erişilebilirlik izni yok | Sistem Ayarları → Erişilebilirlik → MonitorControl açık olsun |
 | v4.2.0 çöküyor (Sequoia/Tahoe) | Bilinen sürüm hatası | **v4.3.3+**'a manuel güncelle |
-| OSD yüzdesi görünmüyor (Tahoe) | macOS Tahoe sınırlaması | Bilinen sınırlama; kaydırıcı ve klavye yine çalışır |
+| OSD yüzdesi görünmüyor (Tahoe) | macOS Tahoe sınırlaması | **v4.4.0+**'a güncelle (geleneksel OSD geri geldi); sorun sürerse kaydırıcı ve klavye yine çalışır |
 | BetterDisplay ile çakışma | İki uygulama aynı DDC kanalını kullanıyor | Bir uygulamada DDC'yi kapat |
 | EIZO vb. monitörlerde DDC yok | Özel protokol (MCCS/USB) | Yalnızca yazılımsal karartma |
 
@@ -148,4 +149,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-17*
+*Son güncelleme: 2026-11-29*

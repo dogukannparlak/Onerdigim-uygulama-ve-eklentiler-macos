@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** macOS sistem dosyalarını doğrulayan, bakım ve temizlik işlemlerini grafik arayüzden yöneten; Finder, Dock ve Safari ayarlarını düzenleyen ücretsiz çok işlevli sistem aracı.
 
-v5.0.1 (Tahoe 26) · macOS sürümüne özel sürüm gerekir · Ücretsiz · Sistem / Bakım
+v5.0.6 (Tahoe 26) / v5.1.2 (macOS 27) · macOS sürümüne özel sürüm gerekir · Ücretsiz · Sistem / Bakım
 
 ---
 
@@ -48,7 +48,7 @@ brew upgrade --cask onyx
 
 1. [titanium-software.fr/en/onyx.html](https://www.titanium-software.fr/en/onyx.html) adresine git
 2. **Mac'inin macOS ana sürümüne uygun** OnyX sürümünü indir - yanlış sürümü kullanma
-3. `.zip` arşivini aç ve `OnyX.app` dosyasını **Applications** klasörüne taşı
+3. İndirilen dosyayı aç ve `OnyX.app` dosyasını **Applications** klasörüne taşı
 4. Gatekeeper uyarısı çıkarsa: Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç
 
 > ⚠️ **Kritik:** Her macOS ana sürümü için ayrı OnyX vardır. Eski macOS için eski OnyX indirilebilir; Titanium Software artık eski sürümleri güncellemez.
@@ -57,8 +57,8 @@ brew upgrade --cask onyx
 
 | macOS | OnyX sürümü | Not |
 | ----- | ----------- | --- |
-| Tahoe 26 | **5.0.1** | Güncel; Homebrew varsayılanı |
-| Golden Gate 27 | 5.1.0 beta | Yalnızca Apple Silicon; beta |
+| Golden Gate 27 | **5.1.2** | Yalnızca Apple Silicon |
+| Tahoe 26 | **5.0.6** | Intel ve Apple Silicon |
 | Sequoia 15 | 4.8.5 | Eski sürüm; güncelleme yok |
 | Sonoma 14 | 4.6.2 | Eski sürüm |
 | Ventura 13 | 4.4.7 | Eski sürüm |
@@ -240,4 +240,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-18*
+*Son güncelleme: 2026-11-29*

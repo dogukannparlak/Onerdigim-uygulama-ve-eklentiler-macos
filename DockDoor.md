@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** macOS'un yerleşik Dock'una canlı pencere önizlemeleri, Windows tarzı `Option + Tab` geçişi ve klavye/fare ile pencere kontrolleri ekleyen ücretsiz, açık kaynaklı bir pencere yönetim aracı.
 
-v1.39.3 · macOS 13 Ventura+ (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Pencere yönetimi
+v1.42.5 · macOS 13 Ventura+ (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Pencere yönetimi
 
 ---
 
@@ -216,4 +216,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-17*
+*Son güncelleme: 2026-11-29*

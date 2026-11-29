@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** macOS'ta Windows tarzı pencere geçişi sağlayan, açık kaynaklı ve ücretsiz bir pencere yöneticisi.
 
-v11.3 · macOS 10.13+ (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Pencere yönetimi
+v11.10.2 · macOS 12+ (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Pencere yönetimi
 
 ---
 
@@ -127,7 +127,7 @@ AltTab çalışırken Terminal'den:
 
 ## 📝 Notlar
 
-> AltTab tamamen ücretsiz ve açık kaynaklıdır ([GPL-3.0](https://github.com/lwouis/alt-tab-macos/blob/master/LICENCE.md)). Pro sürüm; arama, ek görünüm stilleri, otomatik boyutlandırma ve birden fazla bağımsız kısayol gibi ileri özellikler ekler - bu rehber yalnızca ücretsiz sürümü kapsar. Günlük pencere geçişi için ücretsiz sürüm çoğu kullanıcıya fazlasıyla yeterlidir.
+> AltTab açık kaynaklıdır ve çekirdek özellikleri ücretsizdir ([GPL-3.0](https://github.com/lwouis/alt-tab-macos/blob/master/LICENCE.md)). [Pro sürüm](https://alt-tab.app/pro) (14 gün ücretsiz denenebilir); arama, ek görünüm stilleri, otomatik boyutlandırma ve birden fazla bağımsız kısayol gibi ileri özellikler ekler - bu rehber yalnızca ücretsiz sürümü kapsar. Günlük pencere geçişi için ücretsiz sürüm çoğu kullanıcıya fazlasıyla yeterlidir.
 
 ---
 
@@ -147,4 +147,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-17*
+*Son güncelleme: 2026-11-29*

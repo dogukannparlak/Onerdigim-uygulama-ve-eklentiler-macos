@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Mac'te ekran çözünürlüğü, HiDPI ölçekleme, XDR/HDR parlaklık, DDC kontrolü, sanal ekranlar ve çoklu monitör yönetimini menü çubuğundan sunan kapsamlı bir ekran yönetim aracı.
 
-v4.3.4 · macOS Ventura 13.2+ / Sonoma / Sequoia / Tahoe (Apple Silicon / Intel) · Freemium (Free + Pro) · Ekran yönetimi
+v5.3.3 · macOS 26.3+ (Ventura 13.2 - Sequoia için v4.3.7) (Apple Silicon / Intel) · Freemium (Free + Pro) · Ekran yönetimi
 
 ---
 
@@ -62,7 +62,7 @@ BetterDisplay, sistem çözünürlüğünden **daha yüksek bir sanal çözünü
 - **Komut satırı ve entegrasyon** - `betterdisplaycli`, özel URL şeması, HTTP ve bildirimler
 - **Gelişmiş düzen yönetimi** - Anchor noktalarıyla layout protection, ayna yapılandırması
 
-> Pro lisansı kalıcıdır (abonelik değil): **$21.99 / €19.99** - en az bir yıl ücretsiz güncelleme dahil. İş kullanımında deneme sonrası lisans gerekir.
+> Pro lisansı kalıcıdır (abonelik değil): **$21.99 / €19.99** (fiyat ve vergi ülkeye göre değişebilir) - yeni alımlarda en az 2 yıl ücretsiz güncelleme dahil. İş kullanımında deneme sonrası lisans gerekir.
 
 ---
 
@@ -76,12 +76,14 @@ brew install --cask betterdisplay
 
 > Homebrew yüklü değilse: [brew.sh](https://brew.sh) adresindeki komutu Terminal'de çalıştır.
 
+Homebrew cask güncel v5.x sürümünü kurar; v5 macOS 26.3 ve üstünü ister. Sequoia, Sonoma veya Ventura kullanıyorsan aşağıdaki Yöntem 2'den v4.3.7'yi indir.
+
 Kurulum sonrası CLI aracı `betterdisplaycli` komutu olarak da kullanılabilir.
 
 ### Yöntem 2: Resmi İndirme
 
 1. [betterdisplay.pro](https://betterdisplay.pro/) adresine git
-2. **Download** ile güncel **v4.x** sürümünü indir (.dmg)
+2. **Download** ile macOS sürümüne uygun sürümü indir (.dmg; aşağıdaki tabloya bak)
 3. BetterDisplay'i **Applications** klasörüne sürükle
 4. Gatekeeper uyarısı çıkarsa: Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç
 
@@ -89,9 +91,12 @@ Kurulum sonrası CLI aracı `betterdisplaycli` komutu olarak da kullanılabilir.
 
 | macOS | Önerilen sürüm |
 | ----- | -------------- |
-| Tahoe 26, Sequoia, Sonoma, Ventura 13.2+ | v4.x (güncel) |
+| macOS 27 Golden Gate, Tahoe 26 (26.3+) | v5.x (güncel) |
+| Sequoia, Sonoma, Ventura 13.2+ | v4.3.7 |
 | Monterey | v2.3.9 |
 | Mojave, Catalina, Big Sur | v1.4.15 |
+
+> v5, Pro lisansı 1 Ocak 2025 ve sonrasında alınanlar için ücretsiz yükseltmedir; daha eski lisans yeni kurulumda v5'i etkinleştirmez ([v5 yükseltme SSS](https://betterdisplay.pro/guide/licensing/v5-upgrade-faq/)).
 
 ---
 
@@ -251,4 +256,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-17*
+*Son güncelleme: 2026-11-29*

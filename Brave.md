@@ -502,14 +502,17 @@ Brave Shields ile birlikte hangi eklentilerin çalışacağını ve tarayıcı d
 
 #### Manifest V2 uzantıları
 
-Chrome Web Store Manifest V2'yi kaldırsa bile Brave seçili MV2 eklentilerini kendi sunucularında barındırır. İçerik Brave tarafından denetlenmez; resmi eklenti sayfasından bilgi al.
+Chrome Web Store kalan tüm Manifest V2 (MV2) eklentilerini 31 Ağustos 2026'da kaldırdı; uBlock Origin'in resmi README'si de Chromium için Web Store sürümünü "Removed" olarak işaretliyor. Brave, [resmi blog yazısına](https://brave.com/blog/brave-shields-manifest-v3/) göre dört MV2 eklentisini (uBlock Origin, uMatrix, NoScript, AdGuard) kendi sunucularında barındırır. Bu sürümler Web Store'dakilerden bağımsızdır ve ayrıca indirilir; Brave bu desteği "elinden geldiğince" (best-effort) sunduğunu, eklenti eskirse kaldırabileceğini belirtiyor. İçerik Brave tarafından denetlenmez; sürüm notları için eklentinin kendi sayfasına bak.
 
 **uBlock Origin (tam sürüm) kurulumu:**
 
-1. `brave://settings/extensions/v2` adresine git
-2. **uBlock Origin'i etkinleştir** anahtarını aç
-3. Gerekirse [Chrome Web Store - uBlock Origin](https://chromewebstore.google.com/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm) üzerinden kurulumu tamamla
+1. `brave://settings/extensions/v2` adresine git (Ayarlar → Eklentiler → Manifest V2)
+2. **uBlock Origin'i etkinleştir** anahtarını aç; eklenti Brave'in sunucusundan inip kurulur
+3. Web Store'dan kurulum yapma: uBlock Origin'in Web Store sayfası artık kurulum sunmuyor
 
+> Brave, daha önce Web Store'dan kurulmuş bilinen MV2 eklentilerini Brave'in barındırdığı eşdeğerleriyle değiştirir (Brave sürüm notları). Eklentiyi açıp kapatmak istediğinde de aynı sayfayı kullan.
+
+> Alternatif olarak MV3 tabanlı [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home) mevcuttur; MV3 sınırları nedeniyle tam uBlock Origin'den daha az esnektir.
 
 | Eklenti           | Önerilen | Açıklama                                                                                                               |
 | ----------------- | -------- | ---------------------------------------------------------------------------------------------------------------------- |
@@ -647,4 +650,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-18*
+*Son güncelleme: 2026-11-29*

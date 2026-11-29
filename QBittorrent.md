@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Reklamsız, açık kaynak BitTorrent istemcisi; torrent ve magnet linkleriyle dosya indirmeni sağlar.
 
-Güncel · macOS (Apple Silicon / Intel) · Ücretsiz / açık kaynak · İndirme
+v5.2.3 · macOS 13+ (Apple Silicon / Intel) · Ücretsiz / açık kaynak · İndirme
 
 ---
 
@@ -23,18 +23,12 @@ qBittorrent, dosyaları merkezi sunucudan değil diğer kullanıcılardan (P2P) 
 
 ## 📥 İndirme ve Kurulum
 
-### Yöntem 1: Homebrew (Önerilen)
+> ⚠️ Homebrew'daki `qbittorrent` cask'i 2026-09-01'de Gatekeeper denetiminden geçmediği için devre dışı bırakıldı (`brew info --cask qbittorrent`); `brew install --cask qbittorrent` artık çalışmaz. Resmi siteden indir. Ayrıca indirme sayfası macOS sürümünün, aktif macOS geliştiricisi olmadığı için "zor desteklendiğini" belirtiyor.
 
-```bash
-brew install --cask qbittorrent
-```
-
-> Homebrew yüklü değilse: [brew.sh](https://brew.sh) adresindeki komutu Terminal'de çalıştır.
-
-### Yöntem 2: Resmi İndirme
+### Resmi İndirme
 
 1. [qbittorrent.org/download](https://www.qbittorrent.org/download) adresine git
-2. macOS sürümünü indir (.dmg)
+2. macOS için **.dmg** dosyasını indir (macOS 13+; sitede iki DMG seçeneği var: libtorrent 1.2.x veya 2.0.x tabanlı - ayrıntı için sayfaya bak)
 3. Uygulamayı **Applications** klasörüne sürükle
 4. Gatekeeper uyarısı çıkarsa aşağıdaki **"Resmi uygulama değil" uyarısı** bölümüne bak
 
@@ -111,7 +105,6 @@ macOS ilk açılışta *"qBittorrent açılamıyor çünkü geliştirici doğrul
 - 🌐 [Resmi Web Sitesi](https://www.qbittorrent.org/)
 - 💾 [GitHub Sayfası](https://github.com/qbittorrent/qBittorrent)
 - 📖 [Wiki / SSS](https://github.com/qbittorrent/qBittorrent/wiki)
-- 📦 [Homebrew Cask](https://formulae.brew.sh/cask/qbittorrent)
 
 ---
 
@@ -137,4 +130,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-17*
+*Son güncelleme: 2026-11-29*

@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** 200'den fazla arşiv formatını açan, sıkıştıran ve şifreleyen; WinRAR/WinZip alternatifi ücretsiz, açık kaynaklı çapraz platform arşiv yöneticisi.
 
-v11.1.0 · macOS 11+ (Apple Silicon / Intel) · LGPL-3.0 / açık kaynak · Arşiv / dosya yönetimi
+v11.4.0 · macOS 11+ (Apple Silicon / Intel) · LGPL-3.0 / açık kaynak · Arşiv / dosya yönetimi
 
 ---
 
@@ -176,4 +176,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-18*
+*Son güncelleme: 2026-11-29*

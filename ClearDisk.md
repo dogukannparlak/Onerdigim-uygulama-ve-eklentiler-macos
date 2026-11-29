@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Geliştirici önbelleklerini (Xcode, Homebrew, npm, Docker, Cursor vb.) menü çubuğundan tarayıp güvenli şekilde temizleyen; risk seviyeleri ve Çöp Kutusu'na taşıma ile disk alanı kazandıran ücretsiz, açık kaynaklı araç.
 
-v1.7.1 · macOS 14+ · Apple Silicon · MIT / açık kaynak · Disk / geliştirici araçları
+v2.3.2 · macOS 14+ · Apple Silicon / Intel · MIT / açık kaynak · Disk / geliştirici araçları
 
 ---
 
@@ -12,14 +12,14 @@ Aktif geliştirme yapan bir Mac'te Xcode DerivedData, Homebrew cache, `node_modu
 
 Menü çubuğunda disk kullanımını gösterir; %80 / %90 eşiklerinde renk değiştirir ve temizlenebilir alanı bildirir. Silinen dosyalar doğrudan yok edilmez - **Çöp Kutusu'na taşınır**; geri almak mümkündür. Ağ erişimi, telemetri ve analitik yoktur; kaynak kodu açıktır. Genel amaçlı temizlik için Mac Sai veya OnyX; uygulama kaldırma için [AppCleaner](AppCleaner.md) ile birlikte düşün.
 
-> Şu an **Apple Silicon** ve **macOS 14+** desteklenir. Intel Mac desteği gelecek sürümlerde planlanıyor olabilir.
+> **macOS 14+** gerekir; sürümler hem Apple Silicon hem Intel için evrensel (universal) derlenir.
 
 ---
 
 ## ✨ Öne Çıkan Özellikler
 
-- **63 geliştirici önbelleği** - Xcode (DerivedData, Archives, Simulators…), Swift PM, CocoaPods, Homebrew, npm/Yarn/pnpm/Bun/Deno, pip/UV/Conda, Gradle/Maven, Docker, Go, Cargo, JetBrains, VS Code / **Cursor**, AI araçları (Claude, Ollama, HuggingFace…), Playwright, Unity/Godot ve daha fazlası
-- **Proje tarayıcısı** - Eski `node_modules`, `target/`, `.build/`, `build/`, `vendor/` klasörlerini 11 proje tipinde bulur
+- **79 geliştirici önbelleği** - Xcode (DerivedData, Archives, Simulators…), Swift PM, CocoaPods, Homebrew, npm/Yarn/pnpm/Bun/Deno, pip/UV/Conda, Gradle/Maven, Docker, Go, Cargo, JetBrains, VS Code / **Cursor**, AI araçları (Claude, Ollama, HuggingFace…), Playwright, Unity/Godot ve daha fazlası
+- **Proje tarayıcısı** - Eski `node_modules`, `target/`, `.build/`, `build/`, `vendor/` klasörlerini 23 proje tipinde bulur
 - **Risk seviyeleri** - 🟢 Güvenli (komutla yeniden oluşur), 🟡 Dikkat (büyük yeniden indirme), 🔴 Riskli (geri dönüşü zor veri)
 - **Önbellek açıklamaları** - Her kategori ne işe yaradığını ve silince ne olacağını Türkçe/İngilizce açıklar
 - **DerivedData dökümü** - Hangi projenin ne kadar yer kapladığını proje adıyla gösterir
@@ -29,7 +29,7 @@ Menü çubuğunda disk kullanımını gösterir; %80 / %90 eşiklerinde renk de�
 - **Akıllı öneriler** - Yaşa dayalı temizlik tavsiyeleri (ör. 90 gündür kullanılmayan)
 - **Xcode uyarısı** - Xcode açıkken ilgili önbellekleri temizlemeye çalışınca uyarır
 - **Güvenli silme** - Kalıcı silme yok; her şey önce Çöp Kutusu'na gider
-- **Gizlilik** - Sıfır ağ erişimi, telemetri yok; ~590 KB, harici bağımlılık yok
+- **Gizlilik** - Telemetri yok; ağ erişimi yalnızca imzalı güncelleme denetimi (GitHub Releases) içindir
 
 ---
 
@@ -37,10 +37,11 @@ Menü çubuğunda disk kullanımını gösterir; %80 / %90 eşiklerinde renk de�
 
 ### Yöntem 1: Homebrew (Önerilen)
 
-ClearDisk özel bir tap gerektirir:
+ClearDisk özel bir tap gerektirir; güncel Homebrew resmi olmayan tap'lerden cask yüklemeyi `brew trust` ile onaylamanı ister ([Tap Trust](https://docs.brew.sh/Tap-Trust)):
 
 ```bash
 brew tap bysiber/cleardisk
+brew trust bysiber/cleardisk
 brew install --cask cleardisk
 ```
 
@@ -57,7 +58,7 @@ brew upgrade --cask cleardisk
 
 1. [GitHub Releases](https://github.com/bysiber/cleardisk/releases/latest) sayfasından `.dmg` indir
 2. ClearDisk'i **Applications** klasörüne sürükle
-3. **İlk açılış (notarize edilmemiş):** Uygulama engellenirse Sistem Ayarları → Gizlilik ve Güvenlik → **Yine de Aç**
+3. Sürümler Developer ID ile imzalı ve Apple tarafından notarize edilmiştir; yine de engellenirse Sistem Ayarları → Gizlilik ve Güvenlik → **Yine de Aç**
 4. GUI işe yaramazsa Terminal'de:
 
 ```bash
@@ -181,7 +182,7 @@ Hero alanındaki **XXX MB safe** yalnızca 🟢 güvenli önbelleklerin toplamı
 ~/Documents   ~/Developer   ~/Projects   ~/Code   ~/Desktop
 ```
 
-3. Bulunan artıklar listelenir - `node_modules`, `target/`, `.build/`, `build/`, `vendor/` vb. (11 proje tipi: Node.js, Rust, Swift, Go, Gradle, Maven, PHP, Ruby, Flutter, CMake)
+3. Bulunan artıklar listelenir - `node_modules`, `target/`, `.build/`, `build/`, `vendor/` vb. (23 proje tipi; Node.js, Python, Rust, Swift, Go, Gradle, Maven, PHP, Ruby, Flutter, CMake vb.)
 4. Artık bulunamazsa **No stale project artifacts found** mesajı görünür; tarama yolları altında listelenir
 5. Silmeden önce projenin hâlâ gerekli olup olmadığını kontrol et; temizlenen dosyalar **Çöp Kutusu'na** gider
 
@@ -230,8 +231,8 @@ Xcode DerivedData listelendiğinde hangi uygulamanın ne kadar yer kapladığın
 
 | Sorun | Neden Olur | Çözüm |
 | ----- | ---------- | ----- |
-| Uygulama açılmıyor / Gatekeeper engeli | Notarize edilmemiş | Sistem Ayarları → **Yine de Aç** veya `xattr -cr /Applications/ClearDisk.app` |
-| Intel Mac'te çalışmıyor | Şu an yalnızca Apple Silicon | Intel desteği gelene kadar alternatif araçlar (DevCleaner, `brew cleanup`) |
+| Uygulama açılmıyor / Gatekeeper engeli | İndirme karantinası | Sistem Ayarları → **Yine de Aç** veya `xattr -cr /Applications/ClearDisk.app` |
+| Intel Mac'te çalışmıyor | macOS 14'ten eski sistem | macOS 14+ gerekir; eski sistemlerde alternatif araçlar (DevCleaner, `brew cleanup`) |
 | Xcode temizliği beklenmedik davranış | Xcode açıkken cache kilitli | Xcode'u kapat, ClearDisk uyarısını dikkate al |
 | Docker verisi kayboldu | 🔴 Riskli Docker önbelleği temizlendi | Çöp Kutusu'ndan geri yükle; Docker temizliğinde risk etiketini oku |
 | Temizlik sonrası yavaş build | DerivedData / paket cache silindi | Normal - ilk build yeniden indirir ve oluşturur |
@@ -276,4 +277,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-18*
+*Son güncelleme: 2026-11-29*

@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Klavye odaklı genişletilebilir başlatıcı; uygulama açma, pano geçmişi, dosya arama, pencere yönetimi, snippet'ler ve binlerce eklentiyle macOS iş akışını tek merkezden yönetmeni sağlar.
 
-v1.104.19 · macOS 13+ (Apple Silicon / Intel) · Freemium · Üretkenlik / başlatıcı
+v2.14 · macOS Tahoe 26+ ve Apple Silicon (eski sürüm için V1) · Freemium · Üretkenlik / başlatıcı
 
 ---
 
@@ -10,9 +10,11 @@ v1.104.19 · macOS 13+ (Apple Silicon / Intel) · Freemium · Üretkenlik / baş
 
 **Raycast**, Spotlight ve Alfred tarzı başlatıcıların ötesine geçen, yerleşik araçlar ve topluluk eklentileriyle genişleyen bir üretkenlik platformudur. Uygulama açmaktan pano geçmişine, hesap makinesinden pencere yönetimine kadar birçok işi klavyeden yapmanı sağlar; [Extension Store](https://www.raycast.com/store) üzerinden Spotify, Homebrew, Google Translate, GitHub ve daha yüzlerce entegrasyon eklenebilir.
 
-Temel özellikler **ücretsiz ve kalıcı** olarak kullanılabilir; ancak Raycast tamamen ücretsiz bir uygulama değildir. **Raycast Pro** aboneliği yapay zeka, sınırsız pano geçmişi, bulut senkronizasyonu, sınırsız notlar ve özel temalar gibi gelişmiş özellikleri açar. Ücretsiz planda pano geçmişi **3 ay**, Raycast Notes **5 not** ile sınırlıdır. Ayrıntılı plan karşılaştırması aşağıdaki bölümde ve [resmi fiyatlandırma sayfasında](https://www.raycast.com/pricing) yer alır.
+Temel özellikler **ücretsiz ve kalıcı** olarak kullanılabilir; ancak Raycast tamamen ücretsiz bir uygulama değildir. **Raycast Pro** aboneliği yapay zeka, sınırsız pano geçmişi, bulut senkronizasyonu ve özel temalar gibi gelişmiş özellikleri açar. Ücretsiz planda pano geçmişi **3 ay** ile sınırlıdır. Ayrıntılı plan karşılaştırması aşağıdaki bölümde ve [resmi fiyatlandırma sayfasında](https://www.raycast.com/pricing) yer alır.
 
-Windows (beta) ve iOS sürümleri de mevcuttur; aynı hesapla platformlar arası Pro avantajları paylaşılır. İlk keşfedildiğinde yalnızca Mac'teydi; günümüzde Windows beta ve iOS da var, ancak en olgun deneyim hâlâ macOS'tadır.
+Windows ve iOS sürümleri de mevcuttur; aynı hesapla platformlar arası Pro avantajları paylaşılır. İlk çıktığında yalnızca Mac'teydi.
+
+> **Sistem gereksinimi:** Raycast 2.x resmi sitede "macOS Tahoe ve Apple Silicon gerekli" olarak belirtilir (Homebrew cask'i de yalnızca Apple Silicon kurar). Daha eski macOS veya Intel Mac için sitede ayrı bir **V1** indirme seçeneği bulunur; V1'in kesin gereksinimini doğrulayamadım, indirmeden önce resmi sayfaya bak.
 
 > 📺 Bu rehberdeki birçok kullanım örneği **Yusuf İpekin**'in [Raycast inceleme videosundan](https://www.youtube.com/watch?v=t9MxhQyuipw&t=11s) esinlenmiştir; fiyatlandırma ve limit bilgileri resmi kaynaklara göre güncellenmiştir.
 
@@ -26,15 +28,15 @@ Windows (beta) ve iOS sürümleri de mevcuttur; aynı hesapla platformlar arası
 | Pano geçmişi, snippet, quicklink, pencere yönetimi | ✓ (temel) | ✓ |
 | Extension Store ve geliştirici araçları | ✓ | ✓ |
 | Pano geçmişi süresi | 3 ay | Sınırsız |
-| Raycast Notes | 5 not | Sınırsız |
-| Raycast AI | 50 mesaj deneme + BYOK / Ollama | Tam erişim |
+| Raycast Notes | ✓ | ✓ |
+| Raycast AI (Quick AI, AI Chat, Agents vb.) | - | ✓ (aylık AI kredisiyle) |
 | Bulut senkronizasyonu (Mac, iOS, Windows) | - | ✓ |
-| Özel temalar, Translator | - | ✓ |
-| Özel pencere yönetimi komutları | En fazla 5 | Sınırsız |
+| Özel temalar, Translator, Dictation, Raycast MCP | - | ✓ |
+| Özel pencere yönetimi komutları | - | ✓ |
 
-**Fiyatlandırma (bireysel Pro):** Aylık **$10/ay** veya yıllık faturalamada **$8/ay** (%20 indirim). Yeni kullanıcılar **14 gün ücretsiz deneme** alır. Doğrulanmış öğrenciler için Pro'da **%50 indirim** uygulanır. **Advanced AI** eklentisi Pro'ya ek olarak ayrı ücretlendirilir.
+**Fiyatlandırma (bireysel):** Pro aylık **$10/ay** veya yıllık **$96/yıl**; üst planlar Plus **$20/ay** ve Max **$50/ay** (resmi fiyatlandırma sayfası). Her plan aylık AI kredisi içerir (Pro 500, Plus 3.000, Max 7.500); en üst düzey AI modelleri Plus ve Max ile açılır. Uygun yeni hesaplar ücretsiz Pro denemesi alabilir. Doğrulanmış öğrenciler için Pro'da **%50 indirim** uygulanır.
 
-> Bu rehber hem ücretsiz planda kullanılabilen hem de Pro'ya özel özellikleri ayırarak anlatır. "Tamamen ücretsiz" ifadesi yanıltıcıdır; günlük kullanım için ücretsiz plan geniş olsa da AI, sınırsız pano, bulut senkronizasyonu ve sınırsız notlar Pro gerektirir.
+> Bu rehber hem ücretsiz planda kullanılabilen hem de Pro'ya özel özellikleri ayırarak anlatır. "Tamamen ücretsiz" ifadesi yanıltıcıdır; günlük kullanım için ücretsiz plan geniş olsa da AI, sınırsız pano ve bulut senkronizasyonu Pro gerektirir.
 
 ---
 
@@ -54,7 +56,7 @@ Windows (beta) ve iOS sürümleri de mevcuttur; aynı hesapla platformlar arası
 - **Renk seçici (Color Picker)** - Ekrandan renk alıp HEX/RGB kopyalama
 - **Extension Store** - Binlerce topluluk eklentisi (Homebrew, OCR, çeviri, GitHub vb.)
 - **Script Commands** - Shell, Python ve benzeri betikleri komut olarak çalıştırma
-- **Raycast Notes** - Hızlı not alma (**en fazla 5 not**)
+- **Raycast Notes** - Hızlı not alma
 - **Menü çubuğunu gizleme (Toggle Menu Bar)** - Kısayolla üst menü çubuğunu saklama
 - **Yazma pratiği (Start Typing Practice)** - Klavye hız pratiği
 
@@ -63,11 +65,9 @@ Windows (beta) ve iOS sürümleri de mevcuttur; aynı hesapla platformlar arası
 - **Raycast AI** - Entegre yapay zeka sohbeti ve komutları
 - **Sınırsız pano geçmişi** - Ayarlardan "unlimited" seçilebilir
 - **Bulut senkronizasyonu** - Snippet, quicklink, ayar ve notları cihazlar arası eşitleme
-- **Sınırsız Raycast Notes** - Markdown destekli notlar
 - **Translator** - Gelişmiş çeviri akışları
 - **Özel temalar** - Arayüz kişiselleştirme
 - **Sınırsız özel pencere yönetimi komutları**
-- **Gelişmiş hesap makinesi (Advanced Calculator)** - Spotlight'ın ötesinde ek hesap akışları
 
 ---
 
@@ -95,7 +95,7 @@ brew upgrade --cask raycast
 3. `Raycast.app` dosyasını **Applications** klasörüne sürükle
 4. Gatekeeper uyarısı çıkarsa: Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç
 
-> Windows beta ve iOS sürümleri için aynı sitedeki ilgili indirme bağlantılarını kullan.
+> Windows ve iOS sürümleri için aynı sitedeki ilgili indirme bağlantılarını kullan.
 
 ---
 
@@ -169,7 +169,7 @@ Veriler varsayılan olarak **yalnızca yerelde** tutulur; Raycast hesabı açmad
 2. Anlık sonuç görünür; Enter ile panoya kopyala veya devam et
 3. **Calculator History** komutuyla gün içinde yaptığın hesapları ve kur dönüşümlerini tarihli olarak geri çağır
 
-Spotlight da basit hesap yapar; Raycast'in farkı **geçmiş tutması**dır. Gelişmiş hesap akışları Pro kapsamındadır.
+Spotlight da basit hesap yapar; Raycast'in farkı **geçmiş tutması**dır.
 
 ### Takvim (My Schedule)
 
@@ -249,7 +249,6 @@ Varsayılan eklenti; global kısayol ata → ekrandan renk seç → HEX / RGB ot
 
 1. **Create Note** veya **Search Notes** komutunu kullan
 2. Markdown desteklenir - `#` başlık, `-` madde işaretleri çalışır
-3. Ücretsiz planda **en fazla 5 not**; limit aşıldığında Pro veya eski notları silme gerekir
 
 ### Menü çubuğunu gizleme
 
@@ -342,7 +341,6 @@ Videoda ve topluluk önerilerinde sık geçen eklentiler - tamamı Store'da aran
 | Pencere yönetimi çalışmıyor | Erişilebilirlik izni yok | Sistem Ayarları → Erişilebilirlik → Raycast'i etkinleştir; yeniden başlat |
 | Spotlight ile çakışma | Aynı kısayol | Raycast veya Spotlight kısayolunu değiştir |
 | Pro'da sınırsız pano yok | Varsayılan 3 ay limiti | Pro hesabıyla giriş yap → **Settings → Clipboard History → Unlimited** |
-| Not oluşturulamıyor | Ücretsiz 5 not limiti | Eski notları sil veya Pro'ya geç |
 | Eklenti kısayolu tepki vermiyor | Çakışan global kısayol | **Settings → Extensions** → ilgili eklentinin kısayolunu değiştir |
 | Rectangle / AltTab ile çakışma | Aynı pencere kısayolları | Bir aracın kısayollarını devre dışı bırak veya farklı kombinasyon ata |
 | Quicklink `{argument}` çalışmıyor | URL'de boşluk veya yanlış placeholder | `{argument}` ifadesini doğru konuma koy; kaydetmeden önce test et |
@@ -365,7 +363,7 @@ Videoda ve topluluk önerilerinde sık geçen eklentiler - tamamı Store'da aran
 
 ## 📝 Notlar
 
-> Raycast, Mac'te klavye odaklı çalışanlar için tek başına bir "mini işletim sistemi" gibi hissettiren en güçlü başlatıcılardan biridir. Ücretsiz plan günlük kullanım için oldukça geniştir; ancak yapay zeka, sınırsız pano, bulut senkronizasyonu ve sınırsız not isteyenler **Pro aboneliğine** ihtiyaç duyar. Pencere yönetimi ve pano için [Rectangle](Rectangle.md) ve [Maccy](Maccy.md) ile işlev örtüşmesi vardır - tek araca toplamak veya uzman araçlarla birlikte kullanmak kişisel tercihe bağlıdır. Windows'taki PowerToys veya Linux'taki KRunner/Ulauncher benzeri parçalı alternatifler vardır; Extension Store ekosistemi ve yerleşik araçların tek çatıda toplanması Raycast'i farklı konuma taşır. Store'da yüzlerce eklenti olduğu için herkesin ihtiyacına uygun bir komut mutlaka çıkar - düzenli tekrarlanan küçük işler (OCR, hash doğrulama, site araması, paket kurulumu) dakika kazandırır.
+> Raycast, Mac'te klavye odaklı çalışanlar için tek başına bir "mini işletim sistemi" gibi hissettiren en güçlü başlatıcılardan biridir. Ücretsiz plan günlük kullanım için oldukça geniştir; ancak yapay zeka, sınırsız pano ve bulut senkronizasyonu isteyenler **Pro aboneliğine** ihtiyaç duyar. Pencere yönetimi ve pano için [Rectangle](Rectangle.md) ve [Maccy](Maccy.md) ile işlev örtüşmesi vardır - tek araca toplamak veya uzman araçlarla birlikte kullanmak kişisel tercihe bağlıdır. Windows'taki PowerToys veya Linux'taki KRunner/Ulauncher benzeri parçalı alternatifler vardır; Extension Store ekosistemi ve yerleşik araçların tek çatıda toplanması Raycast'i farklı konuma taşır. Store'da yüzlerce eklenti olduğu için herkesin ihtiyacına uygun bir komut mutlaka çıkar - düzenli tekrarlanan küçük işler (OCR, hash doğrulama, site araması, paket kurulumu) dakika kazandırır.
 
 ---
 
@@ -385,4 +383,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-18*
+*Son güncelleme: 2026-11-29*

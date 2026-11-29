@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Menü çubuğu simgelerini gizleyip düzenleyen, notch'lu MacBook'larda ikinci bir bar sunan ve menü çubuğu görünümünü özelleştiren ücretsiz, açık kaynaklı menü çubuğu yöneticisi.
 
-v1.2.0 · macOS 26+ (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Menü çubuğu
+v2.1.0 · macOS 26 (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Menü çubuğu
 
 ---
 
@@ -12,7 +12,7 @@ v1.2.0 · macOS 26+ (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Menü 
 
 **Thaw**, [Ice](https://github.com/jordanbaird/Ice) projesinin aktif çatallanmış (fork) sürümüdür; simgeleri **gösterilen**, **gizli** ve **her zaman gizli** bölümlere ayırır, fareyle veya kısayolla geçici olarak açar, sürükle-bırak arayüzüyle düzenler ve isteğe bağlı **Thaw Bar** ile gizli simgeleri menü çubuğunun altında gösterir. Ücretli [Bartender](https://www.macbartender.com/) gibi araçlara alternatif olarak tamamen ücretsiz ve açık kaynaktır; Türkçe dahil geniş dil desteği vardır.
 
-> Resmi gereksinim **macOS 26+**'dır. Homebrew cask en az macOS 14 bildirir; en güncel özellikler ve uyumluluk için macOS 26 kullanman önerilir.
+> **Sürüm ve macOS eşleşmesi** ([resmi tablo](https://github.com/thaw-app/Thaw/blob/development/docs/VERSIONS.md)): macOS 26 → Thaw 2 (kararlı, `brew install --cask thaw`); macOS 27 → Thaw 3 (beta, `thaw@beta`); macOS 15 → Thaw 2.2 beta; macOS 14 → Thaw 1 (yalnızca GitHub Releases'tan). Bu rehber Thaw 2.1.0'ı anlatır.
 
 ---
 
@@ -28,8 +28,10 @@ v1.2.0 · macOS 26+ (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Menü 
 - **Profiller** - Farklı ekranlar veya kullanım senaryoları için menü çubuğu düzeni profilleri
 - **Görünüm özelleştirme** - Menü çubuğu renk tonu (düz/gradyan), gölge, kenarlık, özel şekiller; açık/koyu mod ayrı ayar
 - **Kısayollar** - Bölüm aç/kapa, arama paneli, Thaw Bar, uygulama menülerini gizle/göster
+- **Zen Modu ve Basit Mod** (2.1) - Tek kısayolla tüm bölümleri kapat; Ayarlar'ı tek sayfada göster
+- **Gruplar ve tetikleyiciler** (2.1) - İlişkili simgeleri birlikte taşı; pil, uygulama, ağ gibi olaylarda simgeleri otomatik taşı
 - **Türkçe arayüz** - Crowdin üzerinden yerelleştirilmiş
-- **Tamamen ücretsiz** - Açık kaynak ([GPL-3.0](https://github.com/stonerl/Thaw/blob/development/LICENSE))
+- **Tamamen ücretsiz** - Açık kaynak ([GPL-3.0](https://github.com/thaw-app/Thaw/blob/development/LICENSE))
 
 ---
 
@@ -48,18 +50,20 @@ brew update
 brew upgrade --cask thaw
 ```
 
-En güncel beta (veya stable - hangisi yeniyse):
+macOS 27 için Thaw 3 beta:
 
 ```bash
 brew install --cask thaw@beta
 ```
 
+> `thaw@beta` cask'i artık Thaw 3'tür ve macOS 27 gerektirir; macOS 26'da `thaw` cask'ini kullan.
+
 > Homebrew yüklü değilse: [brew.sh](https://brew.sh) adresindeki komutu Terminal'de çalıştır.
 
 ### Yöntem 2: GitHub Releases
 
-1. [GitHub Releases](https://github.com/stonerl/Thaw/releases/latest) sayfasına git
-2. `Thaw_<sürüm>.zip` dosyasını indir ve arşivi aç
+1. [GitHub Releases](https://github.com/thaw-app/Thaw/releases/latest) sayfasına git
+2. `Thaw.dmg` (veya `Thaw_<sürüm>.zip`) dosyasını indir ve aç
 3. `Thaw.app` dosyasını **Applications** klasörüne taşı
 4. Gatekeeper uyarısı çıkarsa: Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç
 
@@ -75,7 +79,7 @@ Thaw simgesine **sağ tıkla** → **Ayarlar** (veya Thaw simgesine tıkla → a
 | **Ekranlar** | Çoklu monitörde ekran bazlı menü çubuğu davranışı |
 | **Menü Çubuğu Düzeni** | Simge bölümleri, sürükle-bırak düzen, Thaw Bar, profiller, arama |
 | **Menü Çubuğu Görünümü** | Renk tonu, gölge, kenarlık, şekil; açık/koyu mod |
-| **Kısayollar** | Klavye kısayolu atamaları |
+| **Kısayollar** | Klavye kısayolu atamaları (Thaw 2'de bölümün adı "Hotkeys") |
 | **Gelişmiş** | Bölüm ayırıcıları, ipuçları, performans, izinler |
 | **Hakkında** | Sürüm, güncelleme, bağış |
 
@@ -229,10 +233,11 @@ Thaw simgeleri silmez; genelde **Her zaman gizli** bölümüne düşerler.
 
 ## 🔗 Faydalı Bağlantılar
 
-- 💾 [GitHub Sayfası](https://github.com/stonerl/Thaw)
-- 📦 [GitHub Releases](https://github.com/stonerl/Thaw/releases/latest)
-- 📖 [Sık karşılaşılan sorunlar](https://github.com/stonerl/Thaw/blob/development/FREQUENT_ISSUES.md)
-- 🗣️ [GitHub Discussions](https://github.com/stonerl/Thaw/discussions)
+- 💾 [GitHub Sayfası](https://github.com/thaw-app/Thaw)
+- 📦 [GitHub Releases](https://github.com/thaw-app/Thaw/releases/latest)
+- 📖 [Sık karşılaşılan sorunlar](https://github.com/thaw-app/Thaw/blob/development/FREQUENT_ISSUES.md)
+- 🌐 [Resmi Web Sitesi ve Dokümantasyon](https://www.getthaw.app/docs/thaw)
+- 🗣️ [GitHub Discussions](https://github.com/thaw-app/Thaw/discussions)
 - 💬 [Discord](https://discord.gg/5cnKkKbMFd)
 - 🌐 [Crowdin (çeviri)](https://crowdin.com/project/thaw)
 - 📦 [Homebrew Cask](https://formulae.brew.sh/cask/thaw)
@@ -242,7 +247,7 @@ Thaw simgeleri silmez; genelde **Her zaman gizli** bölümüne düşerler.
 
 ## 📝 Notlar
 
-> Thaw, menü çubuğu kalabalıklaşan Mac kullanıcıları için en kapsamlı ücretsiz çözümlerden biridir. Ice'dan geçiş doğrudan mümkündür; Thaw aktif geliştirme, macOS 26 uyumluluğu ve yol haritasındaki eksik özellikleri tamamlamayı hedefler. Bu repodaki menü çubuğu araçları (Maccy, Mos, Rectangle, Latest vb.) **Gizli** bölümde tutulduğunda notch alanı rahatlar; **Tıklama + kaydırma + otomatik yeniden gizleme** kombinasyonu günlük kullanım için en pratik akıştır.
+> Thaw, menü çubuğu kalabalıklaşan Mac kullanıcıları için en kapsamlı ücretsiz çözümlerden biridir. Ice'dan geçiş doğrudan mümkündür; Thaw aktif olarak geliştiriliyor; kararlı sürüm macOS 26'yı, Thaw 3 beta macOS 27'yi hedefliyor. Bu repodaki menü çubuğu araçları (Maccy, Mos, Rectangle, Latest vb.) **Gizli** bölümde tutulduğunda notch alanı rahatlar; **Tıklama + kaydırma + otomatik yeniden gizleme** kombinasyonu günlük kullanım için en pratik akıştır.
 
 ---
 
@@ -262,4 +267,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-18*
+*Son güncelleme: 2026-11-29*
