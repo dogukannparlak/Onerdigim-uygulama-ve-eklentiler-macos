@@ -15,7 +15,7 @@ Bu repository, kişisel kullanım için seçtiğim uygulamaların son kullanıc�
 
 | Koleksiyon             | İçerik                 |
 | ---------------------- | ---------------------- |
-| **Uygulamalar**        | 31 rehber · 8 kategori |
+| **Uygulamalar**        | 30 rehber · 8 kategori |
 
 
 ---
@@ -166,7 +166,6 @@ Doğukan'ın geliştirdiği açık kaynak macOS uygulamaları.
 
 | Uygulama | Ne işe yarar |
 | -------- | ------------ |
-| [Kervan](Kervan.md) | yt-dlp ve aria2 üzerine IDM tarzı yerel indirme yöneticisi; menü çubuğu uygulaması, CLI ve Chromium eklentisi |
 | [MacUpdaterGuide](MacUpdaterGuide.md) | Homebrew, App Store ve kendini güncelleyen uygulamaları tek yerden güncelleyen menü çubuğu uygulaması |
 | [Mail Sender Extractor](Mail-Sender-Extractor.md) | Gmail'i göndericiye göre tarayıp toplu çöpe atan, tek tıkla abonelikten çıkaran yerel uygulama |
 | [Session Archive](Session-Archive.md) | Claude Code oturum geçmişi için yerel, salt okunur, aranabilir web görüntüleyici |
