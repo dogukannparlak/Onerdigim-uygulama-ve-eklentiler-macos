@@ -46,7 +46,7 @@ brew install --cask stremio
 
 1. **Hesap oluştur:** Uygulamayı aç → ücretsiz hesap oluştur veya giriş yap
 2. **Senkron:** Ayarlardan bulut senkronizasyonunun açık olduğunu doğrula
-3. **Resmi eklentiler:** Puzzle ikonu → **Add-ons** → YouTube, OpenSubtitles, WatchHub kur
+3. **Resmi eklentiler:** Sol dikey menüdeki puzzle simgesi (**Addons / Eklentiler**) → YouTube, OpenSubtitles, WatchHub kur
 4. **Trakt (isteğe bağlı):** Trakt.tv hesabın varsa Trakt eklentisini bağla
 
 > 💡 Eklenti kurduğunda ayarlar hesabına kaydedilir; başka cihazda giriş yapınca otomatik gelir.
@@ -68,6 +68,9 @@ brew install --cask stremio
 | **Pano** | Devam eden diziler, yeni bölümler, öneriler |
 | **Keşfet** | Arama, tür filtreleri, popüler içerikler |
 | **Kütüphane** | Eklediğin film/diziler, izleme durumu |
+| **Takvim** (Calendar) | Dizi bölümlerinin yayın takvimi |
+| **Eklentiler** (Addons) | Kurulu ve resmi/topluluk eklentileri |
+| **Ayarlar** | Genel, Oynatıcı, Yayın Akışı (Streaming), Kısayollar |
 
 ---
 
@@ -84,7 +87,7 @@ Stremio'nun asıl gücü eklentilerdedir. Eklentiler sunucu tarafında çalış�
 
 ### Eklenti kurma
 
-1. Sol üstteki **puzzle** ikonuna tıkla → **Add-ons**
+1. Sol dikey menüdeki **puzzle** simgesine (**Addons / Eklentiler**) tıkla
 2. Listeden **Install** ile kur
 3. Veya yapılandırma linkini yapıştır (Torrentio gibi)
 
@@ -92,13 +95,13 @@ Stremio'nun asıl gücü eklentilerdedir. Eklentiler sunucu tarafında çalış�
 
 1. [torrentio.strem.fun/configure](https://torrentio.strem.fun/configure) adresine git
 2. **Sağlayıcı seç:**
-   - **YTS** - Filmler, düşük boyut, 4K
+   - **YTS** - Filmler, düşük boyut
    - **1337x** - Geniş içerik yelpazesi
-   - **RARBG** - Yüksek kalite, güvenilir
    - **EZTV** - TV dizileri
+   - Sayfada başka sağlayıcılar da listelenir; bazıları artık aktif olmayabilir (ör. RARBG 2023'te kapandı)
 3. **Kalite filtreleri:** 1080p / 4K tercih et; CAM ve Screener gibi düşük kaliteyi hariç tut
 4. **Real-Debrid API** (isteğe bağlı) - Daha hızlı ve kararlı akış
-5. Oluşan linki kopyala → Stremio **Add-ons** → yapıştır → Install
+5. Oluşan linki kopyala → Stremio **Addons** sayfası → yapıştır → Install
 
 ### Trakt entegrasyonu
 

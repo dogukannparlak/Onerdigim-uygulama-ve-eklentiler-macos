@@ -50,8 +50,8 @@ macOS ilk açılışta *"qBittorrent açılamıyor çünkü geliştirici doğrul
 
 ## ⚙️ İlk Kurulum ve Önerilen Ayarlar
 
-1. **Dil:** Araçlar → Seçenekler → Davranış → Arayüz dili → **Türkçe**
-2. **İndirme klasörü:** Araçlar → Seçenekler → İndirmeler → Varsayılan kayıt yolu
+1. **Dil:** Seçenekler penceresini aç (Araçlar → Seçenekler veya `Option + O`) → Davranış → Arayüz dili → **Türkçe**
+2. **İndirme klasörü:** Seçenekler → İndirmeler → Varsayılan kayıt yolu
 
 > 💡 İndirme tamamlandıktan sonra paylaşım (seeding) devam eder; bant genişliğini tüketmemesi için hız limiti veya otomatik durdurma ayarla.
 
@@ -78,9 +78,11 @@ macOS ilk açılışta *"qBittorrent açılamıyor çünkü geliştirici doğrul
 | ------------------ | ----------------------- |
 | `Cmd + O`         | Torrent dosyası ekle    |
 | `Cmd + Shift + O` | Magnet / URL ekle       |
-| `Cmd + P`         | Duraklat / devam et     |
+| `Cmd + S`         | Seçili torrent'i başlat / devam ettir |
+| `Cmd + P`         | Seçili torrent'i durdur (v5'te "Stop") |
+| `Cmd + Shift + P` / `Cmd + Shift + S` | Tüm oturumu duraklat / devam ettir |
 | `Delete`           | Seçili torrent'i kaldır |
-| `F3`               | RSS okuyucu             |
+| `Option + 3`       | RSS sekmesi             |
 
 
 ---

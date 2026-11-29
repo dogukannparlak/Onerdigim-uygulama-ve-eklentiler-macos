@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Mac'teki uygulamaların güncel olup olmadığını tek yerden kontrol eden, sürüm notlarını gösteren ve birçok uygulamayı uygulama içinden güncelleyebilen ücretsiz, açık kaynaklı bir güncelleme aracı.
 
-v0.11 · macOS 10.13+ (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Sistem / Bakım
+v0.11 · macOS 10.15+ (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Sistem / Bakım
 
 ---
 
@@ -24,7 +24,8 @@ Mac'te onlarca uygulama kuruluysa hangisinin güncel, hangisinin eski kaldığı
 - **Uygulama yok sayma** - Belirli uygulamaları güncelleme listesinden hariç tut
 - **Arama** - Uygulama adına göre hızlı filtrele
 - **Sıralama** - Varsayılan: son güncellenenler; menüden ada göre sıralama
-- **Desteklenmeyen uygulamalar** - Listede soluk gösterilir; isteğe bağlı gizlenebilir
+- **Sınırlı destekli uygulamalar** - 0.11'den beri varsayılan olarak listelenmez; Ayarlar'dan gösterilebilir
+- **Özel konumlar** - Uygulama aramak için ek klasörler seçilebilir (0.11)
 - **Touch Bar desteği** - Uyumlu MacBook'larda listede gezin, sürüm notlarını oku, toplu güncelle
 - **Türkçe dahil çoklu dil** - Weblate üzerinden topluluk çevirileri
 
@@ -93,7 +94,7 @@ Güncel uygulamalar için de sürüm notlarına bakabilirsin - "dün kurduğum g
 | Web (Sparkle) | Kendi güncelleme mekanizması olan uygulama |
 | Homebrew Cask | `brew install --cask` ile kurulan uygulama |
 
-Desteklenmeyen uygulamalar listede soluk görünür; Latest bunları güncelleyemez.
+Tam desteklenmeyen (sınırlı destekli) uygulamalar varsayılan olarak gizlidir; Ayarlar'dan göstersen de Latest bunları güncelleyemeyebilir.
 
 ---
 
@@ -102,7 +103,7 @@ Desteklenmeyen uygulamalar listede soluk görünür; Latest bunları güncelleye
 | Sorun | Neden Olur | Çözüm |
 | ----- | ---------- | ----- |
 | Uygulama listesi boş | Spotlight devre dışı veya indeks gecikmesi | Spotlight'ı aç; Latest'i yeniden başlat. Sorun sürerse GitHub Issues'a bak |
-| Güncelleme var sanıyor ama güncel | Yanlış sürüm eşlemesi (özellikle Cask) | Latest'i güncelle; 0.10+ sürümlerde Homebrew kontrolü iyileştirildi |
+| Güncelleme var sanıyor ama güncel | Yanlış sürüm eşlemesi (özellikle Cask) | Latest'i güncelle; Homebrew Cask denetimi 0.10'dan beri var |
 | Bazı uygulamalar listede yok | Sparkle/DevMate dışı özel güncelleme | Bilinen sınırlama; manuel güncelle |
 | Mac App Store uygulaması Latest'ten güncellenmiyor | Uygulama veya macOS kısıtı | App Store'dan manuel güncelle |
 | Setapp uygulamaları görünmüyor | Setapp klasörü bilinçli yok sayılır | Setapp kendi güncelleme kanalını kullanır |
@@ -142,4 +143,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-17*
+*Son güncelleme: 2026-11-29*

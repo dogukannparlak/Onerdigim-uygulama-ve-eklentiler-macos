@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Neredeyse tüm video ve ses formatlarını ek codec paketi gerektirmeden oynatan ücretsiz medya oynatıcısı.
 
-Güncel · macOS (Apple Silicon / Intel) · Ücretsiz / açık kaynak · Medya
+v3.0.24 · macOS 10.7.5+ (resmi indirme sayfasına göre; evrensel sürüm) (Apple Silicon / Intel) · Ücretsiz / açık kaynak · Medya
 
 ---
 
@@ -45,9 +45,9 @@ brew install --cask vlc
 ## ⚙️ İlk Kurulum ve Önerilen Ayarlar
 
 1. **Varsayılan oynatıcı (isteğe bağlı):** Video dosyasına sağ tık → Birlikte Aç → VLC → **Her Zaman**; veya dosyayı VLC'ye sürükle-bırak
-2. **Donanım hızlandırma:** Araçlar → Tercihler → Giriş / Codecs → Donanım hızlandırmalı kod çözmeyi dene (sorun olursa kapat)
-3. **Altyazı:** Araçlar → Tercihler → Altyazılar → UTF-8 kodlama
-4. **Arayüz dili:** Araçlar → Tercihler → Arayüz → Dil → Türkçe
+2. **Donanım hızlandırma:** **VLC → Preferences… (`Cmd + ,`)** → **Input / Codecs** → donanım hızlandırmalı kod çözmeyi dene (sorun olursa kapat)
+3. **Altyazı:** VLC → Preferences… → **Subtitles / OSD** → altyazı metin kodlaması: UTF-8
+4. **Arayüz dili:** VLC → Preferences… → **Interface** → dil: Türkçe (menü adları sistem diline göre Türkçe görünür; bu rehberde İngilizce adlar verilmiştir)
 
 > 💡 Oynatma sorunu yaşarsan donanım hızlandırmayı kapatmak çoğu zaman işe yarar.
 
@@ -57,14 +57,14 @@ brew install --cask vlc
 
 ### Dosya oynatma
 
-1. VLC'yi aç → **Medya → Dosya Aç** (`Cmd + O`)
+1. VLC'yi aç → **File → Open File…** (`Cmd + O`)
 2. Veya video/ses dosyasını VLC penceresine **sürükle-bırak**
 3. Çift tıkla veya Enter ile oynat
 
 ### Oynatma listesi
 
-1. **Medya → Dosya Aç** ile birden fazla dosya seç
-2. Veya **Cmd + L** ile oynatma listesi panelini aç
+1. **File → Open File…** ile birden fazla dosya seç
+2. Oynatma listesi panelini **Window → Playlist** ile aç
 
 ### Klavye kısayolları
 
@@ -74,7 +74,6 @@ brew install --cask vlc
 | `Space`     | Oynat / duraklat |
 | `F` / `F11` | Tam ekran        |
 | `Cmd + O`  | Dosya aç         |
-| `Cmd + L`  | Oynatma listesi  |
 | `+` / `-`   | Ses seviyesi     |
 | `[` / `]`   | Oynatma hızı     |
 
@@ -86,11 +85,11 @@ brew install --cask vlc
 
 | Sorun                         | Neden Olur          | Çözüm                                                  |
 | ----------------------------- | ------------------- | ------------------------------------------------------ |
-| Ses-görüntü senkronu bozuk    | Codec veya kaynak   | Araçlar → Senkronizasyon ile gecikmeyi ayarla          |
-| Video takılıyor / siyah ekran | Donanım hızlandırma | Tercihler → Giriş/Codecs → donanım hızlandırmayı kapat |
-| Altyazı bozuk karakter        | Yanlış kodlama      | Tercihler → Altyazılar → UTF-8                         |
-| Ses yok                       | Yanlış ses kanalı   | Ses → Ses kanalı → Stereo veya 5.1 dene                |
-| Ağ akışı açılmıyor            | URL veya protokol   | Medya → Ağ akışı aç (`Cmd + N`); URL'yi kontrol et    |
+| Ses-görüntü senkronu bozuk    | Codec veya kaynak   | **Window → Track Synchronization** ile gecikmeyi ayarla          |
+| Video takılıyor / siyah ekran | Donanım hızlandırma | Preferences → Input / Codecs → donanım hızlandırmayı kapat |
+| Altyazı bozuk karakter        | Yanlış kodlama      | Preferences → Subtitles / OSD → UTF-8                         |
+| Ses yok                       | Yanlış ses kanalı   | **Audio** menüsünden ses çıkış modunu (ör. Stereo) değiştir; sistem çıkış aygıtını kontrol et                |
+| Ağ akışı açılmıyor            | URL veya protokol   | File → Open Network… (`Cmd + N`); URL'yi kontrol et    |
 
 
 ---
@@ -126,4 +125,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

@@ -8,7 +8,7 @@ v2.3.2 · macOS 14+ · Apple Silicon / Intel · MIT / açık kaynak · Disk / ge
 
 ## 📌 Genel Bakış
 
-Aktif geliştirme yapan bir Mac'te Xcode DerivedData, Homebrew cache, `node_modules`, Docker imajları ve paket yöneticisi önbellekleri hızla onlarca hatta yüzlerce GB kaplayabilir. [OnyX](OnyX.md) ve [Mac Sai](MacSai.md) genel sistem bakımına odaklanır; **ClearDisk** ise yalnızca **63 bilinen geliştirici önbellek yolunu** tarar ve hangisinin güvenle silinebileceğini açıklar.
+Aktif geliştirme yapan bir Mac'te Xcode DerivedData, Homebrew cache, `node_modules`, Docker imajları ve paket yöneticisi önbellekleri hızla onlarca hatta yüzlerce GB kaplayabilir. [OnyX](OnyX.md) ve [Mac Sai](MacSai.md) genel sistem bakımına odaklanır; **ClearDisk** ise yalnızca **79 bilinen geliştirici önbellek yolunu** tarar ve hangisinin güvenle silinebileceğini açıklar.
 
 Menü çubuğunda disk kullanımını gösterir; %80 / %90 eşiklerinde renk değiştirir ve temizlenebilir alanı bildirir. Silinen dosyalar doğrudan yok edilmez - **Çöp Kutusu'na taşınır**; geri almak mümkündür. Ağ erişimi, telemetri ve analitik yoktur; kaynak kodu açıktır. Genel amaçlı temizlik için Mac Sai veya OnyX; uygulama kaldırma için [AppCleaner](AppCleaner.md) ile birlikte düşün.
 
@@ -65,7 +65,7 @@ brew upgrade --cask cleardisk
 xattr -cr /Applications/ClearDisk.app
 ```
 
-> ClearDisk Apple notarizasyonu kullanmaz (ücretli geliştirici hesabı). Uygulama açık kaynaklıdır - kaynak kodu denetlenebilir.
+> İndirilebilir sürümler Developer ID ile imzalı ve notarize edilmiştir; kaynaktan derlenen sürümler yalnızca ad-hoc imzalıdır. Uygulama açık kaynaklıdır - kaynak kodu denetlenebilir. Kurulum sonrası güncellemeler **Settings → Check for Updates** ile Sparkle üzerinden gelir.
 
 ### Yöntem 3: Kaynaktan derleme
 

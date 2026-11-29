@@ -23,7 +23,7 @@ AltTab, macOS'un yerleşik `Cmd + Tab` kısayolunun yalnızca uygulama değişti
 - **Durum rozetleri** - Hangi pencerelerin küçültülmüş, gizlenmiş veya başka bir Space'te olduğunu bir bakışta gör
 - **Anında bırakma veya açık tutma** - Tuşu bırakınca hemen geç veya paneli açık tutup kendi hızında göz at
 - **Özelleştirilebilir kısayol** - Neredeyse her tuş bileşimiyle kısayol tanımla; uygulama, Space veya ekrana göre süz
-- **Trackpad hareketleri** - Klavyesiz tetikleme; kaydırarak pencereler arasında gezin
+- **Trackpad hareketleri** - Klavyesiz tetikleme; üç parmakla kaydırarak pencereler arasında gezin
 - **İstisnalar** - Sanal makine, uzak masaüstü veya gürültülü uygulamaları geçiş listesinden gizle
 - **Erişilebilirlik** - VoiceOver, yapışkan tuşlar ve saydamlığı azaltma ile uyumlu
 - **Gizlilik** - Telemetri yok, izleme yok; ağ yalnızca güncelleme denetimi ve isteğe bağlı çökme raporları için
@@ -127,7 +127,7 @@ AltTab çalışırken Terminal'den:
 
 ## 📝 Notlar
 
-> AltTab açık kaynaklıdır ve çekirdek özellikleri ücretsizdir ([GPL-3.0](https://github.com/lwouis/alt-tab-macos/blob/master/LICENCE.md)). [Pro sürüm](https://alt-tab.app/pro) (14 gün ücretsiz denenebilir); arama, ek görünüm stilleri, otomatik boyutlandırma ve birden fazla bağımsız kısayol gibi ileri özellikler ekler - bu rehber yalnızca ücretsiz sürümü kapsar. Günlük pencere geçişi için ücretsiz sürüm çoğu kullanıcıya fazlasıyla yeterlidir.
+> AltTab açık kaynaklıdır ve çekirdek özellikleri ücretsizdir ([GPL-3.0](https://github.com/lwouis/alt-tab-macos/blob/master/LICENCE.md)). [Pro sürüm](https://alt-tab.app/pro) (14 gün ücretsiz denenebilir; abonelik değil, tek seferlik: Pro $9.99 - mevcut ana sürüm güncellemeleri, Pro Lifetime $24.99 - tüm gelecek güncellemeler); arama, ek görünüm stilleri, otomatik boyutlandırma ve en fazla 9 bağımsız kısayol gibi ileri özellikler ekler - bu rehber yalnızca ücretsiz sürümü kapsar. Günlük pencere geçişi için ücretsiz sürüm çoğu kullanıcıya fazlasıyla yeterlidir.
 
 ---
 

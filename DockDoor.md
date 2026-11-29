@@ -12,7 +12,7 @@ macOS Dock'unda bir uygulamanın üzerine gelince açık pencereleri göremezsin
 
 **DockDoor**, Windows ve Linux'taki "window peeking" deneyimini Mac'e getirir: Dock simgesinin üzerine gelince o uygulamanın tüm açık pencereleri canlı önizleme olarak çıkar; tıklamadan önce ne açacağını görürsün. Üstelik yerleşik Dock'u **değiştirmez**, üzerine özellik ekler. Tamamen ücretsiz, açık kaynak ve gizlilik odaklıdır - telemetri, analitik veya bulut bağlantısı yoktur.
 
-> **DockDoor Pro** ayrı bir ücretli uygulamadır ([pro.dockdoor.net](https://pro.dockdoor.net/)); Dock'u tamamen değiştirir. Bu rehber yalnızca ücretsiz **DockDoor** sürümünü kapsar.
+> **DockDoor Pro** ayrı bir ücretli uygulamadır ([pro.dockdoor.net](https://pro.dockdoor.net/)); Dock'u tamamen değiştirir (tek seferlik $20, 3 Mac; abonelik yok). Ücretsiz sürüm Apple tarafından notarize edilmiştir ve kendini günceller. Bu rehber yalnızca ücretsiz **DockDoor** sürümünü kapsar.
 
 ---
 

@@ -12,7 +12,7 @@ MacBook'un üstündeki notch çoğu zaman boş veya menü çubuğuyla birleşik 
 
 SwiftUI ve AppKit ile yazıldığı için web tarzı bir overlay yerine yerel macOS hissi verir. Notch'u olmayan Mac'lerde (iMac, Mac mini, harici monitör) otomatik olarak yüzen Dynamic Island kapsülüne geçer. [NotchNook](https://lo.cafe/notchnook) veya [Boring Notch](https://github.com/TheBoredTeam/boring.notch) gibi alternatiflere kıyasla kendi motoru üzerine kurulu; animasyon ve etkileşimleri iPhone Dynamic Island davranışına yakın tutmayı hedefler.
 
-> ⚠️ Uygulama henüz **kod imzalı değil**; ilk açılışta Gatekeeper uyarısı çıkabilir. Aşağıdaki kurulum adımlarını izle.
+> ⚠️ Projenin imza/notarization durumu resmi kaynaklarda belirtilmiyor (README yalnızca "macOS ilk açılışı engellerse Gizlilik ve Güvenlik'ten izin ver" diyor); ilk açılışta Gatekeeper uyarısı çıkabilir. Aşağıdaki adımları izle.
 
 ---
 
@@ -44,7 +44,7 @@ Homebrew Cask'te DynamicNotch için bir cask bulunmuyor; uygulama resmi sitesind
 3. `DynamicNotch.app` dosyasını **Applications** klasörüne sürükle
 4. İlk açılış için aşağıdaki Gatekeeper adımlarını uygula
 
-**İlk açılış (imzasız uygulama):**
+**İlk açılış (Gatekeeper engellerse):**
 
 1. **Applications** içinde DynamicNotch'a **sağ tık** → **Open** (Aç)
 2. Uyarı çıkınca **Cancel** (İptal) de
@@ -173,7 +173,7 @@ Harici monitör veya notch'suz Mac kullanıyorsan uygulama otomatik olarak ekran
 
 | Sorun | Neden Olur | Çözüm |
 | ----- | ---------- | ----- |
-| macOS uygulamayı engelliyor | Henüz kod imzalı değil | Sağ tık → Open veya Gizlilik ve Güvenlik → Open Anyway |
+| macOS uygulamayı engelliyor | Gatekeeper ilk açılışı engelliyor (imza durumu doğrulanamadı) | Gizlilik ve Güvenlik → Open Anyway |
 | Medya / görselleştirici çalışmıyor | Ekran kaydı veya medya izni yok | İlgili izinleri ver; uygulamayı yeniden başlat |
 | HUD'lar değişmiyor | Erişilebilirlik izni yok | Sistem Ayarları → Erişilebilirlik → DynamicNotch açık olsun |
 | Kilit ekranı davranışı tutarsız | Özel macOS API'lerine dayanıyor | macOS sürümüne göre farklılık gösterebilir; güncel sürümü kullan |
@@ -198,7 +198,7 @@ Harici monitör veya notch'suz Mac kullanıyorsan uygulama otomatik olarak ekran
 
 ## 📝 Notlar
 
-> DynamicNotch, notch'lu MacBook sahipleri için menü çubuğunu daha işlevsel kullanmak isteyenlere güçlü bir seçenek. Medya, indirme ve sistem olaylarını tek bir yerde toplar; jestler ve animasyonlar iPhone Dynamic Island'a yakın bir deneyim sunar. Notch'u olmayan makinelerde de yüzen kapsül modu desteklenir. Daha hafif veya farklı bir yaklaşım arıyorsan [NotchNook](https://lo.cafe/notchnook) veya notch'u gizleyen [TopNotch](https://formulae.brew.sh/cask/topnotch) (Homebrew cask) gibi alternatiflere bakabilirsin; DynamicNotch daha geniş özellik seti ve kendi animasyon motoruyla öne çıkar. Uygulama GPL-3.0 lisanslıdır ve henüz notarize edilmemiştir - kurulumda Gatekeeper adımlarını atlamamaya dikkat et.
+> DynamicNotch, notch'lu MacBook sahipleri için menü çubuğunu daha işlevsel kullanmak isteyenlere güçlü bir seçenek. Medya, indirme ve sistem olaylarını tek bir yerde toplar; jestler ve animasyonlar iPhone Dynamic Island'a yakın bir deneyim sunar. Notch'u olmayan makinelerde de yüzen kapsül modu desteklenir. Daha hafif veya farklı bir yaklaşım arıyorsan [NotchNook](https://lo.cafe/notchnook) veya notch'u gizleyen [TopNotch](https://formulae.brew.sh/cask/topnotch) (Homebrew cask) gibi alternatiflere bakabilirsin; DynamicNotch daha geniş özellik seti ve kendi animasyon motoruyla öne çıkar. Uygulama GPL-3.0 lisanslıdır; notarization durumu doğrulanamadığı için yalnızca resmi kaynaklardan indir ve Gatekeeper adımlarını atlama.
 
 ---
 

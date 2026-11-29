@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** 200'den fazla arşiv formatını açan, sıkıştıran ve şifreleyen; WinRAR/WinZip alternatifi ücretsiz, açık kaynaklı çapraz platform arşiv yöneticisi.
 
-v11.4.0 · macOS 11+ (Apple Silicon / Intel) · LGPL-3.0 / açık kaynak · Arşiv / dosya yönetimi
+v11.4.0 · macOS (Apple Silicon: macOS 11+ hedefli; Intel DMG/ZIP da var) (Apple Silicon / Intel) · LGPL-3.0 / açık kaynak · Arşiv / dosya yönetimi
 
 ---
 
@@ -12,7 +12,7 @@ macOS'un yerleşik Archive Utility'si yalnızca temel `.zip` işlemlerini yapar;
 
 Yalnızca hızlıca `.rar` veya `.zip` açmak istiyorsan [The Unarchiver](https://theunarchiver.com/) yeterli olabilir; GUI'den arşiv oluşturma, dönüştürme, güçlü şifreleme, iki faktörlü kimlik doğrulama (parola + keyfile) ve CLI betiği dışa aktarma istiyorsan PeaZip daha kapsamlıdır.
 
-> ⚠️ macOS paketleri **kod imzalı değil**; ilk kurulumda quarantine bayrağını kaldırman gerekir (aşağıdaki adımlara bak).
+> ⚠️ macOS paketleri Apple tarafından doğrulanmış (notarize) değildir: Apple Silicon paketi yalnızca ad-hoc imzalı, Intel paketi imzasızdır. İlk kurulumda quarantine bayrağını kaldırman gerekir (aşağıdaki adımlara bak). Resmi sayfa asgari macOS sürümünü açıkça belirtmez.
 
 ---
 
@@ -59,7 +59,7 @@ xattr -dr com.apple.quarantine /Applications/peazip.app
 | *"peazip.app is damaged and can't be opened"* | Yukarıdaki `xattr` komutunu çalıştır |
 | *"developer cannot be verified"* | Sağ tık → **Open** veya Gizlilik ve Güvenlik → **Open Anyway** |
 
-Eski macOS sürümlerinde sıkıştırılmış DMG açılmıyorsa Intel paketi **ZIP** olarak da sunulur; aynı kurulum adımları geçerlidir.
+Eski macOS sürümlerinde sıkıştırılmış DMG açılmıyorsa Intel paketi **ZIP** olarak da sunulur; aynı kurulum adımları geçerlidir. Apple Silicon Mac'ler Intel paketini Rosetta 2 ile de çalıştırabilir, ancak yerel `aarch64` paketi tercih edilmelidir.
 
 ### Yöntem 2: Taşınabilir (Portable) kullanım
 

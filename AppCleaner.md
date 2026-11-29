@@ -97,6 +97,7 @@ AppCleaner minimal bir aracıdır; temel işlemler fare ve sürükle-bırak ile 
 | Çalışan uygulama silinmiyor | **Protect running apps** açık | Uygulamayı önce kapat, sonra tekrar dene |
 | SmartDelete tetiklenmiyor | Özellik kapalı veya AppCleaner çalışmıyor | Preferences → SmartDelete → ON; AppCleaner'ı bir kez açıp kapat |
 | Bazı dosyalar listede görünmüyor | Uygulama dosyaları standart konum dışında | **Lookup** ile dosyayı manuel ara veya uygulamanın kendi kaldırma aracını kullan |
+| Dosyalar silinemiyor / izin hatası | macOS bazı korumalı konumlara veya uygulamalara erişimi kısıtlar (resmi sayfada belirtilmiyor; genel macOS davranışı) | Sistem Ayarları → Gizlilik ve Güvenlik altında AppCleaner'a **Tam Disk Erişimi** (ve varsa **Uygulama Yönetimi**) izni ver; AppCleaner'ı yeniden başlat |
 | Yanlışlıkla dosya silindi | Onay ekranı atlandı | Çöp Kutusu boşaltılmadıysa dosyaları geri yükle; `.app`'i Applications'a geri taşı |
 
 ---
@@ -111,7 +112,7 @@ AppCleaner minimal bir aracıdır; temel işlemler fare ve sürükle-bırak ile 
 
 ## 📝 Notlar
 
-> AppCleaner kapalı kaynaklı, ücretsiz bir macOS aracıdır; resmi kaynak [FreeMacSoft](https://freemacsoft.net/appcleaner/) sitesidir. Arayüz yalnızca İngilizcedir ancak kullanımı son derece basittir. Toplu kaldırma desteklemez - uygulamaları tek tek silmen gerekir. PearCleaner gibi alternatifler yetim dosya taraması sunar; AppCleaner'ın güçlü yanı **SmartDelete** ve yıllardır güncel kalmasıdır. Kaldırmadan önce listedeki dosyaları gözden geçirmeni öneririm; nadiren de olsa başka bir uygulamanın paylaştığı dosya görünebilir.
+> AppCleaner kapalı kaynaklı, ücretsiz bir macOS aracıdır; resmi kaynak [FreeMacSoft](https://freemacsoft.net/appcleaner/) sitesidir. Arayüz yalnızca İngilizcedir ancak kullanımı son derece basittir. PearCleaner gibi alternatifler yetim dosya taraması sunar; AppCleaner'ın güçlü yanı **SmartDelete** ve yıllardır güncel kalmasıdır. Kaldırmadan önce listedeki dosyaları gözden geçirmeni öneririm; nadiren de olsa başka bir uygulamanın paylaştığı dosya görünebilir.
 
 ---
 

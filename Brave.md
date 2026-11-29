@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Gizlilik odaklı Chromium tabanlı tarayıcı; yerleşik reklam/izleyici engelleme, parmak izi koruması ve cihazlar arası şifreli senkronizasyon.
 
-Güncel · macOS (Apple Silicon / Intel) · Ücretsiz (Premium: VPN, Talk) · Tarayıcı
+Güncel · macOS 13+ (Homebrew cask'e göre) (Apple Silicon / Intel) · Ücretsiz (Premium: VPN, Talk) · Tarayıcı
 
 ---
 
@@ -54,7 +54,7 @@ Ayarlar sayfasına gitmek için adres çubuğuna `brave://settings/` yaz veya me
 Bu rehberde her ayar kategorisi ayrı bölümde anlatılır. Aşağıdaki **Brave Ayarları** bölümüne bak:
 
 1. **İçe aktarma:** İlk açılış ekranından yer imleri, şifreler ve geçmişi aktar
-2. **Başlangıç davranışı:** `brave://settings/getStarted` → Başlangıçta ve Yeni Sekme Sayfası ayarları
+2. **Başlangıç davranışı:** `brave://settings/getStarted` → Başlangıçta ayarları; yeni sekme sayfası için `brave://settings/newTab`
 3. **Shields:** Çoğu site için varsayılan ayar yeterli; site bozulursa adres çubuğundaki aslan simgesinden gevşet
 4. **Arama motoru:** Tercih ettiğin motoru `brave://settings/search` üzerinden seç (aşağıdaki Arama motoru bölümüne bak)
 5. **Brave Sync:** Birden fazla cihaz kullanıyorsan `brave://settings/braveSync` ile senkronizasyonu kur
@@ -126,7 +126,7 @@ Belirli sayfa grubu seçersen **Sayfa ekle** ile URL gir; birden fazla sayfa tan
 #### Yeni Sekme Sayfası
 
 - **Yeni sekme sayfası gösteriyor:** Açılır listeden yeni sekmede ne görüneceğini seç (ör. **Anasayfa**)
-- **Yeni sekme sayfasını özelleştir:** Kenar çubuğu, arka plan, widget'lar ve kısayollar için ayrı özelleştirme ekranını açar
+- **Yeni sekme sayfasını özelleştir** (`brave://settings/newTab`): Kenar çubuğu, arka plan, widget'lar ve kısayollar için ayrı özelleştirme ekranını açar
 
 **Anasayfa** seçeneği Brave'in kontrol panelini gösterir; engellenen reklam/izleyici özeti gibi bilgiler burada yer alabilir. Daha sade bir yeni sekme istiyorsan özelleştirme ekranından gereksiz widget'ları kapatabilirsin.
 
@@ -240,7 +240,7 @@ Tarayıcının tema, adres çubuğu, sekmeler ve kenar çubuğu davranışını 
 
 ### İçerik
 
-**Ayarlar yolu:** `brave://settings/content`
+**Ayarlar yolu:** `brave://settings/braveContent`
 
 Sayfa görüntüleme, sekme gezinme ve okuma deneyimi ayarları.
 

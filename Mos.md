@@ -56,11 +56,12 @@ brew upgrade --cask mos
 ## ⚙️ İlk Kurulum ve Önerilen Ayarlar
 
 1. **Erişilebilirlik izni (zorunlu):** Mos tekerlek olaylarını okuyup yeniden yazmak için bu izne ihtiyaç duyar → Sistem Ayarları → Gizlilik ve Güvenlik → **Erişilebilirlik** → Mos'u etkinleştir
-2. **Girişte başlat:** Mos ayarlarından veya Sistem Ayarları → Genel → Giriş Öğeleri ile oturum açılışında başlat
-3. **Global kaydırma eğrisi:** Menü çubuğu simgesi → **Feel** - Step, Speed ve Duration ile trackpad'e yakın bir his ayarla; önizleme panelinden dene
-4. **Trackpad'i hariç tut:** Dahili trackpad zaten akıcıysa Mos ayarlarında trackpad için yumuşatmayı devre dışı bırak; yalnızca harici fare etkilensin
-5. **Uygulama profilleri:** Kod editörü, tarayıcı veya oyun gibi farklı kaydırma isteyen uygulamalar için **Profiles** bölümünden özel profil oluştur
+2. **Girişte başlat:** Menü çubuğu simgesi → **Preferences** → **General** → **Launch Mos at Login** (veya Sistem Ayarları → Genel → Giriş Öğeleri)
+3. **Global kaydırma eğrisi:** **Preferences → Scrolling** - **Step**, **Speed** ve **Duration** ile trackpad'e yakın bir his ayarla; istersen *Simulate Trackpad (Experimental)* seçeneğini dene
+4. **Yön ters çevirme:** Mos fare tekerleği olaylarını işler; **Scrolling** sekmesindeki dikey/yatay *Reverse* seçenekleri trackpad'in doğal kaydırma yönünden bağımsız çalışır, böylece fare ve trackpad farklı yönlerde kullanılabilir
+5. **Uygulama profilleri:** Kod editörü, tarayıcı veya oyun gibi farklı kaydırma isteyen uygulamalar için **Application** sekmesinden uygulamaya özel yapılandırma oluştur
 6. **Logitech fare:** Logitech G HUB ile birlikte kullanıyorsan Mos'un HID++ desteğini dene; tuş bağlama için **Buttons** sekmesini kullan
+7. **Menü çubuğu simgesi:** **General → Hide Status Bar Icon** ile gizlenebilir; geri getirmek için Mos'u yeniden çalıştır (Preferences açılır)
 
 > 💡 İlk kurulumda kaydırma değişmiyorsa izin listesinde Mos görünse bile TCC eşleşmesi bozulmuş olabilir - aşağıdaki "Bilinen Sorunlar" bölümündeki yeniden yetkilendirme adımlarını uygula.
 
@@ -70,34 +71,34 @@ brew upgrade --cask mos
 
 ### Kaydırma hissini ayarlama
 
-1. Menü çubuğundaki Mos simgesine tıkla → **Feel**
-2. **Step** (adım), **Speed** (hız çarpanı) ve **Duration** (atalet süresi) kaydırıcılarını ayarla
-3. Önizleme alanında ham ve yumuşatılmış kaydırmayı karşılaştır
+1. Menü çubuğundaki Mos simgesine tıkla → **Preferences** → **Scrolling**
+2. **Step** (en kısa adım), **Speed** (hızlanma) ve **Duration** (animasyon süresi) kaydırıcılarını ayarla
+3. Pencerenin önizleme alanında ham ve yumuşatılmış kaydırmayı karşılaştır
 4. Dikey ve yatay eksen için ayrı ayrı ters çevirme ve yumuşatma tanımlayabilirsin
 
 ### Uygulama bazlı profil
 
-1. **Profiles** sekmesine git
-2. Listeden uygulamayı seç veya **+** ile ekle
-3. Global ayarları miras al veya yalnızca o uygulama için farklı step/speed/duration belirle
+1. **Application** sekmesine git
+2. **+** ile çalışan uygulamalar listesinden veya Finder'dan uygulamayı ekle
+3. **Inherit Global Settings**'i açık bırak veya kapatıp yalnızca o uygulama için farklı step/speed/duration belirle
 4. Örnek: Xcode'ta daha hassas, tarayıcıda daha akıcı kaydırma
 
 ### Fare tuşu bağlama
 
 1. **Buttons** sekmesine git
-2. Bağlamak istediğin fare tuşunu seç (Button 4, Button 5, tekerlek tıklaması vb.)
+2. Bağlamak istediğin tuşu **Record Button** ile kaydet (Button 4, Button 5, tekerlek tıklaması vb.)
 3. Eylem kütüphanesinden hazır aksiyon seç (Mission Control, Next Space, App Switcher…) veya kısayol/komut/betik ata
 4. Logitech cihazlarda HID++ olayları doğrudan Mos üzerinden yakalanabilir
 
 ### Kaydırma kısayolları
 
-Mos, geçici hızlandırma, eksen dönüşümü veya yumuşatmayı anlık kapatma için özel tuş atamayı destekler. Ayarlar → **Hotkeys** (veya ilgili profil sekmesi) altından tanımla.
+Mos, geçici hızlandırma, eksen dönüşümü veya yumuşatmayı anlık kapatma için özel tuş atamayı destekler. **Scrolling** sekmesindeki hotkey alanlarından (hızlandırma, yön dönüşümü, yumuşatmayı geçici kapatma) tanımla.
 
 > Aşağıdaki örnekler tipik kullanım senaryolarıdır; gerçek kısayollar Mos ayarlarından özelleştirilir.
 
 | Senaryo | Davranış |
 | ------- | -------- |
-| **Genel web gezintisi** | Global Feel ayarıyla akıcı dikey kaydırma |
+| **Genel web gezintisi** | Global Scrolling ayarlarıyla akıcı dikey kaydırma |
 | **Yatay kaydırma** | Bağımsız X ekseni ayarı; timeline veya tablo uygulamalarında faydalı |
 | **Oyun / CAD** | İlgili uygulama profilinde yumuşatmayı kapat veya step'i düşür |
 | **Logitech yan tuşlar** | Button 4/5 → Mission Control, Space değiştirme vb. |
@@ -111,9 +112,9 @@ Mos, geçici hızlandırma, eksen dönüşümü veya yumuşatmayı anlık kapatm
 | Mos açılıyor ama kaydırma değişmiyor | Erişilebilirlik izni TCC eşleşmesi bozulmuş (güncelleme, taşıma, yeniden imzalama) | Mos'u kapat → Erişilebilirlik listesinden kaldır → `/Applications/Mos.app`'i yeniden ekle ve aç; gerekirse `tccutil reset Accessibility com.caldis.Mos` |
 | Güncelleme sonrası izin etkisiz | macOS izin kaydı eski binary ile eşleşmiyor | Yukarıdaki yeniden yetkilendirme adımları; ardından Mos'u yeniden başlat |
 | Gatekeeper uygulamayı engelliyor | İndirilen dosyada quarantine bayrağı veya imza sorunu | Sistem Ayarları → Yine de Aç; veya `xattr -dr com.apple.quarantine /Applications/Mos.app` |
-| Belirli uygulamada garip kaydırma | Uygulama kendi kaydırma mantığını kullanıyor | **Profiles** ile o uygulama için ayrı profil; yumuşatmayı kapat veya step/speed ayarla |
+| Belirli uygulamada garip kaydırma | Uygulama kendi kaydırma mantığını kullanıyor | **Application** sekmesinde o uygulama için ayrı yapılandırma; yumuşatmayı kapat veya step/speed ayarla |
 | Logitech tuşu çalışmıyor | Cihaz Bolt/Unifying/Bluetooth üzerinden tanınmıyor veya G HUB çakışması | Bağlantı türünü kontrol et; Mos **Buttons** sekmesinde olayı görünüyor mu bak; G HUB'da çakışan atamayı kaldır |
-| Trackpad de etkileniyor | Global ayar tüm cihazlara uygulanıyor | Mos ayarlarında trackpad için yumuşatmayı devre dışı bırak |
+| Trackpad davranışı değişti | Mos esasen fare tekerleğini işler; yine de *Simulate Trackpad* veya çakışan araçlar etkileyebilir | *Simulate Trackpad (Experimental)* seçeneğini kapat; başka kaydırma aracını devre dışı bırak |
 | LinearMouse / benzeri araçla çakışma | Birden fazla girdi aracı aynı olayları yakalıyor | Yalnızca birini aktif tut veya Mos'ta ilgili özelliği kapat |
 
 ---
@@ -153,4 +154,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-06-18*
+*Son güncelleme: 2026-11-29*

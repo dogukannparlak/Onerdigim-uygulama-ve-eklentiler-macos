@@ -62,20 +62,23 @@ Eski adı **Mac Clean** idi (ticari marka nedeniyle Mac Sai olarak yeniden adlan
 
 ### Yöntem 1: Homebrew (Önerilen)
 
-Mac Sai resmi Homebrew core'da değil; geliştirici tap'ı gerekir:
+Mac Sai resmi Homebrew Cask'te yer alır; ayrı tap gerekmez:
 
 ```bash
-brew tap iliyami/macsai
 brew install --cask mac-sai
 ```
 
 > Homebrew yüklü değilse: [brew.sh](https://brew.sh) adresindeki komutu Terminal'de çalıştır.
 
-**Eski Mac Clean kurulumundan geçiş:**
+**Eski tap veya Mac Clean kurulumundan geçiş:**
 
 ```bash
+# Eski iliyami/macsai tap'i ile kurduysan: tap'i kaldırman yeterli
+brew untap iliyami/macsai
+
+# Eski mac-clean cask'i kuruluysa:
 brew uninstall --cask mac-clean && brew untap iliyami/macclean
-brew tap iliyami/macsai && brew install --cask mac-sai
+brew install --cask mac-sai
 ```
 
 Uygulama Apple tarafından notarize edildiği için Gatekeeper uyarısı olmadan açılır.
@@ -174,7 +177,7 @@ Mac Sai veri kaybını önlemek için tasarlanmıştır:
 | Sorun | Neden Olur | Çözüm |
 | ----- | ---------- | ----- |
 | Mail / Privacy / Malware modülleri boş | Tam Disk Erişimi yok | Sistem Ayarları → Tam Disk Erişimi → Mac Sai ekle; yeniden başlat |
-| Homebrew'de `mac-sai` bulunamıyor | Tap eklenmemiş | `brew tap iliyami/macsai` çalıştır |
+| Homebrew'de `mac-sai` bulunamıyor | Homebrew eski | `brew update` çalıştır; cask resmi depoda |
 | Eski `mac-clean` kurulu | Yeniden adlandırma | Yukarıdaki geçiş komutlarını kullan |
 | Maintenance sonrası yavaşlama | Spotlight yeniden indeksleme vb. | Normal; bir süre sonra düzelir |
 | Updater bazı uygulamaları göstermiyor | Sparkle dışı güncelleme kanalları | [Latest](Latest.md) veya uygulamanın kendi güncellemesini kullan |
@@ -186,7 +189,7 @@ Mac Sai veri kaybını önlemek için tasarlanmıştır:
 
 - 💾 [GitHub Sayfası](https://github.com/iliyami/MacSai)
 - 📦 [GitHub Releases](https://github.com/iliyami/MacSai/releases)
-- 🍺 [Homebrew Tap (iliyami/macsai)](https://github.com/iliyami/homebrew-macsai)
+- 📦 [Homebrew Cask](https://formulae.brew.sh/cask/mac-sai)
 - 📖 [Katkı rehberi](https://github.com/iliyami/MacSai/blob/main/CONTRIBUTING.md)
 - 🔒 [Güvenlik politikası](https://github.com/iliyami/MacSai/blob/main/SECURITY.md)
 
