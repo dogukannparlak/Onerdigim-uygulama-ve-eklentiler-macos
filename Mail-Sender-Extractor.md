@@ -70,6 +70,8 @@ DEMO=1 python app.py      # Gmail'siz demo; gerçek hesap için DEMO=1 olmadan: 
 7. **Uygulamada:** **+ Hesap ekle** → JSON dosyasını seç → Google penceresinde aynı hesabı seç. "Google bu uygulamayı doğrulamadı" uyarısında proje senin ve test modunda olduğu için **Devam** de → Gmail erişimine izin ver
 8. **Gelen Kutusunu Tara**'ya bas
 
+> 🤖 **Öneri:** Google Cloud adımları uzun gelirse bu kurulumu bir yapay zeka ajanından (ör. Claude Code, Codex) senin için yapmasını isteyebilirsin. Ajan, tarayıcıda Google Cloud Console'u açıp proje, Gmail API, giriş ekranı, test kullanıcısı ve Desktop app istemcisini kurabilir; `.env` ayarlarını da düzenleyebilir. Google hesabına girişi, izin ekranlarındaki onayları ve iki adımlı doğrulamayı kendin yap; indirilen `client_secret_….json` dosyasının içeriğini ajanla sohbette paylaşma.
+
 > 💡 **İpucu:** Proje "Testing" durumundaysa Google girişi yaklaşık 7 günde düşürür. O zaman **Hesabı çıkar**, aynı dosyayla yeniden ekle. Repodaki sürüm notu, bunu önlemek için yayın durumunu "In production" yapmayı öneriyor; bu durumda "doğrulanmamış uygulama" uyarısı çıkar. Google'ın güncel kuralları repoda doğrulanmamış.
 
 Ayarlar uygulama içinde **Ayarlar (`⌘,`)** sayfasındadır: dil, varsayılan silme kapsamı (gelen kutusu / tüm mailler), Gmail kotası. Kaynaktan çalıştırırken `.env` kullanılır (`cp .env.example .env`).
