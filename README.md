@@ -222,7 +222,7 @@ Chrome, Edge ve Brave için eklenti rehberleri. Tam liste: [chrome-extensions/RE
 | ------------------------------------------------------------------------- | -------------------------------------------- |
 | [Augmented Steam](chrome-extensions/Steam%20ve%20Oyun/Augmented-Steam.md) | Steam fiyat karşılaştırma ve kişiselleştirme |
 | [Steam TRY](chrome-extensions/Steam%20ve%20Oyun/Steam-TRY.md)             | Steam fiyatlarını TL olarak gösterme         |
-| [SteamDB](chrome-extensions/Steam%20ve%20Oyun/SteamDB%20.md)              | Fiyat geçmişi ve oyuncu istatistikleri       |
+| [SteamDB](chrome-extensions/Steam%20ve%20Oyun/SteamDB.md)              | Fiyat geçmişi ve oyuncu istatistikleri       |
 
 
 ### Web Araçları
@@ -231,7 +231,7 @@ Chrome, Edge ve Brave için eklenti rehberleri. Tam liste: [chrome-extensions/RE
 | Eklenti                                                                          | Ne işe yarar                                 |
 | -------------------------------------------------------------------------------- | -------------------------------------------- |
 | [Search by Image](chrome-extensions/Web%20Ara%C3%A7lar%C4%B1/Search-by-Image.md) | Tersine görsel arama; 30+ arama motoru       |
-| [Web Archives](chrome-extensions/Web%20Ara%C3%A7lar%C4%B1/Web-Archives%20.md)    | Wayback Machine ve arşiv servislerinde arama |
+| [Web Archives](chrome-extensions/Web%20Ara%C3%A7lar%C4%B1/Web-Archives.md)    | Wayback Machine ve arşiv servislerinde arama |
 
 
 ---
