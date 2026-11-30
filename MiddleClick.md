@@ -63,23 +63,7 @@ brew install --cask middleclick
 
 ### Gelişmiş ayarlar (`defaults`)
 
-Parmak sayısı ve dokunma hassasiyeti Terminal'den değiştirilebilir. Değişiklikten sonra MiddleClick'i yeniden başlat.
-
-```bash
-# Parmak sayısı (varsayılan: 3)
-defaults write art.ginzburg.MiddleClick fingers 4
-
-# Tanımlanan sayıdan fazla parmakla da tetikle (varsayılan: false)
-defaults write art.ginzburg.MiddleClick allowMoreFingers true
-
-# Dokunmada izin verilen imleç hareketi (varsayılan: 0.05)
-defaults write art.ginzburg.MiddleClick maxDistanceDelta 0.03
-
-# Dokunma süresi üst sınırı, ms (varsayılan: 300)
-defaults write art.ginzburg.MiddleClick maxTimeDelta 150
-```
-
-> ⚠️ `fingers` değerini **2** yapmak normal iki parmak sağ tık ve tek parmak tıklamayla çakışır; genelde önerilmez.
+İlk denemede uygulama menüsünden üç parmak hareketini seç. Varsayılanların dışındaki tercihler için [MiddleClick yapılandırma belgelerine](https://github.com/artginzburg/MiddleClick) bak.
 
 ---
 

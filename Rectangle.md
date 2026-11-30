@@ -111,31 +111,11 @@ Settings → **Shortcuts** sekmesinde **⋯** bölümünü aç; **Extra** altın
 
 ### Klavye kısayolları (Spectacle varsayılanları)
 
-İlk kurulumda Spectacle seçtiysen tipik kısayollar aşağıdadır; tümü Settings → **Shortcuts** sekmesinden özelleştirilebilir.
-
-| Kısayol | İşlev |
-| ------- | ----- |
-| `⌃⌥←` | Sol yarım |
-| `⌃⌥→` | Sağ yarım |
-| `⌃⌥↑` | Üst yarım |
-| `⌃⌥↓` | Alt yarım |
-| `⌃⌥↩` | Maximize |
-| `⌃⌥C` | Ortala |
-| `⌃⌥⌘→` / `⌃⌥⌘←` | Sonraki / önceki ekran |
-| `⌃⌥,` / `⌃⌥.` | Küçült / büyüt |
-| `⌃⌥⌫` | Önceki boyuta geri al (restore) |
-
-> `⌃` = Control, `⌥` = Option (Alt), `⌘` = Command
+İlk denemede **Ctrl + Option + ← / →** ile bir pencereyi ekranın yarısına taşı. Seçili kısayol düzenine göre kullanabileceğin diğer eşleşmeleri **Settings → Shortcuts** bölümünden gör.
 
 ### URL ile otomasyon (isteğe bağlı)
 
-Terminal veya kısayol uygulamalarından pencere eylemi tetikleyebilirsin:
-
-```bash
-open -g "rectangle://execute-action?name=left-half"
-```
-
-Kullanılabilir eylem adları için [GitHub README](https://github.com/rxhanson/Rectangle#execute-an-action-by-url) bölümüne bak.
+İsteğe bağlı URL şeması ve eylem adları için [Rectangle proje belgelerine](https://github.com/rxhanson/Rectangle) bak.
 
 ---
 

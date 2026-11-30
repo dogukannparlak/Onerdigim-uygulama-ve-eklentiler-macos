@@ -97,13 +97,7 @@ Küçük resmin üzerine gelince trafik ışığı simgeleri görünür; klavyed
 
 ### Komut satırı
 
-AltTab çalışırken Terminal'den:
-
-```bash
-/Applications/AltTab.app/Contents/MacOS/AltTab --list
-/Applications/AltTab.app/Contents/MacOS/AltTab --focus=window_id
-/Applications/AltTab.app/Contents/MacOS/AltTab --show=shortcut_index
-```
+**İsteğe bağlı:** AltTab’in komut satırı seçenekleri için [projenin belgelerine](https://alt-tab-macos.netlify.app/) bak. Günlük pencere geçişi için **Option + Tab** yeterli.
 
 ---
 

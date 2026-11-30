@@ -144,18 +144,11 @@ Dock veya `Cmd + Tab` önizlemesinde bir pencereyi tutup sallarsan aynı uygulam
 
 ### Müzik widget'ı
 
-1. Dock'ta Spotify, Apple Music veya YouTube simgesinin üzerine gel
-2. Medya kontrollerini gör - oynat, duraklat, ileri sar
-3. Kontrollerin üzerine **sağ tık** → **Full** veya **Compact** mod ile ekrana sabitle; konumlandır
-4. Kapatmak için yine sağ tık → **Close**
-
-Ayarlar: **Settings → Filters & Widgets** (veya **Widgets** sekmesi).
+**İsteğe bağlı:** DockDoor ayarlarında müzik widget’ını açarak çalan parçayı Dock üzerinden kontrol edebilirsin.
 
 ### Görünüm ayarları
 
-**Settings → Appearance** altında önizlemelerin en-boy oranı, arka plan, boşluk, saydamlık ve trafik ışığı düğmelerinin görünürlüğünü ayarlayabilirsin. Mor düğme uygulamayı tamamen kapatır (`Cmd + Q` ile aynı).
-
-Eski ince görünüm için **Settings → Dock Previews** → *Allow dynamic image sizing*, *Embed controls in preview frames* ve isteğe bağlı *Dock styling on traffic light buttons* kapat.
+Önizlemelerin boyutu ve görünümü DockDoor ayarlarından değiştirilebilir. İlk denemede önce önizlemenin açıldığını doğrula.
 
 ### Klavye kısayolları
 

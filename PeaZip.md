@@ -112,13 +112,11 @@ PeaZip **Lazarus/FreePascal** ile derlenir. Ayrıntılı talimatlar: [peazip-sou
 
 ### GUI görevini CLI betiğine dönüştürme
 
-1. Arşivleme veya çıkarma ekranında görevi GUI'de tanımla
-2. **Console** sekmesine geç
-3. Oluşan komut satırını kopyala veya betik olarak kaydet - yedekleme otomasyonu veya Terminal'den tekrar kullanım için ideal
+Arayüzden hazırlanan görevi komut satırında tekrarlamak için PeaZip’in [komut satırı belgelerine](https://peazip.github.io/peazip-command-line.html) bak.
 
 ### Dosya bölme / birleştirme
 
-**Tools** menüsünden büyük dosyaları parçalara ayır veya `.001` / `.r01` gibi bölünmüş arşivleri birleştir.
+Bu işlem için [PeaZip dosya bölme ve birleştirme belgelerine](https://peazip.github.io/split-files.html) bak.
 
 ### Hash doğrulama
 

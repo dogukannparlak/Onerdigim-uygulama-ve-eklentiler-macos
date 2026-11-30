@@ -55,28 +55,9 @@ brew install --cask vlc
 
 ## 🚀 Temel Kullanım
 
-### Dosya oynatma
+Bir dosyayı VLC’ye sürükle veya **File → Open File** seçeneğini kullan. Oynatıp duraklatmak için **Space**, tam ekran için **F** veya **F11** kullan.
 
-1. VLC'yi aç → **File → Open File…** (`Cmd + O`)
-2. Veya video/ses dosyasını VLC penceresine **sürükle-bırak**
-3. Çift tıkla veya Enter ile oynat
-
-### Oynatma listesi
-
-1. **File → Open File…** ile birden fazla dosya seç
-2. Oynatma listesi panelini **Window → Playlist** ile aç
-
-### Klavye kısayolları
-
-
-| Kısayol     | İşlev            |
-| ----------- | ---------------- |
-| `Space`     | Oynat / duraklat |
-| `F` / `F11` | Tam ekran        |
-| `Cmd + O`  | Dosya aç         |
-| `+` / `-`   | Ses seviyesi     |
-| `[` / `]`   | Oynatma hızı     |
-
+Haricî altyazı dosyası için **Subtitles → Add Subtitle File** menüsüne git. Birden çok dosyayı oynatma listesine sürükleyerek sıraya koyabilirsin.
 
 ---
 
