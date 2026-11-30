@@ -89,7 +89,7 @@ qBittorrent, dosyaları merkezi sunucudan değil diğer kullanıcılardan (P2P) 
 
 | Sorun                      | Neden Olur              | Çözüm                                                      |
 | -------------------------- | ----------------------- | ---------------------------------------------------------- |
-| "Resmi uygulama değil" / açılmıyor | macOS Gatekeeper engeli | Sistem Ayarları → Gizlilik ve Güvenlik → **Yine de Aç**; veya sağ tık → Aç |
+| macOS açılış uyarısı | Uyarının türüne göre değişir | Kurulumdaki **Açılış uyarılarını ayırma** bölümüne dön |
 | İndirme yavaş              | Az seeder / port kapalı | UPnP açık mı kontrol et; farklı torrent dene               |
 | Metadata bekliyor          | Magnet henüz eşleşmedi  | Birkaç dakika bekle; DHT etkin olsun                       |
 | Port kapalı (turuncu ikon) | Router / firewall       | Araçlar → Seçenekler → Bağlantı → UPnP/NAT-PMP etkinleştir |
