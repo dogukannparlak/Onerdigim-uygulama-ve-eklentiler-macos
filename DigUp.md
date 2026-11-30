@@ -73,9 +73,13 @@ brew install --cask arahim3/tap/digup
 3. `↓` / `↑` ile sonuçlarda gez, `Enter` ile aç (PDF sayfada, ses/video anında)
 4. `Space` ile büyük önizleme göster
 
+**Örnek sorgu:** İndekslenen bir klasörde, içinde “toplantı gündemi” geçen bir belge ara. Sonuçtan dosya yolunu aç. Dosya hiç görünmüyorsa önce klasörün seçilen indeks kapsamına girip girmediğine bak.
+
 ### Kod arama
 
 `code:` ile başla ve kodun ne yaptığını anlat (ör. `code: retry a failed call with backoff`) ya da bir ad yaz (ör. `code: refreshAccessToken`). Önce Ayarlar'dan kod aramasını açmış olmalısın.
+
+**Örnek sorgu:** İndekse eklenmiş örnek projede bir işlev adı veya kod satırında geçen kısa bir ifade ara. Sonucu açıp eşleşen dosyanın doğru projede olduğunu doğrula.
 
 ### Klavye kısayolları (Mac)
 

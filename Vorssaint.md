@@ -82,6 +82,8 @@ Vorssaint bir menü çubuğu uygulamasıdır; açıldıktan sonra Dock'ta değil
 
 Menü çubuğu panelindeki mikserden uygulamaların sesini ayrı ayrı ayarla; sessiz bir uygulamayı %100 üstüne yükselt. Müziği hoparlörden, aramayı kulaklıktan vermek için uygulama bazlı çıkış seç. (Sistem Sesi Kaydı izni gerekir.)
 
+**İlk iş:** Ses çalan bir uygulama açıkken menü çubuğundan ses panelini aç. Yalnız o uygulamanın kaydırıcısını değiştir ve diğer seslerin etkilenmediğini kontrol et. İsmi listede yoksa uygulamanın ses üretip üretmediğine bak.
+
 ### Uygulama kaldırma ve temizlik
 
 Uninstaller ile bir uygulamayı sil: önbellek, tercih ve yardımcı dosyaları Çöp Kutusu'na taşımadan önce gözden geçirebilirsin. Cleaner önbellek ve günlükleri elle ya da zamanlanmış temizler.

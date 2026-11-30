@@ -70,6 +70,8 @@ brew install --cask appcleaner
 
 *Çizim: Codex ile üretildi · Sürükle-bırak yönteminde uygulama ve ilgili dosyaları inceleme.*
 
+**Örnek seçim:** Deneme amaçlı kurulan bir uygulamayı sürükle. Sonuçlarda uygulamanın kendi tercih ve önbelleğini, başka uygulamaların kullandığı ortak dosyalardan ayır. Tanımadığın veya saklamak istediğin öğelerin işaretini kaldır. SmartDelete’i yalnız otomatik öneri istendiğinde aç.
+
 ### Listeden kaldırma
 
 1. AppCleaner penceresinde **Applications** sekmesine geç

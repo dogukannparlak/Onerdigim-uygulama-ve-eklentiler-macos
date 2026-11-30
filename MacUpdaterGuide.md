@@ -77,6 +77,13 @@ Betik motoru `~/Library/Application Support/MacSoftwareUpdater/` altına kurar; 
 
 ## 🚀 Temel Kullanım
 
+### Tek güncellemenin sonucunu izleme
+
+1. Menü çubuğundaki sayı bekleyenleri gösterir. İşlemi yapmak için MacUpdaterGuide penceresini aç.
+2. **Updates** bölümünde bir uygulama seç. Kaynağını, kurulu sürümünü ve hedef sürümünü kontrol edip yalnız o satırın güncelleme eylemini çalıştır.
+3. İşlem bittiğinde **History** aç. Aynı uygulama ve kaynağa ait en yeni satırı bul.
+4. İşlem başarısız görünürse satırdaki nedeni incele. Örneğin kaynak yalnız manuel güncelleme sunuyorsa yayıncıya yönlendiren bağlantıyı kullan.
+
 ### Kenar çubuğu sayfaları
 
 | Sayfa | Ne yapar |

@@ -75,6 +75,8 @@ brew install --cask latest
 
 *Çizim: Codex ile üretildi · Güncelleme listesinden sürüm notlarına ve kaynak seçimine.*
 
+**Bir satırı okuma:** Örneğin kurulu 1.2 ve sunulan 1.3 sürümlerini karşılaştır. Satırdan sürüm notunu aç ve kaynağı kontrol et. Uygulama içi güncelleme görünmüyorsa ilgili kaynaktan devam et.
+
 ### Kurulu güncellemeleri inceleme
 
 Güncel uygulamalar için de sürüm notlarına bakabilirsin - "dün kurduğum güncellemede ne vardı?" sorusuna yanıt verir. Listeden güncel bir uygulama seç; değişiklik özeti uniform tasarımla gösterilir.
