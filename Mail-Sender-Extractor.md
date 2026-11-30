@@ -10,7 +10,7 @@ v0.5.0 · macOS (sürüm mimarisi doğrulanamadı) · MIT / açık kaynak · E-p
 
 ## 📌 Genel Bakış
 
-Mail Sender Extractor, Gmail'ini (gelen kutusu, spam ve arşiv) tarar, mailleri gönderene göre gruplar ve seçtiğin göndericilerden gelen mailleri toplu olarak Çöp Kutusu'na taşıyıp abonelikten çıkmana yardım eder. Son silmeyi geri alabilirsin. Bütün bültenleri abonelik bağlantılarıyla listeler, abonelikten çıktıktan sonra mail atmaya devam eden göndericiyi uyarır ve yaptıklarının kaydını tutar. Uygulama yalnız `localhost` üzerinde çalışır; Gmail'in kendi API'si dışında hiçbir yere veri gitmez. macOS'ta kendi penceresinde açılan `.app` olarak da gelir.
+Mail Sender Extractor, Gmail'ini (gelen kutusu, spam ve arşiv) tarar, mailleri gönderene göre gruplar ve seçtiğin göndericilerden gelen mailleri toplu olarak Çöp Kutusu'na taşıyıp abonelikten çıkmana yardım eder. Son silmeyi geri alabilirsin. Bütün bültenleri abonelik bağlantılarıyla listeler, abonelikten çıktıktan sonra mail atmaya devam eden göndericiyi uyarır ve yaptıklarının kaydını tutar. Arayüz yerel olarak çalışır ve posta kutusu işlemleri Gmail API üzerinden yapılır. Tek tıkla abonelikten çıkmayı onayladığında uygulama, göndericinin iletide belirttiği HTTPS adresine bir istek gönderebilir. macOS'ta kendi penceresinde açılan `.app` olarak da gelir.
 
 > Bu uygulamayı Doğukan geliştiriyor.
 
@@ -43,7 +43,7 @@ Mail Sender Extractor, Gmail'ini (gelen kutusu, spam ve arşiv) tarar, mailleri 
 
 1. [Releases](https://github.com/dogukannparlak/mail-sender-extractor/releases/latest) sayfasından `Mail-Sender-Extractor-0.5.0.dmg` dosyasını indir
 2. Uygulamayı **Applications** klasörüne sürükle
-3. Uygulama **imzasız (notarize değil)**; ilk açılışta sağ tık → **Aç**
+3. Sürümün imza durumunu yayın sayfasından kontrol et. macOS bir uyarı gösterirse [Apple’ın uyarı açıklamasına](https://support.apple.com/tr-tr/102445) göre ilerle.
 4. Google Cloud istemcisini ve hesap eklemeyi uygulamadaki **Help** bölümü ya da [kurulum belgesi](https://github.com/dogukannparlak/mail-sender-extractor/blob/main/doc-tr/setup.md) anlatır
 
 Veriler `~/Library/Application Support/Mail Sender Extractor/` altında tutulur.
@@ -94,6 +94,8 @@ Ayarlar uygulama içinde **Ayarlar (`⌘,`)** sayfasındadır: dil, varsayılan 
 5. Yanlış olduysa **Geri al**; Gmail Çöp Kutusu'nu 30 gün sonra boşaltır
 
 ### Abonelikten çıkma
+
+**İşleme başlamadan önce:** Tek tıkla çıkış, göndericinin belirttiği adrese bir HTTPS isteği gönderebilir. Bağlantı aboneliğe özel bir belirteç içerebilir. Maili Çöp Kutusu’na taşıma ve abonelikten çıkma ayrı işlemlerdir.
 
 1. Satırdaki **Abonelikten çık** düğmesine bas (yalnız bağlantı varsa görünür)
 2. Tek tıkla çıkış, göndericiyi onayladıktan sonra gönderilir; aksi halde sana açılacak bir bağlantı ya da `mailto:` adresi verilir
