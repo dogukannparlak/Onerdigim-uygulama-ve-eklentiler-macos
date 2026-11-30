@@ -10,6 +10,10 @@ v2.8.0 · macOS 14+ (Apple Silicon / Intel) · MIT / açık kaynak · Pano yöne
 
 Maccy, macOS'un tek öğeli panosunun sınırlamasını giderir: kopyaladığın metinleri, bağlantıları ve kod parçalarını geçmişte tutar; arayıp saniyeler içinde geri çağırırsın. Paste, CopyClip veya Alfred pano özelliğine kıyasla bilinçli olarak sade tutulmuştur - gereksiz özellik yok, düşük bellek kullanımı ve yerel macOS arayüzü var. 1Password gibi parola yöneticilerinin panodan sildiği gizli içerikleri de otomatik yok sayar; veriler yalnızca bilgisayarında kalır.
 
+![Maccy pano geçmişi penceresi ve kısayol açıklamaları](assets/maccy/kullanim.png)
+
+*Kaynak: [p0deje/Maccy](https://github.com/p0deje/Maccy) README/docs görseli · Lisans: MIT*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

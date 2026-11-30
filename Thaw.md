@@ -14,6 +14,10 @@ v2.1.0 · macOS 26 (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Menü �
 
 > **Sürüm ve macOS eşleşmesi** ([resmi tablo](https://github.com/thaw-app/Thaw/blob/development/docs/VERSIONS.md)): macOS 26 → Thaw 2 (kararlı, `brew install --cask thaw`); macOS 27 → Thaw 3 (beta, `thaw@beta`); macOS 15 → Thaw 2.2 beta; macOS 14 → Thaw 1 (yalnızca GitHub Releases'tan). Bu rehber Thaw 2.1.0'ı anlatır.
 
+![Thaw menü çubuğu ayarları ekranı](assets/thaw/ayarlar.png)
+
+*Kaynak: [thaw-app/Thaw](https://github.com/thaw-app/Thaw) README/docs görseli · Lisans: GPL-3.0*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

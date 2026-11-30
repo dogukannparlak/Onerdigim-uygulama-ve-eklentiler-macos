@@ -12,6 +12,10 @@ Applite, [Homebrew Cask](https://github.com/Homebrew/homebrew-cask) kataloğunda
 
 Homebrew henüz kurulu değilse veya temel komutları öğrenmek istiyorsan önce **[Homebrew.md](Homebrew.md)** rehberine bak.
 
+![Applite Keşfet sayfası](assets/applite/kesfet.png)
+
+*Kaynak: [milanvarady/Applite](https://github.com/milanvarady/Applite) README/docs görseli · Lisans: MIT*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

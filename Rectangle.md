@@ -12,6 +12,10 @@ macOS yerleşik olarak Split View sunar ama hızlı klavye ile yarım ekran, çe
 
 Tamamen ücretsiz ve açık kaynaktır; menü çubuğunda hafif bir simgeyle arka planda çalışır. Daha gelişmiş snap, özel boyut/konum kısayolları ve Space geçişi isteyenler [Rectangle Pro](https://rectangleapp.com/pro) gibi ücretli sürüme bakabilir; fare hareketleriyle pencere kontrolü için aynı geliştiricinin [Multitouch](https://multitouch.app/) uygulaması da Rectangle mantığını kullanır. Bu rehber yalnızca ücretsiz **Rectangle** sürümünü kapsar.
 
+![Rectangle Kısayollar sekmesi: yarım, çeyrek ve büyütme düzenleri ve atanmış kısayollar](assets/rectangle/ayarlar.png)
+
+*Kaynak: [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) README/docs görseli · Lisans: MIT*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

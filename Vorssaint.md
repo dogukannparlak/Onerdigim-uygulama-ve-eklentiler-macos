@@ -10,6 +10,18 @@ v3.4.5 · macOS 14+ (yalnızca Apple Silicon) · GPL-3.0 veya üstü / açık ka
 
 Vorssaint, Mac kullanıcılarının genelde tek tek satın aldığı yardımcı araçları (uygulama bazlı ses, sistem monitörü, pencere yönetimi, pano geçmişi, uygulama kaldırıcı vb.) tek bir menü çubuğu uygulamasında toplar. Projeye göre hesap, telemetri ve abonelik yoktur. Özelliklerin hepsini kullanmak zorunda değilsin: kullanmadığın özellikleri kurmayabilir, sonradan kaldırabilirsin; kaldırılan özellik yüklenmez ve arayüzden kaybolur. Kapsamı tek amaçlı araçlara (ör. Rectangle, Maccy) kıyasla çok geniştir; hangi özelliklerin gerekli olduğuna karar vermek sana kalır.
 
+![Vorssaint özellik merkezi ekranı](assets/vorssaint/features-hub.png)
+
+*Kaynak: [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) README/docs görseli · Lisans: GPL-3.0*
+
+![Vorssaint menü çubuğu paneli: uygulama bazlı ses mikseri](assets/vorssaint/panel-mixer.png)
+
+*Kaynak: [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) README/docs görseli · Lisans: GPL-3.0*
+
+![Vorssaint menü çubuğu paneli: sistem monitörü](assets/vorssaint/panel-system.png)
+
+*Kaynak: [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) README/docs görseli · Lisans: GPL-3.0*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

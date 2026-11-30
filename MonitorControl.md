@@ -10,6 +10,14 @@ v4.4.0 · macOS 10.15+ (Apple Silicon / Intel) · MIT / açık kaynak · Ekran y
 
 Harici monitör bağladığında macOS genelde parlaklık tuşlarını (`F1` / `F2`) yalnızca dahili ekrana yönlendirir; harici ekranın fiziksel düğmelerine ulaşmak zorunda kalırsın. MonitorControl bu boşluğu doldurur: DDC/CI protokolüyle donanım parlaklığı, Apple protokolüyle yerleşik ekranlar, gamma/shade ile yazılımsal karartma sunar ve yerel macOS OSD'sini gösterir. [BetterDisplay](BetterDisplay.md) ile aynı geliştirici ekosisteminden gelir; MonitorControl daha hafif ve odaklıdır - yalnızca parlaklık, ses ve kontrast kontrolü istersen ideal seçimdir.
 
+![MonitorControl menü çubuğu parlaklık ve ses kaydırıcıları](assets/monitorcontrol/menu.png)
+
+*Kaynak: [MonitorControl/MonitorControl](https://github.com/MonitorControl/MonitorControl) README/docs görseli · Lisans: MIT*
+
+![MonitorControl tercihler penceresi](assets/monitorcontrol/ayarlar.png)
+
+*Kaynak: [MonitorControl/MonitorControl](https://github.com/MonitorControl/MonitorControl) README/docs görseli · Lisans: MIT*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

@@ -14,6 +14,10 @@ Uygulamanın penceresi ve Dock simgesi yoktur; her şey menü çubuğundaki tek 
 
 > MiddleClick kaldırılmadı: GPL-3.0 olarak ücretsiz kalıyor ve `brew install --cask middleclick` çalışmaya devam ediyor, ama yeni özellik gelmeyecek (geliştiricinin SSS'si).
 
+![WheelClick orta tık hareketleri ve ücretsiz/ücretli ayrımı](assets/wheelclick/hareketler-cizim.png)
+
+*Çizim: Claude ile üretildi*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

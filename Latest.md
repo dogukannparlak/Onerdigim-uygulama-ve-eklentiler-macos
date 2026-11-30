@@ -12,6 +12,10 @@ Mac'te onlarca uygulama kuruluysa hangisinin güncel, hangisinin eski kaldığı
 
 **Latest**, yüklü uygulamaları tarar; güncelleme var mı gösterir, ne değiştiğini sürüm notlarıyla özetler ve desteklenen uygulamaları doğrudan Latest içinden güncellemen sağlar. Mac App Store, Sparkle (çoğu üçüncü taraf uygulama) ve **Homebrew Cask** kaynaklarını destekler. Tamamen ücretsiz ve açık kaynaklıdır; geliştirici boş zamanında sürdürür.
 
+![Latest: güncellenebilir uygulamalar listesi ve sürüm notları](assets/latest/arayuz.png)
+
+*Kaynak: [mangerlahn/Latest](https://github.com/mangerlahn/Latest) README/docs görseli · Lisans: GPL-3.0*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

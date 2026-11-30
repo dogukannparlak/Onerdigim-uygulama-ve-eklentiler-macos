@@ -10,6 +10,10 @@ v0.6.2 · macOS 14+ (yalnızca Apple Silicon) · MIT / açık kaynak · Arama ve
 
 DigUp, seçtiğin klasörlerdeki dosyaları okuyup indeksler; sonra "kiralama sözleşmesindeki evcil hayvan maddesi" ya da "plajdaki köpek" gibi kendi cümlelerinle arama yapmanı sağlar. Sonuç, dosyanın kendisine değil doğrudan ilgili sayfaya veya ses/video anına açılır. Proje README'sine göre Google DeepMind'ın EmbeddingGemma 2 modelini kullanır ve indekslenen hiçbir şey bilgisayarından çıkmaz; hesap ve telemetri yoktur. Spotlight dosya adı, metin ve üst veriye göre arar; DigUp ise dosyanın ne gösterdiğine veya ne anlattığına göre de arar. README'ye göre ikisi yan yana sorunsuz çalışır.
 
+![DigUp anlamsal arama penceresi: ses kaydında içerik araması](assets/digup/arama.png)
+
+*Kaynak: [ARahim3/DigUp](https://github.com/ARahim3/DigUp) README/docs görseli · Lisans: MIT*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

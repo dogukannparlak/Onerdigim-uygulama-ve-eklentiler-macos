@@ -10,6 +10,10 @@ v11.10.2 · macOS 12+ (Apple Silicon / Intel) · GPL-3.0 / açık kaynak · Penc
 
 AltTab, macOS'un yerleşik `Cmd + Tab` kısayolunun yalnızca uygulama değiştirmesi sorununu çözer; açık pencereler arasında küçük resimlerle hızlı geçiş yapmanı sağlar. Windows'tan Mac'e geçenler veya aynı uygulamanın birden fazla penceresi arasında sık geçiş yapanlar için en pratik çözümlerden biridir. Mission Control'e kıyasla daha hızlıdır; ücretsiz sürümde bile yüksek kaliteli küçük resimler, canlı önizleme ve pencere denetimleri sunar.
 
+![AltTab pencere geçişi: Cmd+Tab ile açılan küçük resimli pencere listesi](assets/alttab/frontpage.png)
+
+*Kaynak: [lwouis/alt-tab-macos](https://github.com/lwouis/alt-tab-macos) README/docs görseli · Lisans: GPL-3.0*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

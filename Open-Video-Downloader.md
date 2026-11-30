@@ -12,6 +12,10 @@ Open Video Downloader (OVD, eski adıyla youtube-dl-gui), [yt-dlp](https://githu
 
 > ⚠️ **Yasal kullanım notu:** İndirdiğin içeriğin telif hakkı ve sitelerin kullanım şartları (ToS) sana aittir. Proje, yazılımın yerel yasaları veya platform kullanım şartlarını (DMCA dahil) ihlal etmek için kullanılmasını onaylamadığını; kullanıcıların yazılımı adil ve yasal sınırlar içinde kullanmaktan bizzat sorumlu olduğunu belirtir. Yalnızca indirmeye hakkın olan içeriği (kendi içeriğin, lisansı izin verenler, indirmeye açıkça izin verilenler) indir; bir sitenin şartları indirmeyi yasaklıyorsa indirme. Hukuki konularda uzman görüşü al.
 
+![Open Video Downloader ana penceresi: kuyruğa eklenmiş videolar](assets/open-video-downloader/arayuz.png)
+
+*Kaynak: [jely2002/youtube-dl-gui](https://github.com/jely2002/youtube-dl-gui) README/docs görseli · Lisans: AGPL-3.0*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

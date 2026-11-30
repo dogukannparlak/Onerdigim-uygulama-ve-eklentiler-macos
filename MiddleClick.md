@@ -12,6 +12,10 @@ MacBook trackpad'inde fiziksel orta fare tuşu yoktur; bu yüzden tarayıcıda s
 
 > ⚠️ **Proje durumu:** Geliştirici 3.3.0'ı MiddleClick'in son anlamlı sürümü olarak duyurdu; uygulama bitmiş durumda ama kaldırılmadı: depo açık, GPL-3.0 lisanslı, Homebrew cask'i çalışıyor. Halefi [WheelClick](WheelClick.md)'te üç parmakla tıklama ve dokunma (trackpad) kalıcı olarak ücretsiz; Magic Mouse ve ek tetikleyiciler ücretli bölümde (tek seferlik $4.99, 14 gün deneme, abonelik yok). WheelClick macOS 12 ve üstünü ister; daha eski sistemlerde MiddleClick kullanmaya devam edebilirsin ([duyuru](https://github.com/artginzburg/MiddleClick/issues/174)).
 
+![MiddleClick: trackpadde üç parmakla orta tık hareketi](assets/middleclick/demo.png)
+
+*Kaynak: [artginzburg/MiddleClick](https://github.com/artginzburg/MiddleClick) README/docs görseli · Lisans: GPL-3.0*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

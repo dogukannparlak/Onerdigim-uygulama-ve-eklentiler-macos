@@ -14,6 +14,14 @@ Eski adı **Mac Clean** idi (ticari marka nedeniyle Mac Sai olarak yeniden adlan
 
 > **Abonelik yok. Telemetri yok. Reklam yok.**
 
+![MacSai Smart Scan ana ekranı](assets/macsai/demo.png)
+
+*Kaynak: [iliyami/MacSai](https://github.com/iliyami/MacSai) README/docs görseli · Lisans: BSD-3-Clause*
+
+![MacSai menü çubuğu görünümü](assets/macsai/menubar.png)
+
+*Kaynak: [iliyami/MacSai](https://github.com/iliyami/MacSai) README/docs görseli · Lisans: BSD-3-Clause*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

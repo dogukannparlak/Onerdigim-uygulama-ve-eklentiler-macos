@@ -14,6 +14,18 @@ SwiftUI ve AppKit ile yazıldığı için web tarzı bir overlay yerine yerel ma
 
 > ⚠️ Projenin imza/notarization durumu resmi kaynaklarda belirtilmiyor (README yalnızca "macOS ilk açılışı engellerse Gizlilik ve Güvenlik'ten izin ver" diyor); ilk açılışta Gatekeeper uyarısı çıkabilir. Aşağıdaki adımları izle.
 
+![DynamicNotch çentikte çalan şarkı görünümü](assets/dynamicnotch/calan-sarki.png)
+
+*Kaynak: [jackson-storm/DynamicNotch](https://github.com/jackson-storm/DynamicNotch) README/docs görseli · Lisans: GPL-3.0*
+
+![DynamicNotch çentikte zamanlayıcı kurulumu](assets/dynamicnotch/zamanlayici.png)
+
+*Kaynak: [jackson-storm/DynamicNotch](https://github.com/jackson-storm/DynamicNotch) README/docs görseli · Lisans: GPL-3.0*
+
+![DynamicNotch çentikte şarj bildirimi](assets/dynamicnotch/sarj.png)
+
+*Kaynak: [jackson-storm/DynamicNotch](https://github.com/jackson-storm/DynamicNotch) README/docs görseli · Lisans: GPL-3.0*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler
