@@ -22,9 +22,9 @@ SwiftUI ve AppKit ile yazıldığı için web tarzı bir overlay yerine yerel ma
 
 *Kaynak: [jackson-storm/DynamicNotch](https://github.com/jackson-storm/DynamicNotch) README/docs görseli · Lisans: GPL-3.0*
 
-![DynamicNotch çentikte şarj bildirimi](assets/dynamicnotch/sarj.png)
+![DynamicNotch çentik şeridinde Charging bildirimi ve yüzde 80 pil göstergesi](assets/dynamicnotch/sarj-bildirimi.png)
 
-*Kaynak: [jackson-storm/DynamicNotch](https://github.com/jackson-storm/DynamicNotch) README/docs görseli · Lisans: GPL-3.0*
+*Kaynak: [DynamicNotch kaynak deposu](https://github.com/jackson-storm/DynamicNotch), şarj göstergesine kırpıldı · Lisans: GPL-3.0*
 
 ---
 

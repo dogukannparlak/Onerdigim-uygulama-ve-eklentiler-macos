@@ -98,6 +98,10 @@ OnyX 5.x'te eski ayrı **Verify** ve **Cleaning** sekmeleri yoktur; işlevler **
 
 **Parameters** alt sekmeleri: **General**, **Finder**, **Menus**, **Dock**, **Login**, **Applications**, **Misc.**
 
+![OnyX 5 · Bakım ve sistem ayarları (çizim)](assets/onyx/bakim-sekmeleri-cizim.png)
+
+*Çizim: Codex ile üretildi · macOS sürümüne uygun OnyX’te üç farklı sekmenin görevi.*
+
 ---
 
 ## 🚀 Temel Kullanım

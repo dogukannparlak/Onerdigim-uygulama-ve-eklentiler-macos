@@ -100,6 +100,10 @@ PeaZip **Lazarus/FreePascal** ile derlenir. Ayrıntılı talimatlar: [peazip-sou
 3. Sıkıştırma seviyesi ve parola ayarla
 4. **OK** ile arşivi oluştur
 
+![PeaZip ile arşiv oluşturma (çizim)](assets/peazip/arsiv-olusturma-cizim.png)
+
+*Çizim: Codex ile üretildi · macOS’ta dosya seçimi, sıkıştırma ve çıktı.*
+
 ### Şifreli arşiv
 
 1. Arşiv oluşturma ekranında **Encryption** bölümünü aç

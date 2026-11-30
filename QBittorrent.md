@@ -10,6 +10,10 @@ v5.2.3 · macOS 13+ (Apple Silicon / Intel) · Ücretsiz / açık kaynak · İnd
 
 qBittorrent, dosyaları merkezi sunucudan değil diğer kullanıcılardan (P2P) parçalar halinde indiren BitTorrent protokolünü kullanan bir istemcidir. `.torrent` dosyası veya magnet link ile indirme başlatılır. µTorrent'e reklamsız alternatif olarak bilinir; Web arayüzü, arama ve RSS desteği sunar.
 
+![qBittorrent · Aktarım adımları (çizim)](assets/qbittorrent/aktarim-cizim.png)
+
+*Çizim: Codex ile üretildi · Dosya veya magnet bağlantısından aktarım listesine.*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

@@ -90,6 +90,10 @@ Betik motoru `~/Library/Application Support/MacSoftwareUpdater/` altına kurar; 
 | **Guide** | Uygulama içi rehber (EN / TR) |
 | **Settings** | General, Updates, Tracked Apps, Name Mapping, Move to Homebrew, Ignored Apps, Advanced, About |
 
+![MacUpdaterGuide · Güncellemeler (çizim)](assets/macupdaterguide/guncelleme-cizim.png)
+
+*Çizim: Codex ile üretildi · Menü çubuğundaki gösterge ile uygulama penceresinin görevi.*
+
 ### Menü çubuğu simgesi
 
 | Durum | Anlamı |

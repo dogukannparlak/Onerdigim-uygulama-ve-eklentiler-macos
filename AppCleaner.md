@@ -66,6 +66,10 @@ brew install --cask appcleaner
 4. **Remove** (Kaldır) butonuna tıkla
 5. Yönetici parolasını gir
 
+![AppCleaner ile uygulama kaldırma (çizim)](assets/appcleaner/kaldirma-cizim.png)
+
+*Çizim: Codex ile üretildi · Sürükle-bırak yönteminde uygulama ve ilgili dosyaları inceleme.*
+
 ### Listeden kaldırma
 
 1. AppCleaner penceresinde **Applications** sekmesine geç

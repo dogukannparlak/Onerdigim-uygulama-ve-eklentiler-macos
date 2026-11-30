@@ -14,6 +14,10 @@ Mail Sender Extractor, Gmail'ini (gelen kutusu, spam ve arşiv) tarar, mailleri 
 
 > Bu uygulamayı Doğukan geliştiriyor.
 
+![Mail Sender Extractor demo hesabında göndericiler, filtreler ve tarama eylemleri](assets/mail-sender-extractor/gonderici-listesi.jpg)
+
+*Kaynak: [Mail Sender Extractor demo görseli, Doğukan Parlak](https://github.com/dogukannparlak/mail-sender-extractor/blob/main/doc-tr/screenshots/main.png), JPEG’e dönüştürüldü · Lisans: [MIT](https://github.com/dogukannparlak/mail-sender-extractor/blob/main/LICENSE)*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

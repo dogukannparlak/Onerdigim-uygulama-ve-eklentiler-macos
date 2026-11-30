@@ -14,10 +14,6 @@ macOS Dock'unda bir uygulamanın üzerine gelince açık pencereleri göremezsin
 
 > **DockDoor Pro** ayrı bir ücretli uygulamadır ([pro.dockdoor.net](https://pro.dockdoor.net/)); Dock'u tamamen değiştirir (tek seferlik $20, 3 Mac; abonelik yok). Ücretsiz sürüm Apple tarafından notarize edilmiştir ve kendini günceller. Bu rehber yalnızca ücretsiz **DockDoor** sürümünü kapsar.
 
-![DockDoor: Dock üzerinde canlı pencere önizlemeleri](assets/dockdoor/onizleme.png)
-
-*Kaynak: [ejbills/DockDoor](https://github.com/ejbills/DockDoor) README/docs görseli · Lisans: GPL-3.0*
-
 ---
 
 ## ✨ Öne Çıkan Özellikler
@@ -94,6 +90,10 @@ brew install --cask dockdoor
 | **Hide all app windows on dock icon click** | Dock simgesine tekrar tıklayınca uygulamayı gizle veya küçült |
 
 **Hızlı uygulama kapatma:** `Cmd` basılı tutup Dock'ta uygulamaya **sağ tık** → uygulamayı kapat (`Cmd + Q` ile aynı). İnatçı uygulamalar için `Cmd + Option + sağ tık` ile zorla kapat.
+
+![DockDoor ile pencere önizleme (çizim)](assets/dockdoor/dock-onizleme-cizim.png)
+
+*Çizim: Codex ile üretildi · Hedef pencereye geçişin üç adımı.*
 
 ### Option + Tab pencere geçişi
 

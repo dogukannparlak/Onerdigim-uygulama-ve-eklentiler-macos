@@ -12,6 +12,10 @@ v0.7.0 · macOS (sürüm dosyası yalnız Apple Silicon; Python ile her yerde) �
 
 > Bu uygulamayı Doğukan geliştiriyor.
 
+![Session Archive örnek verilerle oturum araması ve konuşma görünümü](assets/session-archive/oturum-arama.jpg)
+
+*Kaynak: [Session Archive ekran görüntüsü, Doğukan Parlak](https://github.com/dogukannparlak/claude-session-archive/blob/main/docs/screenshots/session-light.png), boyutlandırıldı ve JPEG’e dönüştürüldü · Lisans: [MIT](https://github.com/dogukannparlak/claude-session-archive/blob/main/LICENSE)*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

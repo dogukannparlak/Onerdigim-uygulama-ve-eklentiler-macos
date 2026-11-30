@@ -74,6 +74,10 @@ Bu rehberde her ayar kategorisi ayrı bölümde anlatılır. Aşağıdaki **Brav
 
 Shields şunları hedefler: üçüncü taraf reklamlar, cross-site izleyiciler, parmak izi girişimleri, bazı first-party reklamlar. Site düzgün çalışmıyorsa Shields'ı tamamen kapatmak yerine yalnızca ilgili özelliği (ör. izleyici engelleme) gevşetmek genelde yeterlidir.
 
+![Brave Kalkanları · macOS (çizim)](assets/brave/shields-cizim.png)
+
+*Çizim: Codex ile üretildi · Geçerli sitenin ayarı ile tüm sitelerdeki varsayılanı ayrı yönetme.*
+
 ### Gizlilik ve mahremiyet
 
 - **Gizli pencere** (`Cmd + Shift + N`): Yerel geçmiş/çerez oturumu kapatılınca silinir; ISS veya site hâlâ trafiği görebilir

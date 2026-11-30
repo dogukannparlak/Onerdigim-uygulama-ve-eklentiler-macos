@@ -14,10 +14,6 @@ Menü çubuğunda disk kullanımını gösterir; %80 / %90 eşiklerinde renk de�
 
 > **macOS 14+** gerekir; sürümler hem Apple Silicon hem Intel için evrensel (universal) derlenir.
 
-![ClearDisk menü çubuğu arayüzü](assets/cleardisk/showcase.png)
-
-*Kaynak: [bysiber/cleardisk](https://github.com/bysiber/cleardisk) README/docs görseli · Lisans: MIT*
-
 ---
 
 ## ✨ Öne Çıkan Özellikler
@@ -166,6 +162,10 @@ Sağ alttaki **↗** simgesi paneli genişletilmiş pencere modunda açar.
 | **JetBrains Cache** | `~/Library/Caches/JetBrains` | IDE yeniden başlayınca oluşur |
 | **Homebrew Cache** | `~/Library/Caches/Homebrew` | `brew install` ile yeniden indirilir |
 | **Xcode** | DerivedData, Simulators… | Sonraki build'de yeniden oluşur |
+
+![ClearDisk geliştirici önbelleği panelinde temizlenebilir alan ve kategori listesi](assets/cleardisk/developer-paneli.png)
+
+*Kaynak: [ClearDisk kaynak deposu](https://github.com/bysiber/cleardisk/blob/main/assets/showcase.png), ilk panel kırpımı · Lisans: MIT*
 
 ### Risk seviyelerine göre karar
 

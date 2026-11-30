@@ -124,6 +124,10 @@ Videoda vurgulandığı gibi neredeyse her yerleşik komut ve eklenti özelleşt
 3. **Hotkey** alanına global kısayol ata - pencere yönetimi ve Quick Translate gibi sık eylemler için
 4. Raycast açıkken bu kısayollar arka planda doğrudan çalışır; başlatıcıyı açmana gerek kalmaz
 
+![Raycast 2 · Komut kullanımı (çizim)](assets/raycast/komut-cizim.png)
+
+*Çizim: Codex ile üretildi · Klavyeden komut bulma ve sık kullanılan komuta erişim.*
+
 ### Başlatıcıyı açma ve uygulama arama
 
 1. `Option + Space` (veya atadığın kısayol) ile Raycast'i aç

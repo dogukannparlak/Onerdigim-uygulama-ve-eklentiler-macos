@@ -10,6 +10,10 @@
 
 Stremio, Netflix, YouTube, Twitch gibi farklı kaynaklardaki içerikleri tek uygulamada birleştiren bir medya toplayıcısıdır. Eklenti tabanlı çalışır; ücretsiz hesapla kütüphanen, izleme geçmişin ve eklenti ayarların tüm cihazlarda senkronize olur. iOS sürümünde eklenti desteği sınırlıdır.
 
+![Stremio 5 · macOS (çizim)](assets/stremio/gezinti-cizim.png)
+
+*Çizim: Codex ile üretildi · Katalogdan kayıtlı içeriklere ve eklenti ayarına geçiş.*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

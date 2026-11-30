@@ -33,9 +33,9 @@ BetterDisplay, sistem çözünürlüğünden **daha yüksek bir sanal çözünü
 
 > Ayarı açtığında çözünürlük değiştirirken olduğu gibi kısa bir takılma normaldir; genelde daha hafiftir.
 
-![HiDPI ölçekleme mantığı: sanal çözünürlük 2 kat küçültülerek keskin görüntü elde edilir](assets/betterdisplay/hidpi-cizim.png)
+![BetterDisplay · 1080p ekranda HiDPI (çizim)](assets/betterdisplay/hidpi-olcekleme-cizim.png)
 
-*Çizim: Claude ile üretildi*
+*Çizim: Codex ile üretildi · Mantıksal boyut, sanal tampon ve fiziksel panel üç ayrı aşamadır.*
 
 ---
 

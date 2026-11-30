@@ -10,14 +10,6 @@ v4.2.1 · macOS 10.13+ (Apple Silicon / Intel) · CC BY-NC 4.0 / açık kaynak �
 
 macOS'ta fare tekerleği genelde sabit adımlarla sayfayı zıplatır; trackpad'deki akıcı atalet hissini vermez. Mos, tekerlek olaylarını yakalayıp adım, hız ve süre parametreleriyle yumuşatılmış kaydırmaya çevirir; fare hassasiyetini korur. Trackpad kullanmayıp harici fare veya trackball tercih edenler için en pratik ücretsiz çözümlerden biridir. Yalnızca kaydırma yönünü ters çevirmek isteyenler için [Scroll Reverser](https://pilotmoon.com/scrollreverser/) yeterli olabilir; imleç hızlandırma ve genel cihaz özelleştirmesi arayanlar [LinearMouse](https://linearmouse.app/) gibi daha geniş kapsamlı araçlara bakabilir. Mos ise odaklı bir tekerlek yumuşatma aracıdır - per-app profiller, eksen bazlı ayarlar ve Logitech HID++ tuş desteğiyle öne çıkar.
 
-![Mos kaydırma ayarları ekranı](assets/mos/kaydirma.png)
-
-*Kaynak: [Caldis/Mos](https://github.com/Caldis/Mos) README/docs görseli · Lisans: CC BY-NC 4.0*
-
-![Mos uygulama bazlı profil ayarları ekranı](assets/mos/uygulama.png)
-
-*Kaynak: [Caldis/Mos](https://github.com/Caldis/Mos) README/docs görseli · Lisans: CC BY-NC 4.0*
-
 ---
 
 ## ✨ Öne Çıkan Özellikler
@@ -84,12 +76,20 @@ brew upgrade --cask mos
 3. Pencerenin önizleme alanında ham ve yumuşatılmış kaydırmayı karşılaştır
 4. Dikey ve yatay eksen için ayrı ayrı ters çevirme ve yumuşatma tanımlayabilirsin
 
+![Mos · Kaydırma ayarları (çizim)](assets/mos/kaydirma-cizim.png)
+
+*Çizim: Codex ile üretildi · Fare tekerleği davranışını adım adım ayarlama.*
+
 ### Uygulama bazlı profil
 
 1. **Application** sekmesine git
 2. **+** ile çalışan uygulamalar listesinden veya Finder'dan uygulamayı ekle
 3. **Inherit Global Settings**'i açık bırak veya kapatıp yalnızca o uygulama için farklı step/speed/duration belirle
 4. Örnek: Xcode'ta daha hassas, tarayıcıda daha akıcı kaydırma
+
+![Mos · Uygulama profili (çizim)](assets/mos/profil-cizim.png)
+
+*Çizim: Codex ile üretildi · Tek bir uygulama için kaydırma davranışını özelleştirme.*
 
 ### Fare tuşu bağlama
 
