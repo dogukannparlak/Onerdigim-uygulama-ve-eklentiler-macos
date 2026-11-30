@@ -278,7 +278,7 @@ Komut ve eklenti kısayolları **Settings → Extensions** altında her öğe i�
 
 ---
 
-## 🔌 Store'dan Öne Çıkan Eklentiler
+## 🔌 Store'dan Öne Çıkan Eklentiler <!-- toc-modules -->
 
 <details markdown="1">
 <summary>Göreve göre ek eklentiler</summary>
@@ -289,59 +289,59 @@ Videoda ve topluluk önerilerinde sık geçen eklentiler - tamamı Store'da aran
 
 | Eklenti | Ne işe yarar |
 | ------- | ------------ |
-| **Homebrew** | Paket kur, güncelle, temizle |
-| **GitHub** | Issue, pull request, workflow yönetimi |
-| **Visual Studio Code** | Proje ve komut entegrasyonu |
-| **Obsidian** | Not arama ve kontrol |
-| **Apple Notes** | Notlara hızlı erişim |
-| **Notion** | Sayfa arama ve oluşturma |
-| **Linear / Slack** | Görev ve mesaj yönetimi |
-| **1Password** | Vault'tan parola / kimlik bilgisi |
-| **Docker** | Konteyner yönetimi (Docker yüklüyse) |
-| **Vim Bro** | Unutulan Vim komutlarını arama |
+| **Homebrew**<!-- toc-module --> | Paket kur, güncelle, temizle |
+| **GitHub**<!-- toc-module --> | Issue, pull request, workflow yönetimi |
+| **Visual Studio Code**<!-- toc-module --> | Proje ve komut entegrasyonu |
+| **Obsidian**<!-- toc-module --> | Not arama ve kontrol |
+| **Apple Notes**<!-- toc-module --> | Notlara hızlı erişim |
+| **Notion**<!-- toc-module --> | Sayfa arama ve oluşturma |
+| **Linear**<!-- toc-module --> / **Slack**<!-- toc-module --> | Görev ve mesaj yönetimi |
+| **1Password**<!-- toc-module --> | Vault'tan parola / kimlik bilgisi |
+| **Docker**<!-- toc-module --> | Konteyner yönetimi (Docker yüklüyse) |
+| **Vim Bro**<!-- toc-module --> | Unutulan Vim komutlarını arama |
 
 ### Tarayıcı ve medya
 
 | Eklenti | Ne işe yarar |
 | ------- | ------------ |
-| **Google Chrome / Arc / Zen Browser** | Sekme, yer imi, geçmiş arama |
-| **Spotify / YouTube Music** | Çalma kontrolü ve arama |
-| **CleanShot X** | Ekran görüntüsü tetikleme |
-| **Speed Test** | Dahili hız testi; görüntülü arama / streaming kalitesi göstergesi |
+| **Google Chrome**<!-- toc-module --> / **Arc**<!-- toc-module --> / **Zen Browser**<!-- toc-module --> | Sekme, yer imi, geçmiş arama |
+| **Spotify**<!-- toc-module --> / **YouTube Music**<!-- toc-module --> | Çalma kontrolü ve arama |
+| **CleanShot X**<!-- toc-module --> | Ekran görüntüsü tetikleme |
+| **Speed Test**<!-- toc-module --> | Dahili hız testi; görüntülü arama / streaming kalitesi göstergesi |
 
 ### Çeviri, AI ve metin
 
 | Eklenti | Ne işe yarar |
 | ------- | ------------ |
-| **Google Translate** | Metin çevir; Quick Translate kısayolu |
-| **ChatGPT** | Sohbet arayüzü - **API anahtarı gerekir** |
-| **Perplexity / Google Gemini** | AI arama ve yanıt |
-| **Apple Intelligence** | macOS'ta yüklüyse Apple Intelligence entegrasyonu |
-| **Summarize YouTube Video** | Video özeti - **bulut / harici AI** kullanır |
+| **Google Translate**<!-- toc-module --> | Metin çevir; Quick Translate kısayolu |
+| **ChatGPT**<!-- toc-module --> | Sohbet arayüzü - **API anahtarı gerekir** |
+| **Perplexity**<!-- toc-module --> / **Google Gemini**<!-- toc-module --> | AI arama ve yanıt |
+| **Apple Intelligence**<!-- toc-module --> | macOS'ta yüklüyse Apple Intelligence entegrasyonu |
+| **Summarize YouTube Video**<!-- toc-module --> | Video özeti - **bulut / harici AI** kullanır |
 
 ### Tasarım, görsel ve dosya
 
 | Eklenti | Ne işe yarar |
 | ------- | ------------ |
-| **Easy OCR / Screen OCR** | Görselden metin çıkarma |
-| **SVGL** | Marka logolarını SVG olarak arama |
-| **TinyPNG** | PNG sıkıştırma |
-| **Remove Background** | Arka plan kaldırma |
-| **Image Modification** | Temel görsel düzenleme |
-| **CheckSum** | Dosya hash hesaplama ve doğrulama |
-| **Color Picker** | Ekrandan renk alma (varsayılan) |
+| **Easy OCR**<!-- toc-module --> / **Screen OCR**<!-- toc-module --> | Görselden metin çıkarma |
+| **SVGL**<!-- toc-module --> | Marka logolarını SVG olarak arama |
+| **TinyPNG**<!-- toc-module --> | PNG sıkıştırma |
+| **Remove Background**<!-- toc-module --> | Arka plan kaldırma |
+| **Image Modification**<!-- toc-module --> | Temel görsel düzenleme |
+| **CheckSum**<!-- toc-module --> | Dosya hash hesaplama ve doğrulama |
+| **Color Picker**<!-- toc-module --> | Ekrandan renk alma (varsayılan) |
 
 ### Araçlar ve eğlence
 
 | Eklenti | Ne işe yarar |
 | ------- | ------------ |
-| **URL Shortener** | Uzun linki kısalt |
-| **Time Zone Converter** | Saat dilimi dönüşümü |
-| **WhatsApp** | Sohbetlere hızlı erişim |
-| **Reddit Search** | Reddit'te arama |
-| **Meme Generator** | Metinlerden meme üretimi |
-| **Convert** | Tarih, 3D model, web, müzik linki dönüştürme |
-| **Start Typing Practice** | Klavye hız pratiği |
+| **URL Shortener**<!-- toc-module --> | Uzun linki kısalt |
+| **Time Zone Converter**<!-- toc-module --> | Saat dilimi dönüşümü |
+| **WhatsApp**<!-- toc-module --> | Sohbetlere hızlı erişim |
+| **Reddit Search**<!-- toc-module --> | Reddit'te arama |
+| **Meme Generator**<!-- toc-module --> | Metinlerden meme üretimi |
+| **Convert**<!-- toc-module --> | Tarih, 3D model, web, müzik linki dönüştürme |
+| **Start Typing Practice**<!-- toc-module --> | Klavye hız pratiği |
 
 > ⚠️ **Video indirme** gibi telif ve platform kurallarına takılabilecek eklentiler Store'da görünse bile dikkatli kullan; YouTube içerikleri özellikle riskli olabilir.
 

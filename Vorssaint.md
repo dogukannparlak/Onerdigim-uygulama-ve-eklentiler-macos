@@ -24,18 +24,18 @@ Vorssaint, Mac kullanıcılarının genelde tek tek satın aldığı yardımcı 
 
 ---
 
-## ✨ Öne Çıkan Özellikler
+## ✨ Öne Çıkan Özellikler <!-- toc-modules -->
 
-- **Ses mikseri** - Uygulama başına ses seviyesi, %100 üstüne yükseltme, uygulama bazlı çıkış cihazı; ses sürücüsü gerekmez
-- **Sistem monitörü** - CPU, GPU, bellek, sıcaklık, pil sağlığı, ağ trafiği, uyarılar; menü çubuğunda canlı değerler
-- **Fan kontrolü (beta)** - Manuel fan hızı veya sıcaklık eğrisi
-- **Uygulama / pencere değiştirici** - Canlı önizleme ve arama; Dock önizlemesi, pencere yerleşimi (snap), Dock tıklama davranışları
-- **Pano ve metin** - Pano geçmişi (metin, görsel, dosya), düz metin yapıştırma, metin kısayolları (snippets), Shelf
-- **Ekran yakalama** - Ekran görüntüsü, ekran kaydı, ekrandan metin kopyalama (OCR), renk seçici
-- **Uygulama yönetimi** - Güncelleme denetimi, temizleyici, kaldırıcı, Homebrew yöneticisi, port yöneticisi
-- **Enerji ve ekran** - Keep awake (uyanık tut), harici ekran parlaklığı, MacBook Pro XDR için ekstra parlaklık
-- **Fare ve klavye** - Pürüzsüz kaydırma, kaydırma yönü, orta tık, yan tuşlar, fare ivmesini kapatma
-- **Dynamic Island / notch** - Müzik, bildirim, takvim, zamanlayıcı ve indirmeleri notch çevresinde gösterir
+- **Ses mikseri**<!-- toc-module --> - Uygulama başına ses seviyesi, %100 üstüne yükseltme, uygulama bazlı çıkış cihazı; ses sürücüsü gerekmez
+- **Sistem monitörü**<!-- toc-module --> - CPU, GPU, bellek, sıcaklık, pil sağlığı, ağ trafiği, uyarılar; menü çubuğunda canlı değerler
+- **Fan kontrolü (beta)**<!-- toc-module --> - Manuel fan hızı veya sıcaklık eğrisi
+- **Uygulama / pencere değiştirici**<!-- toc-module --> - Canlı önizleme ve arama; Dock önizlemesi, pencere yerleşimi (snap), Dock tıklama davranışları
+- **Pano ve metin**<!-- toc-module --> - Pano geçmişi (metin, görsel, dosya), düz metin yapıştırma, metin kısayolları (snippets), Shelf
+- **Ekran yakalama**<!-- toc-module --> - Ekran görüntüsü, ekran kaydı, ekrandan metin kopyalama (OCR), renk seçici
+- **Uygulama yönetimi**<!-- toc-module --> - Güncelleme denetimi, temizleyici, kaldırıcı, Homebrew yöneticisi, port yöneticisi
+- **Enerji ve ekran**<!-- toc-module --> - Keep awake (uyanık tut), harici ekran parlaklığı, MacBook Pro XDR için ekstra parlaklık
+- **Fare ve klavye**<!-- toc-module --> - Pürüzsüz kaydırma, kaydırma yönü, orta tık, yan tuşlar, fare ivmesini kapatma
+- **Dynamic Island / notch**<!-- toc-module --> - Müzik, bildirim, takvim, zamanlayıcı ve indirmeleri notch çevresinde gösterir
 - **Gizlilik** - Ağ yalnızca görebildiğin işlemlerde kullanılır (güncelleme kontrolü, hız testi, Homebrew, isteğe bağlı şarkı sözü araması, geçici paylaşım bağlantıları)
 - **Çok dilli** - Uygulama bir düzineden fazla dili destekler
 
