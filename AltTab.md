@@ -97,7 +97,7 @@ Küçük resmin üzerine gelince trafik ışığı simgeleri görünür; klavyed
 
 ### Komut satırı
 
-**İsteğe bağlı:** AltTab’in komut satırı seçenekleri için [projenin belgelerine](https://alt-tab-macos.netlify.app/) bak. Günlük pencere geçişi için **Option + Tab** yeterli.
+**İsteğe bağlı:** AltTab’in komut satırı seçenekleri için [projenin belgelerine](https://alt-tab.app/) bak. Günlük pencere geçişi için **Option + Tab** yeterli.
 
 ---
 

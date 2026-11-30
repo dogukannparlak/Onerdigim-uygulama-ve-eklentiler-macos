@@ -116,7 +116,7 @@ Arayüzden hazırlanan görevi komut satırında tekrarlamak için PeaZip’in [
 
 ### Dosya bölme / birleştirme
 
-Bu işlem için [PeaZip dosya bölme ve birleştirme belgelerine](https://peazip.github.io/split-files.html) bak.
+Büyük dosyayı parçalara ayırmak veya bölünmüş arşivi birleştirmek için **Tools** menüsünü aç.
 
 ### Hash doğrulama
 
