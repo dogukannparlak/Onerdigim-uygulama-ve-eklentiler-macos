@@ -148,6 +148,9 @@ brew outdated --cask       # Güncellenebilir cask'ler
 
 ## 📦 Cask Envanteri
 
+<details markdown="1">
+<summary>İsteğe bağlı Cask envanteri betiği ve örnek çıktı</summary>
+
 Mac'indeki uygulamaları Brew yönetimi açısından üç gruba ayıran script: Brew ile kurulmuş, Brew'de mevcut ama Brew dışı kurulmuş, ve Brew'de hiç bulunmayanlar.
 
 ### Script
@@ -237,6 +240,8 @@ brew install --cask --force firefox
 ```
 
 Kurmadan önce `brew info --cask <isim>` ile doğru paketi hedeflediğini kontrol et.
+
+</details>
 
 ---
 

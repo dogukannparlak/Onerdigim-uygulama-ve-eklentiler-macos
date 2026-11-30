@@ -115,6 +115,12 @@ brew upgrade --cask raycast
 
 ## 🚀 Temel Kullanım
 
+### İlk kullanımda üç görev
+
+- Raycast’i açıp bir uygulamayı adıyla bul.
+- Sık kullanılan bir komuta kısa bir alias ata.
+- Pano Geçmişi veya Pencere Yönetimi komutlarından birini çalıştır. Sık kullandığın komutu gerekiyorsa kısayola bağla.
+
 ### Komut alias ve kısayol atama
 
 Videoda vurgulandığı gibi neredeyse her yerleşik komut ve eklenti özelleştirilebilir:
@@ -274,6 +280,9 @@ Komut ve eklenti kısayolları **Settings → Extensions** altında her öğe i�
 
 ## 🔌 Store'dan Öne Çıkan Eklentiler
 
+<details markdown="1">
+<summary>Göreve göre ek eklentiler</summary>
+
 Videoda ve topluluk önerilerinde sık geçen eklentiler - tamamı Store'da aranabilir:
 
 ### Üretkenlik ve geliştirici
@@ -335,6 +344,8 @@ Videoda ve topluluk önerilerinde sık geçen eklentiler - tamamı Store'da aran
 | **Start Typing Practice** | Klavye hız pratiği |
 
 > ⚠️ **Video indirme** gibi telif ve platform kurallarına takılabilecek eklentiler Store'da görünse bile dikkatli kullan; YouTube içerikleri özellikle riskli olabilir.
+
+</details>
 
 ---
 

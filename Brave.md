@@ -65,6 +65,12 @@ Bu rehberde her ayar kategorisi ayrı bölümde anlatılır. Aşağıdaki **Brav
 
 ## 🚀 Temel Kullanım
 
+### İlk iş: bir sitede Kalkanları inceleme
+
+1. Örnek bir site aç ve adres çubuğundaki **Kalkanlar** simgesine tıkla.
+2. Site düzgün çalışmıyorsa yalnız bu siteye uygulanan engelleme düzeyini kontrol et.
+3. Genel koruma ve filtre listelerini değiştirmek için **Ayarlar → Kalkanlar** bölümüne git. Genel ayar diğer siteleri de etkiler.
+
 ### Shields (Kalkanlar) ve reklam engelleme
 
 1. Adres çubuğunun sağındaki **aslan simgesine** tıkla
@@ -109,6 +115,9 @@ Ayrıntılar: aşağıdaki **Arama motoru** ayar bölümü.
 
 ### Başlayın
 
+<details markdown="1">
+<summary>Başlangıç, profil ve yeni sekme seçenekleri</summary>
+
 **Ayarlar yolu:** `brave://settings/getStarted`
 
 Tarayıcıyı her açtığında ne olacağını ve yeni sekmelerin nasıl görüneceğini buradan ayarlarsın.
@@ -136,9 +145,14 @@ Belirli sayfa grubu seçersen **Sayfa ekle** ile URL gir; birden fazla sayfa tan
 
 > 💡 **İpucu:** İlk kurulumda eski tarayıcıdan veri aktarımı ilk açılış ekranında sunulur. Yer imleri, şifreler ve geçmişi oradan içe aktarabilirsin; varsayılan tarayıcı yapma teklifi de genelde ilk açılışta gelir.
 
+</details>
+
 ---
 
 ### Görünüm
+
+<details markdown="1">
+<summary>Görünüm ve araç çubuğu ayarları</summary>
 
 **Ayarlar yolu:** `brave://settings/appearance`
 
@@ -239,6 +253,8 @@ Tarayıcının tema, adres çubuğu, sekmeler ve kenar çubuğu davranışını 
 
 - **Kenar çubuğunu göster:** **Hiçbir Zaman** - yan panel kapalı, ekran alanı geniş kalır
 - **Konum:** **Sağda göster** (açık olsaydı sol veya sağ seçilebilir)
+
+</details>
 
 ---
 
@@ -532,6 +548,9 @@ Chrome Web Store kalan tüm Manifest V2 (MV2) eklentilerini 31 Ağustos 2026'da 
 
 ### Erişilebilirlik
 
+<details markdown="1">
+<summary>Erişilebilirlik ayarları</summary>
+
 **Ayarlar yolu:** `brave://settings/accessibility`
 
 Klavye gezinme, kaydırma hareketleri ve kopyalama geri bildirimi ayarları.
@@ -546,6 +565,8 @@ Klavye gezinme, kaydırma hareketleri ve kopyalama geri bildirimi ayarları.
 
 
 **Erişilebilirlik özellikleri ekle:** [Chrome Web Store](https://chromewebstore.google.com/) üzerinden ek eklenti kurulabilir.
+
+</details>
 
 ---
 
