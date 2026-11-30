@@ -41,11 +41,9 @@ v0.7.0 · macOS (sürüm dosyası yalnız Apple Silicon; Python ile her yerde) �
 
 1. [Releases](https://github.com/dogukannparlak/claude-session-archive/releases/latest) sayfasından `Session-Archive-0.7.0.dmg` dosyasını indir (Apple Silicon)
 2. `Session Archive` uygulamasını **Applications** klasörüne sürükle
-3. Uygulama **imzasız ve notarize değil**. İlk açılışta sağ tık → **Aç** → onayla. "Hasarlı" uyarısı çıkarsa:
+3. Bu paket için imza ve notarization durumunu sürüm sayfasından kontrol et.
 
-```bash
-xattr -cr "/Applications/Session Archive.app"
-```
+**Doğrulanamayan geliştirici:** Önce paketin resmî sürüm sayfasından geldiğini ve yayıncı varsa sağlama toplamını doğrula. **Hasarlı, değiştirilmiş veya zararlı yazılım bildirimi:** Paketi çalıştırma. Resmî kaynaktan yeniden indirip doğrula. Uyarı sürerse sürümün yayıncısına bildir. [Apple’ın açılış uyarıları açıklaması](https://support.apple.com/tr-tr/102445).
 
 ### Yöntem 2: Python ile (Python 3.9+)
 
@@ -85,6 +83,8 @@ Hiçbir ayar zorunlu değildir. Uygulama `~/.claude/projects` klasörünü okur 
 
 ### Bir oturuma devam etme
 
+Arşiv uygulamasında oturumu bulup kimliğini doğrula. Oturuma devam etme işlemi aşağıdaki akışta terminalden gerçekleşir.
+
 Oturumdaki kopyalama düğmesi `cd … && claude --resume <id>` komutunu panoya alır; terminale yapıştır.
 
 ### Yedekleme
@@ -112,7 +112,7 @@ session-archive backup --all              # terminal oturumları da
 
 | Sorun | Neden Olur | Çözüm |
 | ----- | ---------- | ----- |
-| İlk açılışta macOS engelliyor / "hasarlı" diyor | Uygulama imzasız ve notarize değil | Sağ tık → Aç; olmazsa `xattr -cr "/Applications/Session Archive.app"` |
+| macOS ilk açılışta uyarı gösteriyor | Uyarı türüne göre değişir | Kurulumdaki paket doğrulama adımına dön |
 | `.dmg` Intel Mac'te çalışmıyor | Release notuna göre uygulama arm64 Mac'te üretilmiş | Python ile çalıştır (Yöntem 2) |
 | Bir şey yanlış ya da boş görünüyor | `.jsonl` biçimi kararlı bir API değil; Claude Code güncellemesi değiştirebilir | Ayrıştırıcı savunmacı yazılmıştır; sorunu repoda issue olarak bildir |
 | Obsidian ikonu yanlış oturumda çıkıyor | Obsidian tahmindir: terminal oturumundan ayırt edilemez | Ayarlardan ikonu kapat ya da klasöre özel ikon ver |

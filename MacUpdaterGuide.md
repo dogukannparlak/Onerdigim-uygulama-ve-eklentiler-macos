@@ -41,11 +41,9 @@ Mac Software Manager iki katmandan oluşur: işi yapan bir zsh güncelleme motor
    - `MacUpdaterGuide-1.7.1-macOS-universal.zip` (daha küçük)
 2. İstersen `SHA256SUMS.txt` ile doğrula: `shasum -a 256 MacUpdaterGuide-1.7.1-macOS-universal.dmg`
 3. `MacUpdaterGuide.app` dosyasını **Applications** klasörüne sürükle
-4. Uygulama **ad-hoc imzalıdır, Apple Developer ID ile imzalı ya da notarize değildir**; ilk açılışta macOS engeller. Bir kez: sağ tık → **Aç** → **Aç**, ya da:
+4. Rehberdeki paket ad-hoc imzalı olarak belgelenmiş. İndirdiğin sürümün bilgilerini yayın sayfasından kontrol et.
 
-```bash
-xattr -dr com.apple.quarantine /Applications/MacUpdaterGuide.app
-```
+**Doğrulanamayan geliştirici:** Önce paketin resmî sürüm sayfasından geldiğini ve yayıncı varsa sağlama toplamını doğrula. **Hasarlı, değiştirilmiş veya zararlı yazılım bildirimi:** Paketi çalıştırma. Resmî kaynaktan yeniden indirip doğrula. Uyarı sürerse sürümün yayıncısına bildir. [Apple’ın açılış uyarıları açıklaması](https://support.apple.com/tr-tr/102445).
 
 ### Yöntem 2: Terminalden motor kurulumu (isteğe bağlı)
 
@@ -120,7 +118,7 @@ Ayarlar → Uninstall, neyin silineceğini yoluyla birlikte listeler; önce **Dr
 
 | Sorun | Neden Olur | Çözüm |
 | ----- | ---------- | ----- |
-| İlk açılışta macOS engelliyor | Uygulama ad-hoc imzalı, notarize değil | Sağ tık → Aç ya da `xattr -dr com.apple.quarantine /Applications/MacUpdaterGuide.app` |
+| İlk açılışta macOS uyarısı | Uyarı türüne göre değişir | Kurulumdaki paket doğrulama adımına dön |
 | Apple'ın kendi uygulamaları (iMovie, GarageBand…) güncellenmiyor | `mas` bunları çoğu zaman göremez | İzlenir ama güncellemeyi App Store'dan yap |
 | iPhone / iPad uygulamaları listede yok | `mas` sınırlaması | Çözüm yok; App Store'dan güncelle |
 | Setapp uygulamaları atlanıyor | `/Applications/Setapp/` kasıtlı olarak atlanır, Setapp kendi güncelleyicisini kullanır | Setapp'ten güncelle |

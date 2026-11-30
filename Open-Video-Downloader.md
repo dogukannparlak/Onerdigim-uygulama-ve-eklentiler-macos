@@ -53,7 +53,9 @@ brew install --cask open-video-downloader
 
 ### İmza ve notarization durumu
 
-Projenin resmi sürüm iş akışı (GitHub Actions `publish.yml`) macOS derlemelerini bir Apple Developer sertifikasıyla imzalar ve notarization için Apple API anahtarı kullanır; `tauri.conf.json` içinde imza kimliği "Developer ID Application" olarak ayarlıdır. Yani resmi `.dmg` normalde Gatekeeper uyarısı vermemelidir. Bu Mac'te kurulu 3.2.1 sürümünde `codesign` ve `spctl` kontrolü de "Notarized Developer ID" (geliştirici: Jelle Glebbeek) sonucunu verdi. Uyarı çıkarsa dosyayı yalnızca resmi kaynaktan indirdiğinden emin ol; sonra Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç.
+Yerel 3.2.1 örneğinde imza kontrolü Notarized Developer ID olarak kaydedilmişti. İndirdiğin paketin imza durumunu kendi sürümüne göre kontrol et.
+
+**Doğrulanamayan geliştirici:** Önce paketin resmî sürüm sayfasından geldiğini ve yayıncı varsa sağlama toplamını doğrula. **Hasarlı, değiştirilmiş veya zararlı yazılım bildirimi:** Paketi çalıştırma. Resmî kaynaktan yeniden indirip doğrula. Uyarı sürerse sürümün yayıncısına bildir. [Apple’ın açılış uyarıları açıklaması](https://support.apple.com/tr-tr/102445).
 
 ---
 
@@ -94,7 +96,7 @@ Desteklenen siteler yt-dlp'ye bağlıdır: [yt-dlp desteklenen siteler listesi](
 | ----- | ---------- | ----- |
 | Bir sitede indirme birden çalışmaz oldu | Site değişmiş olabilir; yt-dlp güncel olmayabilir | Uygulamanın ve yt-dlp'nin güncel olduğundan emin ol; sürüyorsa [yt-dlp issue](https://github.com/yt-dlp/yt-dlp/issues) sayfasında bilinen sorunlara bak |
 | Giriş / üyelik gerektiren video indirilmiyor | Kimlik doğrulama yok | Çerez dosyası, temel kimlik doğrulama veya video parolası ekle; erişimin olmayan içerik indirilemez |
-| Gatekeeper uyarısı | Dosya resmî kaynaktan değil veya bozuk | Yalnızca [GitHub Releases](https://github.com/jely2002/youtube-dl-gui/releases)'tan indir; ardından Gizlilik ve Güvenlik → Yine de Aç |
+| Gatekeeper uyarısı | Uyarı türüne göre değişir | Kurulumdaki paket doğrulama adımına dön |
 | Yanlış `.dmg` indirildi | Apple Silicon ve Intel için ayrı dosya var | İşlemcine uygun dosyayı seç (Sistem Ayarları → Genel → Hakkında) |
 | Hata mesajının anlamı belirsiz | yt-dlp / site kaynaklı çeşitli hatalar | Projenin [Errors](https://github.com/jely2002/youtube-dl-gui/wiki/Errors) ve [FAQ](https://github.com/jely2002/youtube-dl-gui/wiki/FAQ) wiki sayfalarına bak (eski olabilir) |
 
