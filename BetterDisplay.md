@@ -29,7 +29,7 @@ Apple dahili MacBook ekranlarında HiDPI'yi otomatik kullanır. Harici monitörl
 
 BetterDisplay, sistem çözünürlüğünden **daha yüksek bir sanal çözünürlük** oluşturur ve bunu **2× ölçekleyerek** HiDPI benzeri keskinliği etkinleştirir.
 
-**Örnek:** 1920×1080 fiziksel monitörde uygulama 2560×1440 gibi bir sanal mod oluşturur; bunu 1280×720 mantıksal olarak gösterir ama arkada gerçek piksel yoğunluğu korunur. Sonuç: 1080p monitörde Retina'ya yakın, belirgin şekilde daha keskin bir görüntü.
+**Örnek:** 1920×1080 fiziksel monitörde uygulama 2560×1440 gibi bir sanal mod oluşturur; 1280×720 mantıksal alanı 2560×1440 sanal tamponda çizer. Görüntü daha sonra 1920×1080 fiziksel panele yeniden örneklenir. Panelin fiziksel çözünürlüğü değişmez.
 
 > Ayarı açtığında çözünürlük değiştirirken olduğu gibi kısa bir takılma normaldir; genelde daha hafiftir.
 
@@ -120,6 +120,12 @@ Kurulum sonrası CLI aracı `betterdisplaycli` komutu olarak da kullanılabilir.
 ---
 
 ## 🚀 Temel Kullanım
+
+| İhtiyaç | İlgili bölüm |
+| --- | --- |
+| Dış ekranın parlaklığını değiştirmek | Harici monitör parlaklığı, DDC veya yazılımsal seçenek |
+| Yazı ve simge boyutunu ayarlamak | HiDPI ve yüksek çözünürlük |
+| Fiziksel çıkıştan bağımsız ekran oluşturmak | Sanal ekran oluşturma |
 
 ### Harici monitör parlaklığı (F1/F2 ve DDC)
 

@@ -84,6 +84,8 @@ Kaynak derleme için Xcode Command Line Tools gerekir: `xcode-select --install`
 
 ## 🖥️ Arayüz
 
+**İlk tarama:** Developer bölümünde tek bir önbellek kategorisini aç. Dosya yolunu ve risk etiketini incele. Hangi uygulamanın bu dosyayı kullandığı belirsizse seçmeden devam et. Bir işlem yaptıktan sonra listede ve boş alan göstergesinde değişikliği kontrol et.
+
 Menü çubuğundaki disk simgesine tıklayınca açılan panel dört bölümden oluşur:
 
 ### Üst bar (her sekmede)

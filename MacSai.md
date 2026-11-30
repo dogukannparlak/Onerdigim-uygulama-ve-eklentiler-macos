@@ -26,6 +26,9 @@ Eski adı **Mac Clean** idi (ticari marka nedeniyle Mac Sai olarak yeniden adlan
 
 ## ✨ Öne Çıkan Özellikler
 
+<details markdown="1">
+<summary>Temizlik, koruma, performans ve diğer özellikler</summary>
+
 ### Temizlik
 
 - **Smart Scan** - Tek tıkla temizlik, koruma ve performans modüllerini birlikte çalıştırır (toplamda 22 modül); temizlik, koruma ve performans analizini birleştirir
@@ -63,6 +66,8 @@ Eski adı **Mac Clean** idi (ticari marka nedeniyle Mac Sai olarak yeniden adlan
 - Son kötü amaçlı yazılım taraması durumu
 - Harici diskler ve monitörler
 - İsteğe bağlı düşük disk / yüksek bellek uyarıları
+
+</details>
 
 ---
 
@@ -117,6 +122,8 @@ curl -fsSL https://raw.githubusercontent.com/iliyami/MacSai/main/scripts/install
 ---
 
 ## 🚀 Temel Kullanım
+
+**İlk taramada:** Smart Scan ile sonuçları oluştur, kategorileri açıp temizleme adaylarını kontrol et ve işlemden sonra Aktivite günlüğüne bak. Diskte büyük bir dosyayı incelemek istiyorsan Space Lens bölümünden başla.
 
 ### Smart Scan (tek tık)
 

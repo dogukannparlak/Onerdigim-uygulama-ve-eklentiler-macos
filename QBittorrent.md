@@ -31,24 +31,17 @@ qBittorrent, dosyaları merkezi sunucudan değil diğer kullanıcılardan (P2P) 
 
 ### Resmi İndirme
 
+**Önce paket seçimi:** Resmî indirme bağlantısından macOS paketini seç. İlk açılışta doğrulanamayan geliştirici ile hasarlı ya da değiştirilmiş paket uyarılarını ayrı değerlendir. Uyarı metnine göre [Apple’ın açıklamasına](https://support.apple.com/tr-tr/102445) ve yayıncının indirme sayfasına bak.
+
 1. [qbittorrent.org/download](https://www.qbittorrent.org/download) adresine git
 2. macOS için **.dmg** dosyasını indir (macOS 13+; sitede iki DMG seçeneği var: libtorrent 1.2.x veya 2.0.x tabanlı - ayrıntı için sayfaya bak)
 3. Uygulamayı **Applications** klasörüne sürükle
-4. Gatekeeper uyarısı çıkarsa aşağıdaki **"Resmi uygulama değil" uyarısı** bölümüne bak
+4. Gatekeeper uyarısı çıkarsa aşağıdaki **Açılış uyarılarını ayırma** bölümüne bak
 
-### "Resmi uygulama değil" uyarısı
+### Açılış uyarılarını ayırma
 
-macOS ilk açılışta *"qBittorrent açılamıyor çünkü geliştirici doğrulanamıyor"* veya benzeri bir uyarı gösterebilir. Uygulama resmi kaynaktan indirilmiş olsa bile Gatekeeper bunu engelleyebilir. Şu adımlarla ayarlardan izin ver:
-
-1. Uyarıyı **Tamam** ile kapat (pencereyi kapatma; uygulama açılmaz)
-2. **Sistem Ayarları** → **Gizlilik ve Güvenlik**'i aç
-3. Aşağı kaydır; **Güvenlik** bölümünde *"qBittorrent" engellendi* benzeri bir satır görünür
-4. **Yine de Aç** (veya **Aç**) düğmesine tıkla
-5. Onay penceresinde tekrar **Aç** de
-
-> **Alternatif (ilk kez):** Finder'da **Applications** → qBittorrent'e **sağ tık** → **Aç** → açılan uyarıda **Aç**. Sonraki açılışlarda normal çift tık yeterli olur.
-
-> Uyarı hiç görünmüyorsa uygulamayı bir kez açmayı dene; macOS engellediğinde **Gizlilik ve Güvenlik** sayfasına ilgili seçenek eklenir.
+- **Geliştirici doğrulanamıyor:** Önce resmî yayın sayfasını ve seçilen macOS paketini doğrula. Uyarının anlamı için [Apple’ın açıklamasına](https://support.apple.com/tr-tr/102445) bak.
+- **Hasarlı, değiştirilmiş veya zararlı yazılım bildirimi:** Paketi çalıştırma. Resmî kaynaktan yeniden indirip dosyayı doğrula. Uyarı sürerse yayıncıya bildir.
 
 ---
 

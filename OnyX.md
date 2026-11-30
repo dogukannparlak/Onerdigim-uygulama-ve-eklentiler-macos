@@ -106,6 +106,8 @@ OnyX 5.x'te eski ayrı **Verify** ve **Cleaning** sekmeleri yoktur; işlevler **
 
 ## 🚀 Temel Kullanım
 
+**İlk bakım:** macOS sürümüne uygun OnyX paketini seç. Maintenance bölümünde doğrulama adımını incele ve sonuca göre bakım görevine karar ver. Diğer sistem ayarları ayrı bölümlerde yer alıyor.
+
 ### Maintenance (Bakım)
 
 **Maintenance** sekmesi üç bölüme ayrılır: **Verifying**, **Rebuilding**, **Cleaning**. Görevleri seç → **Run Tasks** → yönetici parolasını gir.
@@ -144,6 +146,9 @@ Alt kısımdaki **Delete Junk Items** yalnızca güvenlik bileşenlerinin eski k
 
 ### Parameters (Parametreler)
 
+<details markdown="1">
+<summary>Finder, Dock ve diğer ileri sistem ayarları</summary>
+
 Sistem Ayarları'nda olmayan gizli macOS tercihlerini düzenler. Değişiklikler genelde oturumu kapat-aç veya ilgili uygulamayı yeniden başlatmayı gerektirir.
 
 **General** - önerilen ayarlar:
@@ -175,6 +180,8 @@ Sistem Ayarları'nda olmayan gizli macOS tercihlerini düzenler. Değişiklikler
 **Applications** alt sekmesindeki Safari Debug menüsü, Terminal odak özelliği vb. yalnızca geliştirici ihtiyacında açılmalı; günlük kullanımda kapalı bırak.
 
 Her alt sekmede **Restore Defaults** ile o bölümü sıfırlayabilirsin.
+
+</details>
 
 ### Utilities (Araçlar)
 

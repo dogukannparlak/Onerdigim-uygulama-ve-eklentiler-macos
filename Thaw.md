@@ -95,6 +95,8 @@ Thaw simgesine **sağ tıkla** → **Ayarlar** (veya Thaw simgesine tıkla → a
 
 ## ⚙️ İlk Kurulum ve Önerilen Ayarlar
 
+**Bir simgeyle dene:** Az kullanılan bir simgeyi görünür alandan gizli alana taşı. Thaw simgesine tıklayıp simgenin geri geldiğini doğrula. Her zaman gizli bölümünü düzenli erişim gerektirmeyen simgelere ayır. Simge kaybolursa bu rehberdeki **Kaybolan simgeyi geri getirme** adımına bak.
+
 ### 1. İzinler (Gelişmiş → İzinler)
 
 1. Thaw'u bir kez aç; macOS izin isteyecektir
